@@ -429,6 +429,54 @@
       }
     }
 
+    // 5. Ukazatele letadel mimo výřez: šipka na okraji obrazovky se vzdáleností (km od středu pohledu, po zemi).
+    //    Kliknutím se letadlo sleduje: pohled se posune k okraji mapy a počká, až letadlo přiletí.
+    {
+      const O0 = toImg(0, 0, 0), EX = toImg(1, 0, 0), EY = toImg(0, 1, 0);
+      const a11 = EX[0] - O0[0], a21 = EX[1] - O0[1], a12 = EY[0] - O0[0], a22 = EY[1] - O0[1], det = a11 * a22 - a12 * a21;
+      const cix = (cw / 2 - ox) / sx - O0[0], ciy = (ch / 2 - oy) / sx - O0[1];
+      const gx = (a22 * cix - a12 * ciy) / det, gy = (a11 * ciy - a21 * cix) / det;     // střed obrazovky v metrech na zemi
+      const mob = cw < 700;                                                            // místo pro hlavičku, tlačítka přiblížení a lištu
+      const L = 24, T = mob ? 130 : 24, R = cw - 24, B = ch - (mob ? 190 : 80);
+      const ccx = (L + R) / 2, ccy = (T + B) / 2;
+      const offs = [];
+      for (const [id, p] of PLANES.list) {
+        const g0 = gz(p.x, p.y), [pix, piy] = toImg(p.x, p.y, g0 + planeVisualH(p));
+        const X = ox + pix * sx, Y = oy + piy * sx;
+        if (X > -40 && Y > -40 && X < cw + 40 && Y < ch + 40) continue;               // letadlo je vidět
+        if (PLANES.follow === id) viewer.viewport.panTo(new OpenSeadragon.Point(pix / W, piy / W), true);
+        offs.push({ id, p, X, Y, d: Math.hypot(p.x - gx, p.y - gy) });
+      }
+      offs.sort((a, b) => a.d - b.d);
+      ctx.save();
+      ctx.font = '700 11px "Atkinson Hyperlegible", system-ui, sans-serif';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const placed = [];
+      for (const o of offs.slice(0, 6)) {
+        const dx = o.X - ccx, dy = o.Y - ccy;
+        const t = Math.min(dx ? ((dx > 0 ? R : L) - ccx) / dx : Infinity, dy ? ((dy > 0 ? B : T) - ccy) / dy : Infinity);
+        const ex = ccx + dx * t, ey = ccy + dy * t, ang = Math.atan2(dy, dx);
+        const txt = `✈ ${o.d < 9500 ? (o.d / 1000).toFixed(1).replace('.', ',') : Math.round(o.d / 1000)} km`;
+        const tw = Math.ceil(ctx.measureText(txt).width) + 12;
+        const tx = Math.min(R - tw / 2, Math.max(L + tw / 2, ex - Math.cos(ang) * 22)), ty = Math.min(B - 10, Math.max(T + 10, ey - Math.sin(ang) * 16));
+        if (placed.some(([qx, qy]) => Math.abs(qx - tx) < tw && Math.abs(qy - ty) < 22)) continue;   // nepřekrývat
+        placed.push([tx, ty]);
+        const fol = PLANES.follow === o.id;
+        ctx.fillStyle = 'rgba(22, 25, 31, 0.85)';
+        ctx.beginPath();                                                                 // šipka ven k letadlu
+        ctx.moveTo(ex + Math.cos(ang) * 10, ey + Math.sin(ang) * 10);
+        ctx.lineTo(ex + Math.cos(ang + 2.4) * 8, ey + Math.sin(ang + 2.4) * 8);
+        ctx.lineTo(ex + Math.cos(ang - 2.4) * 8, ey + Math.sin(ang - 2.4) * 8);
+        ctx.fill();
+        ctx.fillRect(Math.round(tx - tw / 2), Math.round(ty - 10), tw, 20);
+        if (fol) { ctx.strokeStyle = '#f2c66d'; ctx.lineWidth = 1.5; ctx.strokeRect(Math.round(tx - tw / 2), Math.round(ty - 10), tw, 20); }
+        ctx.fillStyle = fol ? '#f2c66d' : '#f3efe2';
+        ctx.fillText(txt, tx, ty + 1);
+        PLANES.drawn.push([tx, ty, o.p]);                                                // klik a najetí myší jako u letadla
+      }
+      ctx.restore();
+    }
+
     if (NL_planes.length) {
       ctx.save();
       ctx.globalCompositeOperation = 'lighter';
