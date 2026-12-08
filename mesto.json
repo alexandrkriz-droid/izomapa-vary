@@ -1,30 +1,51 @@
 {
- "nazev": "Karlovy Vary",
- "titulek": "Izometrické Karlovy Vary",
- "h1": [
-  "Izometrické",
-  "Karlovy Vary"
- ],
- "podtitul": "Karlovy Vary z otevřených dat, ve stylu SimCity 2000.",
- "popis": "Izometrická pixel-art mapa: Karlovy Vary ve stylu SimCity 2000. Roční období, den a noc, počasí a příběhy míst.",
- "url": "",
- "stred": [12.8619, 50.2142],
- "polovina": 1150.0,
- "ctverce": [
-  [-1, 1],
-  [0, 1],
-  [1, 1],
-  [-1, 0],
-  [0, 0],
-  [1, 0]
- ],
- "rozliseni": "zakladni",
- "href": 392.6,
- "dno": -55,
- "mhd": {
-  "gtfs": null,
-  "zdroj": null,
-  "zdroj_url": null
- },
- "vanocni_strom": null
+  "nazev": "Karlovy Vary",
+  "titulek": "Izometrické Karlovy Vary",
+  "h1": [
+    "Izometrické",
+    "Karlovy Vary"
+  ],
+  "podtitul": "Karlovy Vary z otevřených dat, ve stylu SimCity 2000.",
+  "popis": "Izometrická pixel-art mapa: Karlovy Vary ve stylu SimCity 2000. Roční období, den a noc, počasí a příběhy míst.",
+  "url": "https://vary.alexkriz.cz/",
+  "stred": [
+    12.8619,
+    50.2142
+  ],
+  "polovina": 1150.0,
+  "ctverce": [
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rozliseni": "zakladni",
+  "href": 392.6,
+  "dno": -55,
+  "mhd": {
+    "gtfs": null,
+    "zdroj": null,
+    "zdroj_url": null
+  },
+  "vanocni_strom": null
 }
