@@ -48,5 +48,6 @@
     "zdroj_url": null
   },
   "vanocni_strom": null,
-  "hlaseni": true
+  "hlaseni": true,
+  "letadla": true
 }

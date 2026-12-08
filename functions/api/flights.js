@@ -9,12 +9,19 @@ export async function onRequest({ request }) {
   const lat = ((la0 + la1) / 2).toFixed(2), lon = ((lo0 + lo1) / 2).toFixed(2);
   const src = `https://api.adsb.lol/v2/point/${lat}/${lon}/35`;
   const cache = caches.default, key = new Request(src);
+  const staleKey = new Request(src + '#stale');                 // poslední dobrá odpověď na 10 min (adsb.lol občas odmítne)
   let r = await cache.match(key);
   if (!r) {
-    const up = await fetch(src, { headers: { 'user-agent': 'izomapa' } });
-    if (!up.ok) return new Response('{"ac":[]}', { status: 502, headers: { 'content-type': 'application/json' } });
-    r = new Response(await up.text(), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=15' } });
+    let up = null;
+    try { up = await fetch(src, { headers: { 'user-agent': 'izomapa' } }); } catch {}
+    if (!up || !up.ok) {
+      const stale = await cache.match(staleKey);
+      return stale || new Response('{"ac":[]}', { status: 502, headers: { 'content-type': 'application/json' } });
+    }
+    const body = await up.text(), ct = 'application/json; charset=utf-8';
+    r = new Response(body, { headers: { 'content-type': ct, 'cache-control': 'public, max-age=15' } });
     await cache.put(key, r.clone());
+    await cache.put(staleKey, new Response(body, { headers: { 'content-type': ct, 'cache-control': 'public, max-age=600' } }));
   }
   return r;
 }
