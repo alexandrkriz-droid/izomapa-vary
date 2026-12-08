@@ -1,0 +1,34 @@
+{
+ "nazev": "Socha svatého Jana Nepomuckého",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340401",
+ "uskp": "38550/4-3979",
+ "lat": 50.2226892,
+ "lon": 12.8842397,
+ "foto": "Karlovy Vary, Saint John of Nepomuk statue 2025 02.jpg",
+ "commons": "Statue of John of Nepomuk at Church of Maria Magdalena in Karlovy Vary",
+ "wp": "Socha svatého Jana Nepomuckého (Karlovy Vary, 1746)",
+ "text": "socha a kulturní památka České republiky v Karlových Varech u kostela sv. Máří Magdaleny",
+ "typ": [
+  "socha"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1591.39,
+  938.68
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1591.39,
+  "y": 938.68,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 5.96
+}

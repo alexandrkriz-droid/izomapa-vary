@@ -1,0 +1,62 @@
+{
+ "nazev": "lázeňský dům Paderewski",
+ "skupina": "7. várka: Vřídelní a Tržiště",
+ "druh": "památka",
+ "wikidata": "Q31515570",
+ "uskp": "36391/4-4042",
+ "lat": 50.2244865969,
+ "lon": 12.8834098221,
+ "foto": "Karlovy Vary Lázeňská 480-5 Paderewski (1).jpg",
+ "commons": "Spa Hotel Paderewski (Karlovy Vary)",
+ "wp": "Dům Paderewski",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "e3897e11"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1532.27,
+  1137.43
+ ],
+ "budovy": [
+  {
+   "oid": "e3897e11-e2f5-4ff4-94ea-db803c868f99",
+   "ring": [
+    [
+     1525.86,
+     1138.57
+    ],
+    [
+     1513.18,
+     1124.94
+    ],
+    [
+     1525.96,
+     1111.67
+    ],
+    [
+     1540.18,
+     1122.13
+    ]
+   ],
+   "base": 3.02,
+   "top": 25.57,
+   "addr": "Lázeňská 480",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1526.04,
+  "y": 1124.27,
+  "a": -0.8542,
+  "L": 21.8,
+  "W": 18.51
+ },
+ "z": 3.62
+}

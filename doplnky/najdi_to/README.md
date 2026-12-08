@@ -32,3 +32,18 @@ Doplněk využívá sdílené knihovny z `knihovny/` (`profanity` a `server_clie
   - Tajné souřadnice cílů se uloží do `site_server/server_data/najdi_to.targets.json` (mimo veřejný `site/`, včetně `.htaccess`).
   - PHP adaptér `doplnky/najdi_to/server/php/najdi_to.php` se automaticky zkopíruje do `site/api/najdi_to.php`.
 - Při prvním požadavku si `najdi_to.php` automaticky vygeneruje tajný HMAC klíč do `site_server/server_data/najdi_to.secret` a SQLite databázi `site_server/server_data/najdi_to.sqlite` (příp. JSON fallback), takže funguje ihned po nahrání `site/` a `site_server/` na PHP hosting. Volitelně lze vytvořit vlastní `site/api/config.php` podle `config.sample.php` (pro vlastní `secret_key`, `admin_key` pro `?audit=1` nebo jiné cesty).
+
+## Karlovy Vary: „Najdi kamzíka“ (7. 12. 2026)
+
+- Data: `assets/doplnky/najdi_to.json`, režim `client` (na Cloudflare Pages PHP neběží). 3 úrovně, 11 cílů. Souřadnice
+  z modelů v `pamatky/*.json`: 1 Dominanty lázní (Thermal, Mlýnská kolonáda, Pupp, pravoslavný chrám), 2 Kolem Vřídla
+  (Zámecká věž, Máří Magdaléna, Tržní kolonáda, horní stanice lanovky Imperial), 3 Drobnosti a kamzík (U Sedmi planet,
+  Ohmannův výtahový dům, socha kamzíka).
+- **Nové pole `vyska` (m) u otázky:** zásah platí na svislé úsečce od paty stavby po vrchol (+ `radius`), takže
+  se počítá i klik na střechu vysoké stavby. Klik mapy vrací přesný bod obrázku, ne patu budovy. Hook ho předá jako
+  `vyska_m`, klient (`matchQuestion`) přepočítá metry na pixely přes `Izomapa.latLonToImg`. Serverový režim (PHP) pole
+  zatím nezná.
+- Žebříček v režimu `client` je jen lokální (localStorage prohlížeče hráče: `izo-najdito-progress`, `izo-najdito-tickets`).
+- Test 7. 12. 2026: úroveň 1 projitá v náhledu (všechny 4 cíle, i klik na střechu Thermalu). Klientské testy prošly,
+  `test_server_backends` padá na Windows jen při mazání dočasného SQLite (soubor drží jiný proces), se změnou nesouvisí.
+- **Stav:** Alex schválil 7. 12. 2026.

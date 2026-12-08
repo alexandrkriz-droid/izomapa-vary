@@ -1,0 +1,107 @@
+{
+ "nazev": "hotel Národní dům",
+ "skupina": "3. várka: hotely, nádraží, kostely",
+ "druh": "památka",
+ "wikidata": "Q31514780",
+ "uskp": "29108/4-4144",
+ "lat": 50.23012,
+ "lon": 12.86982,
+ "foto": "Karlovy Vary Národní dům.jpg",
+ "commons": "Národní dům (Karlovy Vary)",
+ "wp": "Národní dům (Karlovy Vary)",
+ "text": "hotel, dům a kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova divadla",
+  "budova hotelu"
+ ],
+ "oids": [
+  "b3453e73"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  564.19,
+  1760.34
+ ],
+ "budovy": [
+  {
+   "oid": "b3453e73-96a8-4f99-b764-38b0804ca96f",
+   "ring": [
+    [
+     552.13,
+     1791.29
+    ],
+    [
+     538.18,
+     1742.24
+    ],
+    [
+     539.76,
+     1739.11
+    ],
+    [
+     540.52,
+     1738.63
+    ],
+    [
+     539.9,
+     1736.97
+    ],
+    [
+     561.96,
+     1728.45
+    ],
+    [
+     562.08,
+     1728.64
+    ],
+    [
+     566.28,
+     1727.13
+    ],
+    [
+     566.84,
+     1728.69
+    ],
+    [
+     570.14,
+     1727.42
+    ],
+    [
+     594.14,
+     1775.38
+    ],
+    [
+     564.27,
+     1786.75
+    ],
+    [
+     563.74,
+     1785.36
+    ],
+    [
+     561.14,
+     1786.33
+    ],
+    [
+     561.71,
+     1787.74
+    ]
+   ],
+   "base": -4.32,
+   "top": 21.05,
+   "addr": "T. G. Masaryka 1088",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 563.3,
+  "y": 1757.54,
+  "a": -1.9349,
+  "L": 55.31,
+  "W": 44.92
+ },
+ "z": -3.72
+}

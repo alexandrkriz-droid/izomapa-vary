@@ -1,0 +1,78 @@
+{
+ "nazev": "Hotel Lafonte",
+ "skupina": "14. várka: velké stavby",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.235331,
+ "lon": 12.854492,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "občanská stavba"
+ ],
+ "oids": [
+  "c405c66c"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  -527.71,
+  2336.54
+ ],
+ "budovy": [
+  {
+   "oid": "c405c66c-53b2-4641-bf9a-a8d79279d6f7",
+   "ring": [
+    [
+     -533.86,
+     2353.86
+    ],
+    [
+     -534.03,
+     2319.5
+    ],
+    [
+     -522.07,
+     2319.42
+    ],
+    [
+     -522.02,
+     2329.0
+    ],
+    [
+     -519.63,
+     2329.02
+    ],
+    [
+     -519.64,
+     2334.68
+    ],
+    [
+     -521.97,
+     2334.66
+    ],
+    [
+     -521.85,
+     2353.8
+    ]
+   ],
+   "base": 7.73,
+   "top": 23.75,
+   "addr": "Majakovského 707",
+   "name": "Hotel Lafonte"
+  }
+ ],
+ "ram": {
+  "x": -526.77,
+  "y": 2336.63,
+  "a": 1.5658,
+  "L": 34.38,
+  "W": 14.35
+ },
+ "z": 8.33
+}

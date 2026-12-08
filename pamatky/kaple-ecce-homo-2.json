@@ -1,0 +1,34 @@
+{
+ "nazev": "kaple Ecce homo",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q65465046",
+ "uskp": "106803",
+ "lat": 50.21705,
+ "lon": 12.8776708,
+ "foto": "Karlovy Vary kaple Ecce homo červen 2020 (2).jpg",
+ "commons": "Chapel of Ecce Homo (Karlovy Vary, 1900)",
+ "wp": "Kaple Ecce homo (Karlovy Vary, 1900)",
+ "text": "novogotická kaple v Karlových Varech",
+ "typ": [
+  "kaple"
+ ],
+ "oids": [],
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  1123.45,
+  315.14
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1123.45,
+  "y": 315.14,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 96.56
+}

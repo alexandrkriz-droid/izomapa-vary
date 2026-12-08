@@ -1,0 +1,62 @@
+{
+ "nazev": "soubor domů Mariánskolázeňské ulice",
+ "skupina": "20. várka: historické domy a úřady",
+ "druh": "památka",
+ "wikidata": "Q37340753",
+ "uskp": "15185/4-4133",
+ "lat": 50.2189829,
+ "lon": 12.8822871,
+ "foto": "LD Sofie.jpg",
+ "commons": "Soubor domů Mariánskolázeňské ulice (Karlovy Vary)",
+ "wp": null,
+ "text": "domy Mariánskolázeňská 301/1, 298/3, 302/5,(303/7, 540/9), 304/11, 448/13, 467/15, (472/17), 19, 307/27, 547/29, (580/31), 308/33, 516/35, 698/37 v Karlových Varech",
+ "typ": [
+  "komplex budov"
+ ],
+ "oids": [
+  "5daa9332"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1452.29,
+  528.86
+ ],
+ "budovy": [
+  {
+   "oid": "5daa9332-bd60-47dd-9557-78209084c65f",
+   "ring": [
+    [
+     1457.13,
+     539.17
+    ],
+    [
+     1444.19,
+     536.33
+    ],
+    [
+     1448.63,
+     513.09
+    ],
+    [
+     1461.17,
+     517.9
+    ]
+   ],
+   "base": 7.0,
+   "top": 32.34,
+   "addr": "Mariánskolázeňská 307",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1452.88,
+  "y": 526.13,
+  "a": 1.7596,
+  "L": 24.02,
+  "W": 13.24
+ },
+ "z": 7.6
+}

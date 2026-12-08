@@ -1,0 +1,74 @@
+{
+ "nazev": "Lidl",
+ "skupina": "21. várka: nákupáky, haly a supermarkety",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.23189,
+ "lon": 12.848975,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "komerční budova"
+ ],
+ "oids": [
+  "1795ac27"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  -920.72,
+  1956.05
+ ],
+ "budovy": [
+  {
+   "oid": "1795ac27-4239-429c-b217-0f199bb1ea60",
+   "ring": [
+    [
+     -936.72,
+     1989.57
+    ],
+    [
+     -941.96,
+     1988.61
+    ],
+    [
+     -960.59,
+     1961.12
+    ],
+    [
+     -898.72,
+     1919.21
+    ],
+    [
+     -891.99,
+     1929.03
+    ],
+    [
+     -896.27,
+     1931.89
+    ],
+    [
+     -882.05,
+     1952.66
+    ]
+   ],
+   "base": -20.06,
+   "top": -12.27,
+   "addr": "Dolní Kamenná 1051",
+   "name": "Lidl"
+  }
+ ],
+ "ram": {
+  "x": -919.24,
+  "y": 1955.48,
+  "a": 2.5462,
+  "L": 74.79,
+  "W": 37.04
+ },
+ "z": -19.46
+}

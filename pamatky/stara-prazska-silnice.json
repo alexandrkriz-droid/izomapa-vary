@@ -1,0 +1,66 @@
+{
+ "nazev": "Stará pražská silnice",
+ "skupina": "20. várka: historické domy a úřady",
+ "druh": "památka",
+ "wikidata": "Q37340527",
+ "uskp": "101168",
+ "lat": 50.2215836,
+ "lon": 12.8860068,
+ "foto": "Karlovy Vary Pražská silnice (1).jpg",
+ "commons": "Pražská silnice (Karlovy Vary)",
+ "wp": null,
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "silnice"
+ ],
+ "oids": [
+  "789075d9"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1717.27,
+  816.43
+ ],
+ "budovy": [
+  {
+   "oid": "789075d9-b754-491e-b592-4e44a578075b",
+   "ring": [
+    [
+     1725.14,
+     810.53
+    ],
+    [
+     1716.43,
+     815.69
+    ],
+    [
+     1711.35,
+     807.6
+    ],
+    [
+     1719.87,
+     802.58
+    ],
+    [
+     1727.14,
+     807.81
+    ]
+   ],
+   "base": 31.66,
+   "top": 50.38,
+   "addr": "Vyšehradská 709",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1719.58,
+  "y": 808.27,
+  "a": -0.5348,
+  "L": 13.48,
+  "W": 9.55
+ },
+ "z": 32.26
+}

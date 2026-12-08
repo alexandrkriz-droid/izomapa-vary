@@ -1,0 +1,78 @@
+{
+ "nazev": "Dům Petr",
+ "skupina": "7. várka: Vřídelní a Tržiště",
+ "druh": "památka",
+ "wikidata": "Q31514614",
+ "uskp": "37556/4-4559",
+ "lat": 50.22582,
+ "lon": 12.88227,
+ "foto": "Karlovy Vary, Petr.jpg",
+ "commons": "Petr (Karlovy Vary)",
+ "wp": "Dům Petr",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5d75c2b0"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1451.07,
+  1284.87
+ ],
+ "budovy": [
+  {
+   "oid": "5d75c2b0-6217-4c75-88be-a74917bceecb",
+   "ring": [
+    [
+     1444.66,
+     1270.89
+    ],
+    [
+     1451.43,
+     1276.91
+    ],
+    [
+     1459.49,
+     1282.27
+    ],
+    [
+     1462.99,
+     1285.39
+    ],
+    [
+     1461.6,
+     1287.5
+    ],
+    [
+     1463.76,
+     1288.73
+    ],
+    [
+     1458.08,
+     1297.07
+    ],
+    [
+     1436.26,
+     1280.26
+    ]
+   ],
+   "base": 5.37,
+   "top": 24.38,
+   "addr": "Vřídelní 85",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1451.01,
+  "y": 1283.68,
+  "a": 0.6564,
+  "L": 27.54,
+  "W": 12.58
+ },
+ "z": 5.97
+}

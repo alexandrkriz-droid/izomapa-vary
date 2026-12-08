@@ -1,0 +1,86 @@
+{
+ "nazev": "Poštovní dvůr",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "památka",
+ "wikidata": "Q37340803",
+ "uskp": "16053/4-877",
+ "lat": 50.214224,
+ "lon": 12.890083,
+ "foto": "Karlovy Vary Poštovní dvůr listopad 2018 (3).jpg",
+ "commons": "Poštovní dvůr (Karlovy Vary)",
+ "wp": "Poštovní dvůr (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "komplex budov"
+ ],
+ "oids": [
+  "1bae6baf"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  2007.64,
+  2.65
+ ],
+ "budovy": [
+  {
+   "oid": "1bae6baf-7291-4af5-8ab9-019541de22df",
+   "ring": [
+    [
+     2018.4,
+     10.95
+    ],
+    [
+     2019.39,
+     14.93
+    ],
+    [
+     2008.14,
+     17.47
+    ],
+    [
+     2007.28,
+     13.27
+    ],
+    [
+     1997.67,
+     15.26
+    ],
+    [
+     1991.61,
+     -15.37
+    ],
+    [
+     2001.58,
+     -17.25
+    ],
+    [
+     2005.36,
+     1.77
+    ],
+    [
+     2025.8,
+     -2.87
+    ],
+    [
+     2028.15,
+     8.85
+    ]
+   ],
+   "base": 5.77,
+   "top": 17.47,
+   "addr": "Slovenská 309",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 2010.32,
+  "y": -1.02,
+  "a": 1.3755,
+  "L": 35.42,
+  "W": 31.14
+ },
+ "z": 6.37
+}

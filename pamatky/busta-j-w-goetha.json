@@ -1,0 +1,38 @@
+{
+ "nazev": "Busta J. W. Goetha",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340816",
+ "uskp": "35444/4-894",
+ "lat": 50.2178818,
+ "lon": 12.8843,
+ "foto": "Karlsbad-Goethedenkmal.jpg",
+ "commons": "Bust of Goethe in Karlovy Vary",
+ "wp": "Busta Johanna Wolfganga Goetha (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "skulptura",
+  "památník",
+  "pomník"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1595.68,
+  407.11
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1595.68,
+  "y": 407.11,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 14.4,
+ "lat_wikidata": 50.21777778,
+ "lon_wikidata": 12.88416667
+}

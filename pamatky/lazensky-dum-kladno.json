@@ -1,0 +1,62 @@
+{
+ "nazev": "lázeňský dům Kladno",
+ "skupina": "7. várka: Vřídelní a Tržiště",
+ "druh": "památka",
+ "wikidata": "Q31516650",
+ "uskp": "19987/4-4555",
+ "lat": 50.222583526,
+ "lon": 12.8820843658,
+ "foto": "LD Kladno.jpg",
+ "commons": "Börse House (Karlovy Vary)",
+ "wp": "Dům Bursa",
+ "text": "dům v Karlových Varech",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d47f759a"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1437.85,
+  927.0
+ ],
+ "budovy": [
+  {
+   "oid": "d47f759a-25bc-4c4c-933a-2ce3211cf938",
+   "ring": [
+    [
+     1454.71,
+     921.66
+    ],
+    [
+     1426.01,
+     939.55
+    ],
+    [
+     1421.27,
+     932.34
+    ],
+    [
+     1450.38,
+     913.58
+    ]
+   ],
+   "base": 7.97,
+   "top": 24.75,
+   "addr": "Stará Louka 374",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1438.3,
+  "y": 926.8,
+  "a": 2.5691,
+  "L": 34.63,
+  "W": 9.14
+ },
+ "z": 8.57
+}

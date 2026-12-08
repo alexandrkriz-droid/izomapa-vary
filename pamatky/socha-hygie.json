@@ -1,0 +1,34 @@
+{
+ "nazev": "Socha Hygie",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340357",
+ "uskp": "40764/4-898",
+ "lat": 50.2231225,
+ "lon": 12.8833276,
+ "foto": "Karlovy Vary Hygie Vřídelní kolonáda 3.jpg",
+ "commons": "Statue of Hygieia in Karlovy Vary, Vřídelní kolonáda",
+ "wp": "Socha Hygie (Karlovy Vary, Vřídelní kolonáda)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "socha"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1526.41,
+  986.6
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1526.41,
+  "y": 986.6,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 0.99
+}

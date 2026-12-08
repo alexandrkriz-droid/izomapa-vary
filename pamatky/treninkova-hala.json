@@ -1,0 +1,74 @@
+{
+ "nazev": "Tréninková hala",
+ "skupina": "21. várka: nákupáky, haly a supermarkety",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.223907,
+ "lon": 12.843438,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f4298e80"
+ ],
+ "ctverec": [
+  -1,
+  0
+ ],
+ "bod": [
+  -1315.16,
+  1073.34
+ ],
+ "budovy": [
+  {
+   "oid": "f4298e80-372c-4c55-bd5d-c329f886c7c1",
+   "ring": [
+    [
+     -1269.32,
+     1078.28
+    ],
+    [
+     -1316.13,
+     1114.76
+    ],
+    [
+     -1356.7,
+     1060.56
+    ],
+    [
+     -1347.35,
+     1054.15
+    ],
+    [
+     -1318.23,
+     1031.94
+    ],
+    [
+     -1287.96,
+     1071.97
+    ],
+    [
+     -1279.09,
+     1065.36
+    ]
+   ],
+   "base": -14.48,
+   "top": 0.59,
+   "addr": null,
+   "name": "Tréninková hala"
+  }
+ ],
+ "ram": {
+  "x": -1312.66,
+  "y": 1069.88,
+  "a": 0.9282,
+  "L": 67.7,
+  "W": 59.33
+ },
+ "z": -13.88
+}

@@ -1,0 +1,88 @@
+{
+ "nazev": "vila Skt. Georg",
+ "skupina": "17. várka: vily Westendu II",
+ "druh": "památka",
+ "wikidata": "Q31516507",
+ "uskp": "104419",
+ "lat": 50.23032,
+ "lon": 12.87814,
+ "foto": "Vila Skt Georg.jpg",
+ "commons": "Vila Skt. Georg (Karlovy Vary)",
+ "wp": "Vila Skt. Georg",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "vila"
+ ],
+ "oids": [
+  "305d0269",
+  "ef77f883"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1156.87,
+  1782.45
+ ],
+ "budovy": [
+  {
+   "oid": "305d0269-0830-4fdc-80cb-6e0f3ee2fe9a",
+   "ring": [
+    [
+     1149.01,
+     1773.12
+    ],
+    [
+     1162.11,
+     1772.81
+    ],
+    [
+     1162.42,
+     1785.9
+    ],
+    [
+     1149.28,
+     1786.18
+    ]
+   ],
+   "base": 29.57,
+   "top": 45.71,
+   "addr": "Havlíčkova 1370",
+   "name": null
+  },
+  {
+   "oid": "ef77f883-1c23-44e9-9f6d-cf865bc2c54c",
+   "ring": [
+    [
+     1162.42,
+     1785.9
+    ],
+    [
+     1162.64,
+     1789.42
+    ],
+    [
+     1157.08,
+     1789.53
+    ],
+    [
+     1156.8,
+     1785.88
+    ]
+   ],
+   "base": 30.43,
+   "top": 39.35,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1155.81,
+  "y": 1781.27,
+  "a": 1.5471,
+  "L": 16.62,
+  "W": 13.28
+ },
+ "z": 30.17
+}

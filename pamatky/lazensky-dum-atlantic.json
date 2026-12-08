@@ -1,0 +1,71 @@
+{
+ "nazev": "lázeňský dům Atlantic",
+ "skupina": "6. várka: Tržiště, Stará louka a další",
+ "druh": "památka",
+ "wikidata": "Q31515142",
+ "uskp": "32832/4-4147",
+ "lat": 50.22253,
+ "lon": 12.88262,
+ "foto": "Atlantic Karlovy Vary.JPG",
+ "commons": "Spa Hotel Atlantic",
+ "wp": "Hotel Atlantic Palace",
+ "text": "hotel v Karlových Varech",
+ "typ": [
+  "hotel",
+  "budova hotelu"
+ ],
+ "oids": [
+  "d1358033"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1476.01,
+  921.08
+ ],
+ "budovy": [
+  {
+   "oid": "d1358033-5e5c-4d5a-bdb6-c66d78a0a6f4",
+   "ring": [
+    [
+     1473.12,
+     907.18
+    ],
+    [
+     1488.53,
+     928.6
+    ],
+    [
+     1476.65,
+     934.73
+    ],
+    [
+     1464.78,
+     912.22
+    ],
+    [
+     1465.62,
+     909.14
+    ],
+    [
+     1469.94,
+     906.54
+    ]
+   ],
+   "base": 4.64,
+   "top": 27.88,
+   "addr": "Tržiště 37",
+   "name": "Atlantic Palace"
+  }
+ ],
+ "ram": {
+  "x": 1476.04,
+  "y": 919.25,
+  "a": 1.0855,
+  "L": 28.18,
+  "W": 13.37
+ },
+ "z": 5.24
+}

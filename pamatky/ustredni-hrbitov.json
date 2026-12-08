@@ -1,0 +1,62 @@
+{
+ "nazev": "Ústřední hřbitov",
+ "skupina": "9. várka: zajímavosti",
+ "druh": "památka",
+ "wikidata": "Q28090622",
+ "uskp": "11490/4-4530",
+ "lat": 50.2304739,
+ "lon": 12.8891408,
+ "foto": "Mattoni Tomb in Karlovy Vary 2.jpg",
+ "commons": "Central cemetery in Karlovy Vary",
+ "wp": "Ústřední hřbitov (Karlovy Vary)",
+ "text": "hřbitov v Karlových Varech",
+ "typ": [
+  "hřbitov"
+ ],
+ "oids": [
+  "591cf936"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1940.52,
+  1799.47
+ ],
+ "budovy": [
+  {
+   "oid": "591cf936-d6ca-496f-a434-429f55747858",
+   "ring": [
+    [
+     1931.25,
+     1796.03
+    ],
+    [
+     1935.53,
+     1780.9
+    ],
+    [
+     1944.37,
+     1783.23
+    ],
+    [
+     1940.15,
+     1798.46
+    ]
+   ],
+   "base": 76.97,
+   "top": 85.6,
+   "addr": "Hřbitovní 721",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1937.81,
+  "y": 1789.63,
+  "a": -1.3005,
+  "L": 15.84,
+  "W": 9.23
+ },
+ "z": 77.57
+}

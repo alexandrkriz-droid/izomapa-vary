@@ -1,0 +1,8 @@
+{
+  "id": "trasy",
+  "name": "Procházkové trasy",
+  "version": "1.0.0",
+  "description": "Pět procházkových tras po lázeňských lesích (vyhlídky, Diana, Jelení skok) jako barevné čáry; kliknutím karta s popisem, délkou a značením. Vrstva jde zapnout v menu.",
+  "hook": "overlay_hook.py",
+  "scripts": ["trasy.js"]
+}

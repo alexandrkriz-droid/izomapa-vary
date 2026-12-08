@@ -1,0 +1,70 @@
+{
+ "nazev": "Zámecké lázně",
+ "skupina": "10. várka: Zámecký vrch",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.223577,
+ "lon": 12.883042,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9e0e8ce5"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1506.07,
+  1036.85
+ ],
+ "budovy": [
+  {
+   "oid": "9e0e8ce5-e0ab-429f-b235-b5a633f96727",
+   "ring": [
+    [
+     1513.26,
+     1037.74
+    ],
+    [
+     1515.61,
+     1039.29
+    ],
+    [
+     1504.14,
+     1048.79
+    ],
+    [
+     1494.1,
+     1040.39
+    ],
+    [
+     1507.16,
+     1024.09
+    ],
+    [
+     1517.39,
+     1032.87
+    ]
+   ],
+   "base": 2.99,
+   "top": 21.06,
+   "addr": null,
+   "name": "Zámecké lázně"
+  }
+ ],
+ "ram": {
+  "x": 1506.69,
+  "y": 1037.31,
+  "a": -0.8741,
+  "L": 20.88,
+  "W": 16.23
+ },
+ "z": 3.59
+}

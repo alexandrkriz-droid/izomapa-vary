@@ -1,0 +1,62 @@
+{
+ "nazev": "Dopravní podnik Karlovy Vary a.s.",
+ "skupina": "21. várka: nákupáky, haly a supermarkety",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.24034,
+ "lon": 12.895187,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "garáž"
+ ],
+ "oids": [
+  "a037f121"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  2371.23,
+  2890.4
+ ],
+ "budovy": [
+  {
+   "oid": "a037f121-a5ab-4391-9e91-e66fd69255f9",
+   "ring": [
+    [
+     2399.01,
+     2838.63
+    ],
+    [
+     2404.39,
+     2939.02
+    ],
+    [
+     2343.29,
+     2942.05
+    ],
+    [
+     2338.28,
+     2841.66
+    ]
+   ],
+   "base": -23.18,
+   "top": -18.11,
+   "addr": null,
+   "name": "Dopravní podnik Karlovy Vary a.s."
+  }
+ ],
+ "ram": {
+  "x": 2371.33,
+  "y": 2890.34,
+  "a": 1.5209,
+  "L": 100.53,
+  "W": 61.18
+ },
+ "z": -22.58
+}

@@ -1,0 +1,8 @@
+{
+  "id": "vridlo",
+  "name": "Gejzír Vřídla",
+  "version": "1.0.0",
+  "description": "Pára z gejzíru Vřídla stoupá z vrcholu skleněného jehlanu Vřídelní kolonády, sílí v rytmu výronů a unáší ji vítr (v zimě a večer výraznější).",
+  "hook": "overlay_hook.py",
+  "scripts": ["vridlo.js"]
+}

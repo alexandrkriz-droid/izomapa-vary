@@ -1,0 +1,70 @@
+{
+ "nazev": "dům Král anglický",
+ "skupina": "10. várka: Zámecký vrch",
+ "druh": "památka",
+ "wikidata": "Q121242363",
+ "uskp": "107132",
+ "lat": 50.2249547,
+ "lon": 12.8811572,
+ "foto": "Karlovy Vary dům Král anglický (01).jpg",
+ "commons": "King of England House (Karlovy Vary)",
+ "wp": "Dům Král anglický",
+ "text": "kulturní památka České republiky v obci  Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "e7be1be6"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1371.8,
+  1189.19
+ ],
+ "budovy": [
+  {
+   "oid": "e7be1be6-f34e-4d3c-b196-fcd173ff7db4",
+   "ring": [
+    [
+     1383.29,
+     1187.27
+    ],
+    [
+     1373.12,
+     1196.45
+    ],
+    [
+     1372.96,
+     1196.32
+    ],
+    [
+     1368.67,
+     1200.09
+    ],
+    [
+     1360.24,
+     1189.22
+    ],
+    [
+     1374.21,
+     1177.12
+    ]
+   ],
+   "base": 13.06,
+   "top": 27.76,
+   "addr": "Zámecký vrch 463",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1371.58,
+  "y": 1188.59,
+  "a": 2.4278,
+  "L": 19.44,
+  "W": 13.9
+ },
+ "z": 13.66
+}

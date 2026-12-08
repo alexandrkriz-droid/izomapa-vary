@@ -1,0 +1,82 @@
+{
+ "nazev": "dům U tří mouřenínů",
+ "skupina": "7. várka: Vřídelní a Tržiště",
+ "druh": "památka",
+ "wikidata": "Q31516917",
+ "uskp": "22592/4-4146",
+ "lat": 50.2226558305,
+ "lon": 12.8821810535,
+ "foto": "Karlovy Vary dům U tří mouřenínů (03).jpg",
+ "commons": "U tří mouřenínů (Karlovy Vary)",
+ "wp": "Dům U Tří mouřenínů",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "d5cb96c6"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1444.74,
+  935.0
+ ],
+ "budovy": [
+  {
+   "oid": "d5cb96c6-25bd-42d8-a4c7-8ab990e68747",
+   "ring": [
+    [
+     1433.04,
+     945.72
+    ],
+    [
+     1433.51,
+     943.74
+    ],
+    [
+     1429.65,
+     937.17
+    ],
+    [
+     1454.71,
+     921.66
+    ],
+    [
+     1460.51,
+     932.82
+    ],
+    [
+     1441.53,
+     942.65
+    ],
+    [
+     1441.09,
+     944.71
+    ],
+    [
+     1435.12,
+     947.61
+    ],
+    [
+     1434.4,
+     946.33
+    ]
+   ],
+   "base": 8.23,
+   "top": 35.41,
+   "addr": "Tržiště 377",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1444.75,
+  "y": 935.12,
+  "a": -0.5494,
+  "L": 31.04,
+  "W": 12.55
+ },
+ "z": 8.83
+}

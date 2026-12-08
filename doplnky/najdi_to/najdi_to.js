@@ -17,9 +17,25 @@
     return inside;
   }
 
+  // vzdálenost bodu od svislé úsečky (cíl od země po vrchol: klik na střechu vysoké stavby se počítá)
+  let pxNaMetr = null;
+  function svisle(q) {
+    if (!q.vyska_m) return 0;
+    if (pxNaMetr == null) {
+      const I = window.Izomapa;
+      pxNaMetr = I?.latLonToImg ? I.latLonToImg(0, 0, 0)[1] - I.latLonToImg(0, 0, 1)[1] : 0;
+    }
+    return q.vyska_m * pxNaMetr;
+  }
+  function vzdalenost(q, x, y) {
+    const top = q.xy[1] - svisle(q);
+    const cy = Math.min(Math.max(y, top), q.xy[1]);
+    return Math.hypot(x - q.xy[0], y - cy);
+  }
+
   function matchQuestion(q, x, y) {
     const r = q.radius_px || 175;
-    if (q.xy && Math.hypot(x - q.xy[0], y - q.xy[1]) <= r) return { x: q.xy[0], y: q.xy[1] };
+    if (q.xy && vzdalenost(q, x, y) <= r) return { x: q.xy[0], y: q.xy[1] - svisle(q) / 2 };
     for (const t of q.targets || []) {
       if (t.type === 'point' && Math.hypot(x - t.xy[0], y - t.xy[1]) <= (t.radius_px || r)) return { x: t.xy[0], y: t.xy[1] };
       if (t.type === 'polygon' && t.points?.length >= 3 && pointInPolygon(x, y, t.points)) {

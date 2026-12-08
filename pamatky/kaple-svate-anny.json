@@ -1,0 +1,35 @@
+{
+ "nazev": "kaple svaté Anny",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340705",
+ "uskp": "18326/4-886",
+ "lat": 50.2249536,
+ "lon": 12.8787894,
+ "foto": "Schwarzova kaple2.JPG",
+ "commons": "Chapel of Saint Anne (Karlovy Vary) - Schwarzs chapel",
+ "wp": "Kaple svaté Anny (Karlovy Vary)",
+ "text": "kaple a kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "kaple",
+  "výklenková kaple"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1203.13,
+  1189.07
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1203.13,
+  "y": 1189.07,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 28.39
+}

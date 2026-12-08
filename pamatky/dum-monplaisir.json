@@ -1,0 +1,66 @@
+{
+ "nazev": "Dům Monplaisir",
+ "skupina": "19. várka: hotely a nedodělky",
+ "druh": "památka",
+ "wikidata": "Q139494082",
+ "uskp": "107499",
+ "lat": 50.224088888888886,
+ "lon": 12.881669444444444,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "85ba0efe"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1408.29,
+  1093.45
+ ],
+ "budovy": [
+  {
+   "oid": "85ba0efe-f2cd-49e6-8c91-824588b74f5e",
+   "ring": [
+    [
+     1419.15,
+     1090.36
+    ],
+    [
+     1417.08,
+     1099.92
+    ],
+    [
+     1396.41,
+     1094.99
+    ],
+    [
+     1398.83,
+     1084.97
+    ],
+    [
+     1418.7,
+     1089.67
+    ]
+   ],
+   "base": 18.73,
+   "top": 35.11,
+   "addr": "Zámecký vrch 414",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1407.95,
+  "y": 1092.42,
+  "a": 0.2341,
+  "L": 21.25,
+  "W": 10.35
+ },
+ "z": 19.33
+}

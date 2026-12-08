@@ -1,0 +1,86 @@
+{
+ "nazev": "Kostel svatého Urbana",
+ "skupina": "9. várka: zajímavosti",
+ "druh": "památka",
+ "wikidata": "Q19801133",
+ "uskp": "32766/4-902",
+ "lat": 50.2332,
+ "lon": 12.85028,
+ "foto": "Kostel sv. Urbana Karlovy Vary - Rybáře duben 2020 (1).jpg",
+ "commons": "Saint Urban church in Rybáře (Karlovy Vary)",
+ "wp": "Kostel svatého Urbana (Karlovy Vary)",
+ "text": "kostel v Karlových Varech",
+ "typ": [
+  "kostel"
+ ],
+ "oids": [
+  "3f08222a"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  -827.76,
+  2100.91
+ ],
+ "budovy": [
+  {
+   "oid": "3f08222a-ad56-4743-9b3c-5337937482b9",
+   "ring": [
+    [
+     -824.16,
+     2110.39
+    ],
+    [
+     -834.39,
+     2108.93
+    ],
+    [
+     -832.96,
+     2099.25
+    ],
+    [
+     -822.88,
+     2100.73
+    ],
+    [
+     -823.22,
+     2102.71
+    ],
+    [
+     -820.91,
+     2103.08
+    ],
+    [
+     -819.53,
+     2104.95
+    ],
+    [
+     -819.95,
+     2107.64
+    ],
+    [
+     -821.89,
+     2109.01
+    ],
+    [
+     -823.88,
+     2108.71
+    ]
+   ],
+   "base": -3.92,
+   "top": 7.21,
+   "addr": null,
+   "name": "svatý Urban"
+  }
+ ],
+ "ram": {
+  "x": -826.69,
+  "y": 2105.12,
+  "a": -2.9958,
+  "L": 14.12,
+  "W": 9.79
+ },
+ "z": -3.32
+}

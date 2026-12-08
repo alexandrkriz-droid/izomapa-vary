@@ -1,0 +1,94 @@
+{
+ "nazev": "Spa Resort Sanssouci - Green House",
+ "skupina": "14. várka: velké stavby",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.219294,
+ "lon": 12.889714,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "občanská stavba"
+ ],
+ "oids": [
+  "bad54e71"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1981.35,
+  563.26
+ ],
+ "budovy": [
+  {
+   "oid": "bad54e71-cb21-480b-9c55-7ed3f5789ae7",
+   "ring": [
+    [
+     1959.82,
+     568.6
+    ],
+    [
+     1953.0,
+     563.4
+    ],
+    [
+     1977.15,
+     532.08
+    ],
+    [
+     1983.86,
+     537.23
+    ],
+    [
+     1984.23,
+     536.75
+    ],
+    [
+     2012.0,
+     558.12
+    ],
+    [
+     1997.06,
+     577.67
+    ],
+    [
+     1998.0,
+     578.4
+    ],
+    [
+     1996.36,
+     580.62
+    ],
+    [
+     1995.42,
+     579.89
+    ],
+    [
+     1983.61,
+     594.97
+    ],
+    [
+     1955.87,
+     573.68
+    ]
+   ],
+   "base": 28.6,
+   "top": 38.55,
+   "addr": null,
+   "name": "Spa Resort Sanssouci - Green House"
+  }
+ ],
+ "ram": {
+  "x": 1981.08,
+  "y": 563.7,
+  "a": 2.2267,
+  "L": 46.56,
+  "W": 44.86
+ },
+ "z": 29.2
+}

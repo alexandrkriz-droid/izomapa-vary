@@ -1,0 +1,34 @@
+{
+ "nazev": "Chrámek kněžny Kuronské – Dorotein",
+ "skupina": "11. várka: vyhlídky a altány",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340386",
+ "uskp": "34295/4-879",
+ "lat": 50.2178006,
+ "lon": 12.8872531,
+ "foto": "KV-Pavillon-Dorotin.jpg",
+ "commons": "Dorotin altán",
+ "wp": "Dorotin altán",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "altán"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1806.05,
+  398.13
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1806.05,
+  "y": 398.13,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 9.73
+}

@@ -1,0 +1,86 @@
+{
+ "nazev": "Ohmannův výtahový dům",
+ "skupina": "19. várka: hotely a nedodělky",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "foto": null,
+ "wp": null,
+ "lat": 50.223779,
+ "lon": 12.883267,
+ "commons": "Zámecký vrch (Karlovy Vary)",
+ "text": "dům s výtahem u Zámecké věže na Zámeckém vrchu",
+ "typ": [
+  "obytný dům"
+ ],
+ "oids": [
+  "334b8547"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1522.1,
+  1059.19
+ ],
+ "budovy": [
+  {
+   "oid": "334b8547-63fd-47c1-b590-a67a71b92273",
+   "ring": [
+    [
+     1521.22,
+     1051.77
+    ],
+    [
+     1522.17,
+     1052.0
+    ],
+    [
+     1520.6,
+     1054.21
+    ],
+    [
+     1529.61,
+     1059.9
+    ],
+    [
+     1527.07,
+     1064.51
+    ],
+    [
+     1521.6,
+     1061.62
+    ],
+    [
+     1519.89,
+     1063.61
+    ],
+    [
+     1514.67,
+     1059.39
+    ],
+    [
+     1516.86,
+     1056.84
+    ],
+    [
+     1517.07,
+     1057.03
+    ]
+   ],
+   "base": 2.06,
+   "top": 11.76,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1522.92,
+  "y": 1059.56,
+  "a": 0.7096,
+  "L": 12.74,
+  "W": 10.49
+ },
+ "z": 2.66
+}

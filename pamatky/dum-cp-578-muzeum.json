@@ -1,0 +1,94 @@
+{
+ "nazev": "Dům čp. 578 - muzeum",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31518629",
+ "uskp": "24124/4-3978",
+ "lat": 50.2203799968,
+ "lon": 12.8798024575,
+ "foto": "Karlovy Vary, muzeum.jpg",
+ "commons": "Museum in Karlovy Vary",
+ "wp": null,
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova muzea"
+ ],
+ "oids": [
+  "5170fa54"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1275.3,
+  683.35
+ ],
+ "budovy": [
+  {
+   "oid": "5170fa54-4d42-4a92-bbfa-5f97894d5a40",
+   "ring": [
+    [
+     1259.27,
+     672.08
+    ],
+    [
+     1251.99,
+     665.51
+    ],
+    [
+     1263.02,
+     653.55
+    ],
+    [
+     1271.51,
+     661.28
+    ],
+    [
+     1273.4,
+     659.18
+    ],
+    [
+     1280.38,
+     665.35
+    ],
+    [
+     1278.37,
+     667.59
+    ],
+    [
+     1285.41,
+     673.87
+    ],
+    [
+     1276.6,
+     687.25
+    ],
+    [
+     1268.91,
+     680.59
+    ],
+    [
+     1270.04,
+     679.33
+    ],
+    [
+     1260.35,
+     670.86
+    ]
+   ],
+   "base": -0.56,
+   "top": 19.47,
+   "addr": "Nová louka 578",
+   "name": "Muzeum Karlovy Vary"
+  }
+ ],
+ "ram": {
+  "x": 1270.52,
+  "y": 669.33,
+  "a": 0.7232,
+  "L": 32.84,
+  "W": 19.02
+ },
+ "z": 0.04
+}

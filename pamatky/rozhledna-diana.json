@@ -1,0 +1,78 @@
+{
+ "nazev": "Rozhledna Diana",
+ "skupina": "1. várka: lázně",
+ "druh": "památka",
+ "wikidata": "Q783890",
+ "uskp": "15221/4-4129",
+ "lat": 50.219,
+ "lon": 12.8724,
+ "foto": "Karlovy Vary, horní stanice lanové dráhy Diana a rozhledna.jpg",
+ "commons": "Rozhledna Diana (Karlovy Vary)",
+ "wp": "Rozhledna Diana",
+ "text": "rozhledna v Karlových Varech",
+ "typ": [
+  "rozhledna"
+ ],
+ "oids": [
+  "f269d84b"
+ ],
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  747.98,
+  530.76
+ ],
+ "budovy": [
+  {
+   "oid": "f269d84b-addd-4997-b6c2-170c8c94c87e",
+   "ring": [
+    [
+     734.58,
+     531.53
+    ],
+    [
+     734.46,
+     524.36
+    ],
+    [
+     742.04,
+     524.38
+    ],
+    [
+     742.0,
+     531.4
+    ],
+    [
+     741.02,
+     531.73
+    ],
+    [
+     741.08,
+     532.46
+    ],
+    [
+     735.8,
+     532.57
+    ],
+    [
+     735.62,
+     531.56
+    ]
+   ],
+   "base": 159.56,
+   "top": 200.56,
+   "addr": null,
+   "name": "Rozhledna Diana"
+  }
+ ],
+ "ram": {
+  "x": 738.24,
+  "y": 528.47,
+  "a": 1.5734,
+  "L": 8.21,
+  "W": 7.58
+ },
+ "z": 160.16
+}

@@ -1,0 +1,86 @@
+{
+ "nazev": "Vyhlídka Karla IV. (rozhledna)",
+ "skupina": "11. várka: vyhlídky a altány",
+ "druh": "památka",
+ "wikidata": "Q11087180",
+ "uskp": "21667/4-4130",
+ "lat": 50.21632,
+ "lon": 12.880477,
+ "foto": "Karlovy Vary vyhlídka Karla IV. září 2022 (1).jpg",
+ "commons": "Vyhlidka Karla IV.",
+ "wp": "Vyhlídka Karla IV. (rozhledna)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "rozhledna"
+ ],
+ "oids": [
+  "4371509b"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1323.35,
+  234.42
+ ],
+ "budovy": [
+  {
+   "oid": "4371509b-5586-46fe-8824-115c5f2f868c",
+   "ring": [
+    [
+     1332.07,
+     237.38
+    ],
+    [
+     1328.66,
+     236.84
+    ],
+    [
+     1325.3,
+     238.84
+    ],
+    [
+     1321.41,
+     238.17
+    ],
+    [
+     1319.72,
+     235.09
+    ],
+    [
+     1320.43,
+     231.1
+    ],
+    [
+     1323.25,
+     229.18
+    ],
+    [
+     1327.23,
+     229.83
+    ],
+    [
+     1329.45,
+     233.4
+    ],
+    [
+     1332.77,
+     233.97
+    ]
+   ],
+   "base": 115.17,
+   "top": 124.78,
+   "addr": null,
+   "name": "vyhlídka Karla IV."
+  }
+ ],
+ "ram": {
+  "x": 1326.28,
+  "y": 234.34,
+  "a": 0.1706,
+  "L": 12.67,
+  "W": 9.21
+ },
+ "z": 115.77
+}

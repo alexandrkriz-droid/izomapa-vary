@@ -1,0 +1,74 @@
+{
+ "nazev": "vila Jelení",
+ "skupina": "19. várka: hotely a nedodělky",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.220149,
+ "lon": 12.877838,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "obytný dům"
+ ],
+ "oids": [
+  "a60daf11"
+ ],
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  1135.36,
+  657.8
+ ],
+ "budovy": [
+  {
+   "oid": "a60daf11-e3d9-4db4-8cb1-cb19408668b3",
+   "ring": [
+    [
+     1134.26,
+     668.8
+    ],
+    [
+     1126.69,
+     660.66
+    ],
+    [
+     1126.37,
+     657.36
+    ],
+    [
+     1135.96,
+     646.88
+    ],
+    [
+     1141.86,
+     652.38
+    ],
+    [
+     1141.21,
+     653.06
+    ],
+    [
+     1145.6,
+     657.19
+    ]
+   ],
+   "base": 28.94,
+   "top": 47.51,
+   "addr": "Mariánská 321",
+   "name": "vila Jelení"
+  }
+ ],
+ "ram": {
+  "x": 1135.18,
+  "y": 657.77,
+  "a": -0.7972,
+  "L": 17.06,
+  "W": 14.1
+ },
+ "z": 29.54
+}

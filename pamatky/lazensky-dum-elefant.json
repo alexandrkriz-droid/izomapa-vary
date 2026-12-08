@@ -1,0 +1,62 @@
+{
+ "nazev": "lázeňský dům Elefant",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31517338",
+ "uskp": "46198/4-4553",
+ "lat": 50.2217953842,
+ "lon": 12.88108197,
+ "foto": "Karlovy Vary 052.jpg",
+ "commons": "Elefant House (Karlovy Vary)",
+ "wp": "Dům Elefant",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "a4d7a95e"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1366.44,
+  839.85
+ ],
+ "budovy": [
+  {
+   "oid": "a4d7a95e-079e-48a5-9bdc-8bf3a9fefaa0",
+   "ring": [
+    [
+     1361.82,
+     837.24
+    ],
+    [
+     1350.25,
+     825.98
+    ],
+    [
+     1360.1,
+     816.41
+    ],
+    [
+     1372.29,
+     828.18
+    ]
+   ],
+   "base": 8.77,
+   "top": 30.02,
+   "addr": "Stará Louka 343",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1361.27,
+  "y": 827.08,
+  "a": 0.7718,
+  "L": 17.33,
+  "W": 13.79
+ },
+ "z": 9.37
+}

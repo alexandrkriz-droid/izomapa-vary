@@ -1,0 +1,8 @@
+{
+  "id": "lanovky",
+  "name": "Lanovky",
+  "version": "1.0.0",
+  "description": "Pozemní lanovky Diana a Imperial: dva vozy jezdí proti sobě po trase z OpenStreetMap a míjejí se ve výhybně (ilustrační provoz, jen ve dne).",
+  "hook": "overlay_hook.py",
+  "scripts": ["lanovky.js"]
+}

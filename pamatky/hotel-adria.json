@@ -1,0 +1,66 @@
+{
+ "nazev": "Hotel Adria",
+ "skupina": "19. várka: hotely a nedodělky",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.229588,
+ "lon": 12.865108,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "občanská stavba"
+ ],
+ "oids": [
+  "8abd8932"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  228.52,
+  1701.51
+ ],
+ "budovy": [
+  {
+   "oid": "8abd8932-fbcb-4c2e-8fa4-f76dca1a0689",
+   "ring": [
+    [
+     237.64,
+     1712.29
+    ],
+    [
+     236.96,
+     1712.72
+    ],
+    [
+     215.72,
+     1708.55
+    ],
+    [
+     219.77,
+     1689.98
+    ],
+    [
+     241.33,
+     1694.45
+    ]
+   ],
+   "base": -12.74,
+   "top": 5.57,
+   "addr": "Západní 1128",
+   "name": "Hotel Adria"
+  }
+ ],
+ "ram": {
+  "x": 228.53,
+  "y": 1701.5,
+  "a": -2.9372,
+  "L": 22.22,
+  "W": 19.01
+ },
+ "z": -12.14
+}

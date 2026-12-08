@@ -1,0 +1,98 @@
+{
+ "nazev": "Bazén hotelu Thermal",
+ "skupina": "23. várka: Thermal a bazén",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "foto": null,
+ "wp": null,
+ "lat": 50.228996,
+ "lon": 12.878731,
+ "commons": "Hotel Thermal (Karlovy Vary)",
+ "text": "venkovní termální bazén hotelu Thermal na skále nad hotelem (dva bazény, budova s terasami)",
+ "typ": [
+  "bazén"
+ ],
+ "oids": [
+  "064cd240"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1198.97,
+  1636.05
+ ],
+ "budovy": [
+  {
+   "oid": "064cd240-4f6f-4ee4-a783-a87148c33441",
+   "ring": [
+    [
+     1195.29,
+     1634.11
+    ],
+    [
+     1212.79,
+     1620.19
+    ],
+    [
+     1224.94,
+     1635.35
+    ],
+    [
+     1221.6,
+     1637.67
+    ],
+    [
+     1210.97,
+     1646.2
+    ],
+    [
+     1209.68,
+     1644.62
+    ],
+    [
+     1205.03,
+     1648.39
+    ],
+    [
+     1200.1,
+     1642.4
+    ],
+    [
+     1194.81,
+     1646.65
+    ],
+    [
+     1187.77,
+     1637.91
+    ],
+    [
+     1173.75,
+     1649.05
+    ],
+    [
+     1167.99,
+     1641.84
+    ],
+    [
+     1188.41,
+     1625.55
+    ]
+   ],
+   "base": 12.98,
+   "top": 27.67,
+   "addr": "I. P. Pavlova 2002",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1196.14,
+  "y": 1637.1,
+  "a": 2.9252,
+  "L": 57.02,
+  "W": 25.88
+ },
+ "z": 13.58
+}

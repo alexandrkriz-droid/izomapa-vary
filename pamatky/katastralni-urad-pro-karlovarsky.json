@@ -1,0 +1,78 @@
+{
+ "nazev": "Katastrální úřad pro Karlovarský kraj, Katastrální pracoviště Karlovy Vary",
+ "skupina": "20. várka: historické domy a úřady",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.232605,
+ "lon": 12.841989,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "občanská stavba"
+ ],
+ "oids": [
+  "4b55cb02"
+ ],
+ "ctverec": [
+  -1,
+  1
+ ],
+ "bod": [
+  -1418.38,
+  2035.11
+ ],
+ "budovy": [
+  {
+   "oid": "4b55cb02-961b-4b8c-9726-f5cffac7a732",
+   "ring": [
+    [
+     -1424.86,
+     2039.18
+    ],
+    [
+     -1443.26,
+     2022.93
+    ],
+    [
+     -1433.78,
+     2012.59
+    ],
+    [
+     -1407.49,
+     2036.31
+    ],
+    [
+     -1404.26,
+     2032.76
+    ],
+    [
+     -1393.91,
+     2042.07
+    ],
+    [
+     -1407.22,
+     2056.74
+    ],
+    [
+     -1425.7,
+     2040.13
+    ]
+   ],
+   "base": -15.92,
+   "top": 6.63,
+   "addr": "Sokolovská 875",
+   "name": "Katastrální úřad pro Karlovarský kraj, Katastrální pracoviště Karlovy Vary"
+  }
+ ],
+ "ram": {
+  "x": -1418.94,
+  "y": 2032.89,
+  "a": 0.7322,
+  "L": 49.5,
+  "W": 19.81
+ },
+ "z": -15.32
+}

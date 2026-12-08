@@ -1,0 +1,86 @@
+{
+ "nazev": "Dům Beseda",
+ "skupina": "5. várka: lázeňské domy a vily",
+ "druh": "památka",
+ "wikidata": "Q31515720",
+ "uskp": "20493/4-4127",
+ "lat": 50.22941,
+ "lon": 12.86577,
+ "foto": "Karlovy Vary dům Slovanské besedy 04.jpg",
+ "commons": "Dům Slovanské besedy (Karlovy Vary)",
+ "wp": "Dům Beseda",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "bytový dům"
+ ],
+ "oids": [
+  "35b00267"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  275.68,
+  1681.83
+ ],
+ "budovy": [
+  {
+   "oid": "35b00267-3b5e-441c-9625-a2e6b689ab39",
+   "ring": [
+    [
+     283.09,
+     1684.98
+    ],
+    [
+     281.04,
+     1683.95
+    ],
+    [
+     276.13,
+     1683.05
+    ],
+    [
+     275.03,
+     1688.29
+    ],
+    [
+     266.5,
+     1686.73
+    ],
+    [
+     268.94,
+     1674.79
+    ],
+    [
+     268.47,
+     1674.69
+    ],
+    [
+     269.76,
+     1668.38
+    ],
+    [
+     287.27,
+     1671.53
+    ],
+    [
+     284.49,
+     1684.85
+    ]
+   ],
+   "base": -11.21,
+   "top": 12.96,
+   "addr": "Jaltská 1107",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 276.79,
+  "y": 1679.13,
+  "a": 1.7488,
+  "L": 18.66,
+  "W": 17.94
+ },
+ "z": -10.61
+}

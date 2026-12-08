@@ -1,0 +1,78 @@
+{
+ "nazev": "hotel Palacký",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31515360",
+ "uskp": "28919/4-4558",
+ "lat": 50.2214550029,
+ "lon": 12.8803674598,
+ "foto": "Karlovy Vary, Palacký.jpg",
+ "commons": "Palacký House (Karlovy Vary)",
+ "wp": "Dům Palacký",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9f25221d"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1315.54,
+  802.21
+ ],
+ "budovy": [
+  {
+   "oid": "9f25221d-282d-4166-9160-1e9598185c55",
+   "ring": [
+    [
+     1303.07,
+     795.25
+    ],
+    [
+     1303.73,
+     794.33
+    ],
+    [
+     1300.08,
+     791.84
+    ],
+    [
+     1309.78,
+     778.16
+    ],
+    [
+     1321.31,
+     786.17
+    ],
+    [
+     1303.34,
+     806.77
+    ],
+    [
+     1299.68,
+     803.33
+    ],
+    [
+     1305.6,
+     797.06
+    ]
+   ],
+   "base": 9.65,
+   "top": 31.79,
+   "addr": "Stará Louka 339",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1307.07,
+  "y": 791.88,
+  "a": -0.8535,
+  "L": 27.34,
+  "W": 13.95
+ },
+ "z": 10.25
+}

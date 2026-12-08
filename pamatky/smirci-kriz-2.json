@@ -1,0 +1,34 @@
+{
+ "nazev": "Smírčí kříž",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340556",
+ "uskp": "32854/4-900",
+ "lat": 50.2203004,
+ "lon": 12.8900357,
+ "foto": "Karlovy Vary smírčí kříž Na Milíři 3.jpg",
+ "commons": "Penitence cross in Karlovy Vary – Na Milíři",
+ "wp": "Smírčí kříž – Na Milíři (Karlovy Vary)",
+ "text": "kříž a kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "smírčí kříž"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  2004.27,
+  674.55
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 2004.27,
+  "y": 674.55,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 50.67
+}

@@ -1,0 +1,62 @@
+{
+ "nazev": "Lázeňský dům Wolker",
+ "skupina": "6. várka: Tržiště, Stará louka a další",
+ "druh": "památka",
+ "wikidata": "Q31518562",
+ "uskp": "46834/4-4534",
+ "lat": 50.22291,
+ "lon": 12.883,
+ "foto": "Lázeňský dům Wolker.jpg",
+ "commons": null,
+ "wp": null,
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "a0931414"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1503.08,
+  963.1
+ ],
+ "budovy": [
+  {
+   "oid": "a0931414-b7d0-41a0-8d63-df755c27d92d",
+   "ring": [
+    [
+     1501.06,
+     976.95
+    ],
+    [
+     1490.53,
+     961.24
+    ],
+    [
+     1504.54,
+     950.41
+    ],
+    [
+     1515.2,
+     965.02
+    ]
+   ],
+   "base": 2.65,
+   "top": 30.85,
+   "addr": "Tržiště 35",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1502.8,
+  "y": 963.68,
+  "a": -2.2011,
+  "L": 19.39,
+  "W": 18.45
+ },
+ "z": 3.25
+}

@@ -1,0 +1,34 @@
+{
+ "nazev": "Smírčí kříž",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340601",
+ "uskp": "19874/4-4760",
+ "lat": 50.2203328,
+ "lon": 12.8746442,
+ "foto": "Karlovy Vary 1.JPG",
+ "commons": "Penitence cross in Karlovy Vary – at Findlater Obelisk",
+ "wp": "Smírčí kříž – u Findlaterova obelisku (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary, rejstříkové číslo 19874/4-4760",
+ "typ": [
+  "smírčí kříž"
+ ],
+ "oids": [],
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  907.84,
+  678.13
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 907.84,
+  "y": 678.13,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 101.36
+}

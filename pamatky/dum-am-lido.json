@@ -1,0 +1,86 @@
+{
+ "nazev": "dům Am Lido",
+ "skupina": "4. várka: Becherovka a historické domy",
+ "druh": "památka",
+ "wikidata": "Q37340310",
+ "uskp": "50860/4-5234",
+ "lat": 50.2335760696,
+ "lon": 12.8715298367,
+ "foto": "Dum Am Lido.jpg",
+ "commons": "Am Lido House (Karlovy Vary)",
+ "wp": "Dům Am Lido",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "2371feec"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  685.99,
+  2142.49
+ ],
+ "budovy": [
+  {
+   "oid": "2371feec-334f-4633-a023-65c61927383c",
+   "ring": [
+    [
+     676.83,
+     2144.56
+    ],
+    [
+     663.95,
+     2136.73
+    ],
+    [
+     675.71,
+     2116.46
+    ],
+    [
+     696.42,
+     2128.72
+    ],
+    [
+     689.92,
+     2139.73
+    ],
+    [
+     682.89,
+     2135.67
+    ],
+    [
+     682.89,
+     2135.41
+    ],
+    [
+     681.35,
+     2134.48
+    ],
+    [
+     679.8,
+     2137.15
+    ],
+    [
+     680.64,
+     2137.94
+    ]
+   ],
+   "base": -16.2,
+   "top": 9.74,
+   "addr": "nábřeží Jana Palacha 1217",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 680.06,
+  "y": 2132.75,
+  "a": -2.6071,
+  "L": 24.08,
+  "W": 23.61
+ },
+ "z": -15.6
+}

@@ -1,0 +1,36 @@
+{
+ "nazev": "Sloup se sousoším Nejsvětější Trojice",
+ "skupina": "10. várka: Zámecký vrch",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340614",
+ "uskp": "19913/4-873",
+ "lat": 50.2231071,
+ "lon": 12.8827438,
+ "foto": "Karlsbad IMG 6373.JPG",
+ "commons": "Holy Trinity Column in Karlovy Vary",
+ "wp": "Sloup Nejsvětější Trojice (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "trojiční sloup",
+  "mariánský sloup",
+  "morový sloup"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1484.83,
+  984.89
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1484.83,
+  "y": 984.89,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 9.89
+}

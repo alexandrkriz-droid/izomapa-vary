@@ -1,0 +1,34 @@
+{
+ "nazev": "Socha Hygie u Sadové kolonády",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": "Q84314734",
+ "uskp": null,
+ "lat": 50.2272844,
+ "lon": 12.8789944,
+ "foto": "Karlsbad Parkkolonnade - Pavillon 7.jpg",
+ "commons": "Statue of Hygieia in Karlovy Vary, Sadová kolonáda",
+ "wp": null,
+ "text": "socha Hygie u Sadové kolonády (1955), venkovní – náhrada za Hygii uvnitř Vřídelní kolonády (Alex 2. 12. 2026)",
+ "typ": [
+  "socha"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1217.73,
+  1446.79
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1217.73,
+  "y": 1446.79,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": -7.01
+}

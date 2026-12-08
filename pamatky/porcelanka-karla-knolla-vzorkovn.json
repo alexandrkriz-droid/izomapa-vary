@@ -1,0 +1,70 @@
+{
+ "nazev": "Porcelánka Karla Knolla - vzorkovna",
+ "skupina": "9. várka: zajímavosti",
+ "druh": "památka",
+ "wikidata": "Q38093291",
+ "uskp": "29239/4-5171",
+ "lat": 50.2359333,
+ "lon": 12.8476261,
+ "foto": "Bývalá vzorkovna porc. Knoll (2), Rybáře, Karlovy Vary.JPG",
+ "commons": "Sample room in Rybáře (Karlovy Vary)",
+ "wp": "Vzorkovna porcelánky Karla Knolla",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b37b0401"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  -1016.81,
+  2403.14
+ ],
+ "budovy": [
+  {
+   "oid": "b37b0401-16c3-495f-8635-6d58bdd83553",
+   "ring": [
+    [
+     -1022.92,
+     2417.4
+    ],
+    [
+     -1024.81,
+     2395.84
+    ],
+    [
+     -1005.52,
+     2394.17
+    ],
+    [
+     -1005.02,
+     2399.84
+    ],
+    [
+     -1004.45,
+     2399.79
+    ],
+    [
+     -1003.05,
+     2415.73
+    ]
+   ],
+   "base": -17.13,
+   "top": -6.84,
+   "addr": "Sokolovská 338",
+   "name": "Porcelánka Karla Knolla - vzorkovna"
+  }
+ ],
+ "ram": {
+  "x": -1013.93,
+  "y": 2405.79,
+  "a": 1.4834,
+  "L": 21.71,
+  "W": 19.94
+ },
+ "z": -16.53
+}

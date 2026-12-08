@@ -1,0 +1,28 @@
+{
+ "_pozn": "Filmový festival KVIFF (doplněk festival). Termín 61. ročníku z karlovyvary.cz (ověřeno 7. 12. 2026). Další roky podle pravidla: od prvního pátku v červenci 9 dní (2026: 3.–11. 7., 2027: 2.–10. 7.). Poloha koberce podle Alexových fotek (8. 12. 2026): podél fasády se vstupem do festivalového sálu, dav na náměstí směrem k řece.",
+ "enabled": true,
+ "nazev": "Mezinárodní filmový festival Karlovy Vary",
+ "rocniky": [
+  {
+   "rocnik": 61,
+   "od": "2027-07-02",
+   "do": "2027-07-10"
+  }
+ ],
+ "pravidlo": "prvni_patek_cervence_9_dni",
+ "koberec": {
+  "od": [
+   50.2284626,
+   12.876177
+  ],
+  "do": [
+   50.2282596,
+   12.876608
+  ],
+  "sirka": 8,
+  "dav": -1,
+  "globus": 8,
+  "_pozn": "Koberec před patou schodiště do festivalového sálu (modelar-x 8. 12. 2026: pata schodiště 50.228496,12.876215 – 50.228293,12.876646, kolmice k řece 216°), posunutý o 4,6 m k řece. dav = strana k řece; globus = socha s Křišťálovým glóbem (m od začátku)."
+ },
+ "zdroj": "https://www.karlovyvary.cz/en/61st-karlovy-vary-international-film-festival"
+}

@@ -1,0 +1,78 @@
+{
+ "nazev": "dům Petr Veliký",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31515075",
+ "uskp": "33006/4-4550",
+ "lat": 50.2213970398,
+ "lon": 12.8802326811,
+ "foto": "Karlovy Vary 054.jpg",
+ "commons": "Petr Veliký House (Karlovy Vary)",
+ "wp": "Dům Petr Veliký",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "lázeňský dům"
+ ],
+ "oids": [
+  "836bbf90"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1305.94,
+  795.81
+ ],
+ "budovy": [
+  {
+   "oid": "836bbf90-a46f-4369-8608-323c49005470",
+   "ring": [
+    [
+     1292.55,
+     789.34
+    ],
+    [
+     1293.65,
+     787.85
+    ],
+    [
+     1291.29,
+     786.24
+    ],
+    [
+     1301.44,
+     771.93
+    ],
+    [
+     1309.84,
+     777.98
+    ],
+    [
+     1299.8,
+     792.27
+    ],
+    [
+     1296.4,
+     789.87
+    ],
+    [
+     1295.35,
+     791.38
+    ]
+   ],
+   "base": 11.09,
+   "top": 37.0,
+   "addr": "Stará Louka 338",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1300.09,
+  "y": 782.85,
+  "a": 2.1877,
+  "L": 19.39,
+  "W": 10.43
+ },
+ "z": 11.69
+}

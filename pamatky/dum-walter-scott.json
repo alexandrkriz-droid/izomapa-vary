@@ -1,0 +1,70 @@
+{
+ "nazev": "dům Walter Scott",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31515215",
+ "uskp": "30683/4-4531",
+ "lat": 50.2230044,
+ "lon": 12.8817201,
+ "foto": "Karlovy Vary Walter Scott House (01).jpg",
+ "commons": "Walter Scott House",
+ "wp": "Dům Walter Scott",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "798c92b7"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1411.9,
+  973.54
+ ],
+ "budovy": [
+  {
+   "oid": "798c92b7-5eaa-47c0-95a9-d20a934ca0f7",
+   "ring": [
+    [
+     1410.23,
+     1016.84
+    ],
+    [
+     1409.54,
+     1017.08
+    ],
+    [
+     1406.72,
+     1010.06
+    ],
+    [
+     1417.37,
+     1006.16
+    ],
+    [
+     1420.09,
+     1013.78
+    ],
+    [
+     1410.47,
+     1017.52
+    ]
+   ],
+   "base": 24.41,
+   "top": 39.88,
+   "addr": "Pod Jelením skokem 399",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1413.47,
+  "y": 1012.0,
+  "a": 2.7906,
+  "L": 11.34,
+  "W": 8.29
+ },
+ "z": 25.01
+}

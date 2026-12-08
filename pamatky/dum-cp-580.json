@@ -1,0 +1,78 @@
+{
+ "nazev": "Dům čp. 580",
+ "skupina": "20. várka: historické domy a úřady",
+ "druh": "památka",
+ "wikidata": "Q37340467",
+ "uskp": "105011",
+ "lat": 50.2187089,
+ "lon": 12.8825692,
+ "foto": "Dum Marianskolazenska 31.jpg",
+ "commons": null,
+ "wp": null,
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "nájemní dům"
+ ],
+ "oids": [
+  "c3501f9a"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1472.39,
+  498.57
+ ],
+ "budovy": [
+  {
+   "oid": "c3501f9a-36f3-4fc1-a91f-36a043d301fa",
+   "ring": [
+    [
+     1479.47,
+     497.62
+    ],
+    [
+     1477.84,
+     498.82
+    ],
+    [
+     1478.67,
+     500.12
+    ],
+    [
+     1476.91,
+     501.4
+    ],
+    [
+     1476.0,
+     500.15
+    ],
+    [
+     1471.55,
+     503.3
+    ],
+    [
+     1464.08,
+     495.42
+    ],
+    [
+     1473.42,
+     488.76
+    ]
+   ],
+   "base": 7.8,
+   "top": 22.45,
+   "addr": "Mariánskolázeňská 580",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1472.33,
+  "y": 497.1,
+  "a": 0.9514,
+  "L": 12.32,
+  "W": 11.47
+ },
+ "z": 8.4
+}

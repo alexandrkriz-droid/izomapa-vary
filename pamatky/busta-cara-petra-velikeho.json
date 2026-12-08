@@ -1,0 +1,36 @@
+{
+ "nazev": "Busta cara Petra Velikého",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340578",
+ "uskp": "24844/4-897",
+ "lat": 50.2228217,
+ "lon": 12.8793512,
+ "foto": "KV-AP-Petershöhe-5.jpg",
+ "commons": "Petr I monument in Karlovy Vary",
+ "wp": "Busta Petra Velikého (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "skulptura"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1243.15,
+  953.34
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1243.15,
+  "y": 953.34,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 87.0,
+ "lat_wikidata": 50.2228353,
+ "lon_wikidata": 12.8793933
+}

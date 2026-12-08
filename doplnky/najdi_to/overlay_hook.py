@@ -93,6 +93,8 @@ def build_overlay(ctx: dict[str, Any]) -> dict[str, Any] | bool:
 
             if 'lat' in q and 'lon' in q:
                 q_sec['xy'] = list(project_xy(float(q['lat']), float(q['lon'])))
+            if q.get('vyska'):
+                q_sec['vyska_m'] = float(q['vyska'])
 
             targets_proj = []
             for t in q.get('targets') or []:

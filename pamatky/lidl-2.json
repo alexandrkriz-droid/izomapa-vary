@@ -1,0 +1,74 @@
+{
+ "nazev": "Lidl",
+ "skupina": "21. várka: nákupáky, haly a supermarkety",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.234702,
+ "lon": 12.87407,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "komerční budova"
+ ],
+ "oids": [
+  "de4d6253"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  866.94,
+  2266.99
+ ],
+ "budovy": [
+  {
+   "oid": "de4d6253-699e-4f5d-a0f8-dca15e3913a3",
+   "ring": [
+    [
+     888.19,
+     2288.86
+    ],
+    [
+     881.2,
+     2290.46
+    ],
+    [
+     835.1,
+     2263.33
+    ],
+    [
+     846.12,
+     2245.14
+    ],
+    [
+     847.0,
+     2245.65
+    ],
+    [
+     849.39,
+     2241.68
+    ],
+    [
+     898.91,
+     2270.86
+    ]
+   ],
+   "base": -21.44,
+   "top": -12.39,
+   "addr": "Vítězná 2117",
+   "name": "Lidl"
+  }
+ ],
+ "ram": {
+  "x": 867.0,
+  "y": 2267.09,
+  "a": -2.6091,
+  "L": 58.8,
+  "W": 25.91
+ },
+ "z": -20.84
+}

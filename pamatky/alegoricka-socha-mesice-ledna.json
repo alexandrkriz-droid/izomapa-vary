@@ -1,0 +1,34 @@
+{
+ "nazev": "alegorická socha měsíce ledna",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q78780491",
+ "uskp": "106999",
+ "lat": 50.225487,
+ "lon": 12.880993,
+ "foto": "Karlovy Vary Skalníkovy sady duben 2019 (2).jpg",
+ "commons": null,
+ "wp": null,
+ "text": "socha v obci Karlovy Vary, okres Karlovy Vary",
+ "typ": [
+  "socha"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1360.11,
+  1248.05
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1360.11,
+  "y": 1248.05,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 4.77
+}

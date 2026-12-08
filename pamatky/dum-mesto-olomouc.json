@@ -1,0 +1,86 @@
+{
+ "nazev": "dům Město Olomouc",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31516307",
+ "uskp": "103427",
+ "lat": 50.2201791,
+ "lon": 12.8806472,
+ "foto": "Dum Husovo namesti.jpg",
+ "commons": "Olomouc City House (Karlovy Vary)",
+ "wp": "Dům Město Olomouc",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "fa47688e"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1335.47,
+  661.13
+ ],
+ "budovy": [
+  {
+   "oid": "fa47688e-9b35-40dd-a47f-08a45d75154b",
+   "ring": [
+    [
+     1294.14,
+     650.41
+    ],
+    [
+     1286.4,
+     653.75
+    ],
+    [
+     1281.33,
+     642.67
+    ],
+    [
+     1289.85,
+     638.82
+    ],
+    [
+     1291.1,
+     641.4
+    ],
+    [
+     1298.07,
+     638.02
+    ],
+    [
+     1299.87,
+     640.16
+    ],
+    [
+     1301.23,
+     643.01
+    ],
+    [
+     1293.35,
+     646.4
+    ],
+    [
+     1292.62,
+     646.97
+    ]
+   ],
+   "base": -0.33,
+   "top": 14.0,
+   "addr": "Husovo náměstí 297",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1292.07,
+  "y": 644.58,
+  "a": 2.7172,
+  "L": 17.99,
+  "W": 12.33
+ },
+ "z": 0.27
+}

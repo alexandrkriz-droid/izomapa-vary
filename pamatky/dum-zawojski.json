@@ -1,0 +1,66 @@
+{
+ "nazev": "dům Zawojski",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31518002",
+ "uskp": "17153/4-4123",
+ "lat": 50.2236155288,
+ "lon": 12.8837885319,
+ "foto": "Karlovy Vary lázeňský dům Zawojski květen 2022.jpg",
+ "commons": "Hotel Felix Zawojski",
+ "wp": "Dům Felix Zawojski",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "lázeňský dům"
+ ],
+ "oids": [
+  "4d2ab0b1"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1559.25,
+  1041.11
+ ],
+ "budovy": [
+  {
+   "oid": "4d2ab0b1-3ccf-43f7-9066-62f406c2cdad",
+   "ring": [
+    [
+     1544.74,
+     1023.35
+    ],
+    [
+     1555.95,
+     1016.66
+    ],
+    [
+     1558.25,
+     1019.87
+    ],
+    [
+     1562.57,
+     1030.41
+    ],
+    [
+     1549.12,
+     1035.18
+    ]
+   ],
+   "base": 1.66,
+   "top": 28.2,
+   "addr": "Tržiště 29",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1553.24,
+  "y": 1025.76,
+  "a": 1.2162,
+  "L": 15.19,
+  "W": 14.27
+ },
+ "z": 2.26
+}

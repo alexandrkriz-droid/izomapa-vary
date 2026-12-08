@@ -1,0 +1,34 @@
+{
+ "nazev": "Findlaterův altán",
+ "skupina": "11. várka: vyhlídky a altány",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340300",
+ "uskp": "25325/4-878",
+ "lat": 50.2157667,
+ "lon": 12.8796803,
+ "foto": "Findlateruv chramek.jpg",
+ "commons": "Findlaterův altán",
+ "wp": "Findlaterův altán",
+ "text": "altán a kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "altán"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1266.59,
+  173.24
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1266.59,
+  "y": 173.24,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 97.4
+}

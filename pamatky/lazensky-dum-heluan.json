@@ -1,0 +1,78 @@
+{
+ "nazev": "Lázeňský dům Heluán",
+ "skupina": "7. várka: Vřídelní a Tržiště",
+ "druh": "památka",
+ "wikidata": "Q31518285",
+ "uskp": "12940/4-4537",
+ "lat": 50.2235973719,
+ "lon": 12.8823959829,
+ "foto": "Karlovy Vary dům Heluan (02).jpg",
+ "commons": "Heluan House (Karlovy Vary)",
+ "wp": "Dům Heluan",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "30ae11d2"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1460.05,
+  1039.11
+ ],
+ "budovy": [
+  {
+   "oid": "30ae11d2-166f-4c56-8d51-7f1fc07bb8de",
+   "ring": [
+    [
+     1468.29,
+     1045.38
+    ],
+    [
+     1451.5,
+     1044.94
+    ],
+    [
+     1451.88,
+     1033.27
+    ],
+    [
+     1452.75,
+     1027.45
+    ],
+    [
+     1457.14,
+     1027.83
+    ],
+    [
+     1461.65,
+     1030.39
+    ],
+    [
+     1461.84,
+     1031.93
+    ],
+    [
+     1468.53,
+     1032.4
+    ]
+   ],
+   "base": 11.12,
+   "top": 38.03,
+   "addr": "Tržiště 387",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1460.12,
+  "y": 1036.4,
+  "a": -1.5446,
+  "L": 17.52,
+  "W": 16.8
+ },
+ "z": 11.72
+}

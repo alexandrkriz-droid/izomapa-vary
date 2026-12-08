@@ -1,0 +1,146 @@
+{
+ "nazev": "Základní škola",
+ "skupina": "20. várka: historické domy a úřady",
+ "druh": "památka",
+ "wikidata": "Q31515495",
+ "uskp": "10848/4-5038",
+ "lat": 50.22813,
+ "lon": 12.86477,
+ "foto": "Moskevská street, elementary school, Karlovy Vary.jpg",
+ "commons": "Základní škola Karlovy Vary - Moskevská",
+ "wp": "Základní škola Dukelských hrdinů (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "školní budova"
+ ],
+ "oids": [
+  "3070e474",
+  "457f239e",
+  "42f650aa"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  204.45,
+  1540.3
+ ],
+ "budovy": [
+  {
+   "oid": "3070e474-115e-445f-b428-d69d9ae4ffb8",
+   "ring": [
+    [
+     193.01,
+     1541.71
+    ],
+    [
+     190.74,
+     1541.25
+    ],
+    [
+     193.09,
+     1529.98
+    ],
+    [
+     201.33,
+     1531.68
+    ],
+    [
+     201.83,
+     1529.32
+    ],
+    [
+     207.15,
+     1530.42
+    ],
+    [
+     206.64,
+     1532.83
+    ],
+    [
+     214.94,
+     1534.53
+    ],
+    [
+     212.57,
+     1545.84
+    ],
+    [
+     210.23,
+     1545.36
+    ],
+    [
+     209.8,
+     1547.43
+    ],
+    [
+     192.56,
+     1543.88
+    ]
+   ],
+   "base": -5.0,
+   "top": 12.78,
+   "addr": "Moskevská 1117",
+   "name": null
+  },
+  {
+   "oid": "457f239e-52b6-467c-a696-8fbca90c6b96",
+   "ring": [
+    [
+     200.14,
+     1496.27
+    ],
+    [
+     190.74,
+     1541.25
+    ],
+    [
+     178.98,
+     1538.83
+    ],
+    [
+     188.38,
+     1493.84
+    ]
+   ],
+   "base": -4.39,
+   "top": 27.71,
+   "addr": null,
+   "name": null
+  },
+  {
+   "oid": "42f650aa-4e5a-4d77-990e-53dcaba55ded",
+   "ring": [
+    [
+     233.58,
+     1503.23
+    ],
+    [
+     224.17,
+     1548.22
+    ],
+    [
+     212.57,
+     1545.84
+    ],
+    [
+     221.98,
+     1500.84
+    ]
+   ],
+   "base": -4.68,
+   "top": 25.93,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 206.06,
+  "y": 1522.09,
+  "a": 1.7768,
+  "L": 48.18,
+  "W": 46.17
+ },
+ "z": -4.4
+}

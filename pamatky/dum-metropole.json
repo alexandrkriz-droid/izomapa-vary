@@ -1,0 +1,98 @@
+{
+ "nazev": "dům Metropole",
+ "skupina": "8. várka: vily Westend",
+ "druh": "památka",
+ "wikidata": "Q37340415",
+ "uskp": "105065",
+ "lat": 50.2223861,
+ "lon": 12.8812808,
+ "foto": "Karlovy Vary - dům Metropole v ul. Pod Jelením skokem čp. 362 (4).jpg",
+ "commons": "Metropole house (Karlovy Vary)",
+ "wp": "Dům Metropol",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "9f309c27"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1380.61,
+  905.17
+ ],
+ "budovy": [
+  {
+   "oid": "9f309c27-6d3d-42a9-968a-00409d29ddd3",
+   "ring": [
+    [
+     1390.9,
+     909.86
+    ],
+    [
+     1380.87,
+     915.52
+    ],
+    [
+     1370.53,
+     899.91
+    ],
+    [
+     1373.65,
+     897.99
+    ],
+    [
+     1372.61,
+     896.47
+    ],
+    [
+     1372.91,
+     896.25
+    ],
+    [
+     1372.7,
+     895.9
+    ],
+    [
+     1374.88,
+     894.5
+    ],
+    [
+     1375.1,
+     894.84
+    ],
+    [
+     1375.41,
+     894.57
+    ],
+    [
+     1376.46,
+     896.09
+    ],
+    [
+     1379.22,
+     894.19
+    ],
+    [
+     1381.73,
+     894.73
+    ]
+   ],
+   "base": 21.54,
+   "top": 42.59,
+   "addr": "Pod Jelením skokem 362",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1380.1,
+  "y": 903.87,
+  "a": -2.1157,
+  "L": 21.44,
+  "W": 12.26
+ },
+ "z": 22.14
+}

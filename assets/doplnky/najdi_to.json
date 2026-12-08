@@ -1,0 +1,156 @@
+{
+  "_pozn": "Hra Najdi kamzíka (doplněk najdi_to, režim client). Souřadnice z modelů v pamatky/*.json, radius v metrech. 7. 12. 2026. vyska = výška cíle v m: zásah platí od země po vrchol.",
+  "enabled": true,
+  "title": "Najdi kamzíka",
+  "difficulties": {
+    "easy": {
+      "name": "Lehká (den)",
+      "time": 0.0,
+      "weather": "clear"
+    },
+    "medium": {
+      "name": "Střední (déšť a šero)",
+      "time": 0.5,
+      "weather": "rain"
+    },
+    "hard": {
+      "name": "Těžká (noc)",
+      "time": 1.0,
+      "weather": "clear"
+    }
+  },
+  "levels": [
+    {
+      "lvl": 1,
+      "text": "Dominanty lázní",
+      "camera": [
+        50.2245,
+        12.879,
+        1.6
+      ],
+      "questions": [
+        {
+          "id": "thermal",
+          "text": "Najdi hotel Thermal, betonový hotel filmového festivalu.",
+          "lat": 50.228784,
+          "lon": 12.876608,
+          "radius": 60,
+          "answer": "Hotel Thermal (1967–1976)",
+          "vyska": 65
+        },
+        {
+          "id": "mlynska",
+          "text": "Najdi Mlýnskou kolonádu se 124 sloupy.",
+          "lat": 50.22527778,
+          "lon": 12.88194444,
+          "radius": 45,
+          "answer": "Mlýnská kolonáda (Josef Zítek)",
+          "vyska": 12
+        },
+        {
+          "id": "pupp",
+          "text": "Najdi Grandhotel Pupp.",
+          "lat": 50.219444,
+          "lon": 12.878889,
+          "radius": 50,
+          "answer": "Grandhotel Pupp",
+          "vyska": 30
+        },
+        {
+          "id": "pravoslavny",
+          "text": "Najdi chrám s pěti zlatými cibulovitými kopulemi.",
+          "lat": 50.224644,
+          "lon": 12.874903,
+          "radius": 30,
+          "answer": "Pravoslavný chrám sv. Petra a Pavla",
+          "vyska": 30
+        }
+      ]
+    },
+    {
+      "lvl": 2,
+      "text": "Kolem Vřídla",
+      "camera": [
+        50.2232,
+        12.883,
+        0.9
+      ],
+      "questions": [
+        {
+          "id": "zamecka-vez",
+          "text": "Najdi Zámeckou věž, poslední zbytek hrádku Karla IV.",
+          "lat": 50.2237,
+          "lon": 12.8832,
+          "radius": 18,
+          "answer": "Zámecká věž",
+          "vyska": 30
+        },
+        {
+          "id": "magdalena",
+          "text": "Najdi barokní kostel nad Vřídlem od Dientzenhofera.",
+          "lat": 50.222699,
+          "lon": 12.884452,
+          "radius": 28,
+          "answer": "Kostel sv. Máří Magdalény",
+          "vyska": 40
+        },
+        {
+          "id": "trzni",
+          "text": "Najdi dřevěnou kolonádu ve švýcarském stylu.",
+          "lat": 50.2235729,
+          "lon": 12.8832615,
+          "radius": 25,
+          "answer": "Tržní kolonáda",
+          "vyska": 10
+        },
+        {
+          "id": "imperial-stanice",
+          "text": "Najdi horní stanici lanovky Imperial.",
+          "lat": 50.220586,
+          "lon": 12.884243,
+          "radius": 22,
+          "answer": "Lanovka Imperial – horní stanice",
+          "vyska": 12
+        }
+      ]
+    },
+    {
+      "lvl": 3,
+      "text": "Drobnosti a kamzík",
+      "camera": [
+        50.2232,
+        12.8815,
+        0.7
+      ],
+      "questions": [
+        {
+          "id": "sedm-planet",
+          "text": "Najdi barokní hrázděný dům U Sedmi planet na Tržišti.",
+          "lat": 50.223206,
+          "lon": 12.88252,
+          "radius": 12,
+          "answer": "Dům U Sedmi planet",
+          "vyska": 15
+        },
+        {
+          "id": "ohmann",
+          "text": "Najdi dům s věžičkami, ze kterého vede výtah k Zámecké věži.",
+          "lat": 50.223779,
+          "lon": 12.883267,
+          "radius": 14,
+          "answer": "Ohmannův výtahový dům",
+          "vyska": 25
+        },
+        {
+          "id": "kamzik",
+          "text": "Najdi sochu kamzíka na skále Jelení skok.",
+          "lat": 50.223264,
+          "lon": 12.880835,
+          "radius": 14,
+          "answer": "Socha kamzíka na Jelením skoku (kopie z roku 1986)",
+          "vyska": 24
+        }
+      ]
+    }
+  ]
+}

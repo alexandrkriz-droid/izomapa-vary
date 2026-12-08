@@ -1,0 +1,34 @@
+{
+ "nazev": "Socha Karla IV.",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340694",
+ "uskp": "19080/4-888",
+ "lat": 50.2281582,
+ "lon": 12.8797629,
+ "foto": "Karlovy Vary socha Karla IV (1739) 7.jpg",
+ "commons": "Statue of Charles IV in Karlovy Vary (I. P. Pavlova)",
+ "wp": "Socha Karla IV. (Karlovy Vary, 1739)",
+ "text": "socha z roku 1739 v Karlových Varech",
+ "typ": [
+  "socha"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1272.48,
+  1543.41
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1272.48,
+  "y": 1543.41,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 7.5
+}

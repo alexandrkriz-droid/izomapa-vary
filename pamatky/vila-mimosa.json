@@ -1,0 +1,78 @@
+{
+ "nazev": "vila Mimosa",
+ "skupina": "18. várka: vily v Křižíkově ulici",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.22288,
+ "lon": 12.870662,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "občanská stavba"
+ ],
+ "oids": [
+  "595d14ad"
+ ],
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  624.17,
+  959.78
+ ],
+ "budovy": [
+  {
+   "oid": "595d14ad-fe9c-4b10-98f1-079e4e501b1e",
+   "ring": [
+    [
+     631.82,
+     953.18
+    ],
+    [
+     631.66,
+     967.27
+    ],
+    [
+     616.5,
+     966.95
+    ],
+    [
+     616.7,
+     952.87
+    ],
+    [
+     621.65,
+     952.95
+    ],
+    [
+     621.71,
+     951.66
+    ],
+    [
+     626.9,
+     951.77
+    ],
+    [
+     626.83,
+     953.07
+    ]
+   ],
+   "base": 47.38,
+   "top": 65.03,
+   "addr": "Křižíkova 1319",
+   "name": "vila Mimosa"
+  }
+ ],
+ "ram": {
+  "x": 624.19,
+  "y": 959.43,
+  "a": 1.585,
+  "L": 15.47,
+  "W": 15.16
+ },
+ "z": 47.98
+}

@@ -1,0 +1,34 @@
+{
+ "nazev": "Socha Karla IV.",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340742",
+ "uskp": "14564/4-889",
+ "lat": 50.2235463,
+ "lon": 12.8856452,
+ "foto": "Socha Karla IV Karlovy Vary.jpg",
+ "commons": "Column of Charles IV in Karlovy Vary",
+ "wp": "Socha Karla IV. (Karlovy Vary, 1858)",
+ "text": "socha v Karlových Varech z roku 1858",
+ "typ": [
+  "sloup se sochou"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1691.51,
+  1033.46
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1691.51,
+  "y": 1033.46,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 29.0
+}

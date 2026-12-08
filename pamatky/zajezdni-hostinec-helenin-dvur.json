@@ -1,0 +1,62 @@
+{
+ "nazev": "zájezdní hostinec Helenin dvůr",
+ "skupina": "20. várka: historické domy a úřady",
+ "druh": "památka",
+ "wikidata": "Q37340495",
+ "uskp": "12091/4-4909",
+ "lat": 50.2206299509,
+ "lon": 12.8850285572,
+ "foto": "Zajezdni hostinec Helenin dvur.jpg",
+ "commons": "Helen’s Courtyard Inn (Karlovy Vary)",
+ "wp": "Helenin dvůr",
+ "text": "budova čp. 438 v Karlových Varech",
+ "typ": [
+  "hospoda"
+ ],
+ "oids": [
+  "ec0bbf83"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1647.58,
+  710.99
+ ],
+ "budovy": [
+  {
+   "oid": "ec0bbf83-f593-4148-af5c-62e070b37215",
+   "ring": [
+    [
+     1648.63,
+     705.67
+    ],
+    [
+     1633.23,
+     703.32
+    ],
+    [
+     1635.19,
+     690.69
+    ],
+    [
+     1650.65,
+     693.02
+    ]
+   ],
+   "base": 42.06,
+   "top": 53.92,
+   "addr": "Libušina 438",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1641.94,
+  "y": 698.17,
+  "a": 0.1514,
+  "L": 15.67,
+  "W": 12.81
+ },
+ "z": 42.66
+}

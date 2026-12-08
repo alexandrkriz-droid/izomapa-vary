@@ -1,0 +1,70 @@
+{
+ "nazev": "Hala pro míčové sporty",
+ "skupina": "21. várka: nákupáky, haly a supermarkety",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.223084,
+ "lon": 12.844741,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "občanská stavba"
+ ],
+ "oids": [
+  "48015a83"
+ ],
+ "ctverec": [
+  -1,
+  0
+ ],
+ "bod": [
+  -1222.34,
+  982.34
+ ],
+ "budovy": [
+  {
+   "oid": "48015a83-f4bd-4ebb-a28b-9b4ca93ab4af",
+   "ring": [
+    [
+     -1202.19,
+     1014.77
+    ],
+    [
+     -1217.54,
+     1004.85
+    ],
+    [
+     -1221.14,
+     1010.33
+    ],
+    [
+     -1262.27,
+     983.71
+    ],
+    [
+     -1238.05,
+     946.78
+    ],
+    [
+     -1181.56,
+     983.31
+    ]
+   ],
+   "base": -8.37,
+   "top": -0.22,
+   "addr": null,
+   "name": "Hala pro míčové sporty"
+  }
+ ],
+ "ram": {
+  "x": -1221.91,
+  "y": 983.51,
+  "a": 0.5744,
+  "L": 67.54,
+  "W": 44.19
+ },
+ "z": -7.77
+}

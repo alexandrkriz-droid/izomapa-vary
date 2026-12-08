@@ -1,0 +1,66 @@
+{
+ "nazev": "dům Embassy",
+ "skupina": "6. várka: Tržiště, Stará louka a další",
+ "druh": "památka",
+ "wikidata": "Q31514259",
+ "uskp": "40122/4-4536",
+ "lat": 50.2203426,
+ "lon": 12.8800312,
+ "foto": "Karlovy Vary, Embassy.jpg",
+ "commons": "Embassy (Karlovy Vary)",
+ "wp": "Dům Embassy",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d9b252b1"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1291.59,
+  679.21
+ ],
+ "budovy": [
+  {
+   "oid": "d9b252b1-5dde-4666-bfcf-5e3e2504d07e",
+   "ring": [
+    [
+     1292.96,
+     665.0
+    ],
+    [
+     1303.32,
+     671.8
+    ],
+    [
+     1287.52,
+     694.95
+    ],
+    [
+     1276.6,
+     687.25
+    ],
+    [
+     1289.63,
+     667.09
+    ]
+   ],
+   "base": -0.55,
+   "top": 20.23,
+   "addr": "Nová louka 296",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1289.65,
+  "y": 679.44,
+  "a": -0.9719,
+  "L": 28.03,
+  "W": 13.96
+ },
+ "z": 0.05
+}

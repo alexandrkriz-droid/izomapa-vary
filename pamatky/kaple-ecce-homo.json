@@ -1,0 +1,36 @@
+{
+ "nazev": "Kaple Ecce homo",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340593",
+ "uskp": "19544/4-887",
+ "lat": 50.2310964,
+ "lon": 12.8733984,
+ "foto": "Karlovy Vary kaplička svatého Vavřince.jpg",
+ "commons": "Chapel of Ecce Homo (Karlovy Vary, 1897)",
+ "wp": "Kaple Ecce homo (Karlovy Vary, 1897)",
+ "text": "kaplička v Karlových Varech",
+ "typ": [
+  "kaple"
+ ],
+ "oids": [],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  819.1,
+  1868.3
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 819.1,
+  "y": 1868.3,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": -9.56,
+ "lat_wikidata": 50.2315761,
+ "lon_wikidata": 12.8732458
+}

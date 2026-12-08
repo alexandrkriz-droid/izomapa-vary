@@ -1,0 +1,78 @@
+{
+ "nazev": "Dům Zlatý jelen",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q111036481",
+ "uskp": "106858",
+ "lat": 50.222430555555555,
+ "lon": 12.881536111111112,
+ "foto": "Karlovy Vary dům Zlatý jelen (02).jpg",
+ "commons": "Golden Deer (House, Karlovy Vary)",
+ "wp": "Dům Zlatý jelen",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "4e286cfc"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1398.79,
+  910.09
+ ],
+ "budovy": [
+  {
+   "oid": "4e286cfc-5a15-40ca-b987-939f9b13d7ab",
+   "ring": [
+    [
+     1398.69,
+     917.42
+    ],
+    [
+     1394.53,
+     909.55
+    ],
+    [
+     1399.19,
+     906.34
+    ],
+    [
+     1404.07,
+     913.78
+    ],
+    [
+     1400.78,
+     916.05
+    ],
+    [
+     1401.39,
+     916.9
+    ],
+    [
+     1399.92,
+     917.95
+    ],
+    [
+     1399.36,
+     917.07
+    ]
+   ],
+   "base": 18.28,
+   "top": 28.61,
+   "addr": "Luční vrch 358",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1399.25,
+  "y": 912.35,
+  "a": -2.1513,
+  "L": 10.11,
+  "W": 6.5
+ },
+ "z": 18.88
+}

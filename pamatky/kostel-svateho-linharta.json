@@ -1,0 +1,36 @@
+{
+ "nazev": "kostel svatého Linharta",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340724",
+ "uskp": "19189/4-869",
+ "lat": 50.208986666667,
+ "lon": 12.850068888889,
+ "foto": "Ruiny kostela sv. Linharta (1).jpg",
+ "commons": "Church of Saint Leonard (Karlovy Vary)",
+ "wp": "Kostel svatého Linharta (Karlovy Vary)",
+ "text": "zřícenina kostela v Karlových Varech",
+ "typ": [
+  "kostel",
+  "zřícenina kostela",
+  "zaniklá entita"
+ ],
+ "oids": [],
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  -842.8,
+  -576.46
+ ],
+ "budovy": [],
+ "ram": {
+  "x": -842.8,
+  "y": -576.46,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 126.42
+}

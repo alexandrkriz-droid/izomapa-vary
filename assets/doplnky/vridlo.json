@@ -1,0 +1,7 @@
+{
+  "_pozn": "Gejzír Vřídla v hale pod skleněným jehlanem Vřídelní kolonády (poloha = střed jehlanu z modelu vridelni-kolonada). Vřídlo: 73,4 °C, proud do ~12 m, ~2000 l/min (podklady-soukrome/obsah/prameny.json). pruduch = výška vrcholu jehlanu, odkud stoupá pára.",
+  "gejzir": [50.222964, 12.883768],
+  "vyska_proudu": 12,
+  "strecha": 14,
+  "pruduch": 26.5
+}

@@ -1,0 +1,62 @@
+{
+ "nazev": "dům Černý orel",
+ "skupina": "6. várka: Tržiště, Stará louka a další",
+ "druh": "památka",
+ "wikidata": "Q31517798",
+ "uskp": "10839/4-5032",
+ "lat": 50.2237751059,
+ "lon": 12.8838716621,
+ "foto": "Karlovy Vary, Černý orel.jpg",
+ "commons": "Černý orel (Karlovy Vary)",
+ "wp": "Dům Černý orel",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "0a5fbe0b"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1565.17,
+  1058.76
+ ],
+ "budovy": [
+  {
+   "oid": "0a5fbe0b-806e-420e-8247-b1f9c8388954",
+   "ring": [
+    [
+     1566.2,
+     1039.69
+    ],
+    [
+     1568.31,
+     1048.61
+    ],
+    [
+     1552.49,
+     1049.98
+    ],
+    [
+     1551.43,
+     1042.41
+    ]
+   ],
+   "base": 2.27,
+   "top": 19.06,
+   "addr": "Tržiště 27",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1559.71,
+  "y": 1045.54,
+  "a": 2.9595,
+  "L": 15.81,
+  "W": 9.15
+ },
+ "z": 2.87
+}

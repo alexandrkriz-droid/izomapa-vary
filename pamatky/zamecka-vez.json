@@ -1,0 +1,62 @@
+{
+ "nazev": "Zámecká věž",
+ "skupina": "10. várka: Zámecký vrch",
+ "druh": "památka",
+ "wikidata": "Q10937617",
+ "uskp": "15836/4-868",
+ "lat": 50.2237,
+ "lon": 12.8832,
+ "foto": "Tržní kolonáda a Zámecká věž.jpg",
+ "commons": "Zámecká věž (Karlovy Vary)",
+ "wp": "Zámecká věž",
+ "text": "Přestavěný hrad v Karlových Varech",
+ "typ": [
+  "hrad"
+ ],
+ "oids": [
+  "cc0168cd"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1517.32,
+  1050.45
+ ],
+ "budovy": [
+  {
+   "oid": "cc0168cd-2d9e-4064-895d-7f3ebe5a6855",
+   "ring": [
+    [
+     1522.78,
+     1049.61
+    ],
+    [
+     1517.07,
+     1057.03
+    ],
+    [
+     1509.05,
+     1049.84
+    ],
+    [
+     1515.4,
+     1042.5
+    ]
+   ],
+   "base": 2.38,
+   "top": 12.88,
+   "addr": "Zámecký vrch 431",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1516.24,
+  "y": 1049.77,
+  "a": 0.7309,
+  "L": 10.94,
+  "W": 9.7
+ },
+ "z": 2.98
+}

@@ -1,0 +1,35 @@
+{
+ "nazev": "Památník Friedricha Schillera",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340642",
+ "uskp": "44871/4-895",
+ "lat": 50.2169283,
+ "lon": 12.8881619,
+ "foto": "P9040309 Schiller´s Monument in Karlovy Vary Carlsbad.JPG",
+ "commons": "Friedrich Schiller memorial in Karlovy Vary",
+ "wp": "Pomník Friedricha Schillera (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "památník",
+  "pomník"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1870.79,
+  301.68
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1870.79,
+  "y": 301.68,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 7.4
+}

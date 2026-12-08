@@ -1,0 +1,90 @@
+{
+ "nazev": "Obchodní dům čp. 82",
+ "skupina": "7. várka: Vřídelní a Tržiště",
+ "druh": "památka",
+ "wikidata": "Q31518488",
+ "uskp": "36635/4-4503",
+ "lat": 50.22599,
+ "lon": 12.88207,
+ "foto": "Karlovy Vary OD Baťa (01).jpg",
+ "commons": "Obchodní dům Baťa (Karlovy Vary)",
+ "wp": "Obchodní dům Baťa (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "obchodní dům"
+ ],
+ "oids": [
+  "7073f2fb"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1436.83,
+  1303.67
+ ],
+ "budovy": [
+  {
+   "oid": "7073f2fb-730a-4355-8f96-adfe615cebbb",
+   "ring": [
+    [
+     1431.36,
+     1306.81
+    ],
+    [
+     1432.18,
+     1305.75
+    ],
+    [
+     1421.29,
+     1297.39
+    ],
+    [
+     1428.97,
+     1288.3
+    ],
+    [
+     1450.02,
+     1304.47
+    ],
+    [
+     1446.27,
+     1310.08
+    ],
+    [
+     1442.53,
+     1314.74
+    ],
+    [
+     1439.09,
+     1312.41
+    ],
+    [
+     1436.76,
+     1315.47
+    ],
+    [
+     1430.86,
+     1310.94
+    ],
+    [
+     1433.17,
+     1308.19
+    ]
+   ],
+   "base": 4.34,
+   "top": 33.02,
+   "addr": "Vřídelní 82",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1434.33,
+  "y": 1303.01,
+  "a": -2.4866,
+  "L": 27.54,
+  "W": 16.8
+ },
+ "z": 4.94
+}

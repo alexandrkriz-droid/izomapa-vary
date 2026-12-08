@@ -1,0 +1,35 @@
+{
+ "nazev": "Pomník Ludwiga van Beethovena",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340276",
+ "uskp": "29321/4-893",
+ "lat": 50.2162761,
+ "lon": 12.8906719,
+ "foto": "Karlovy Vary- Beethoven statue.jpg",
+ "commons": "Monument of Beethoven (Karlovy Vary)",
+ "wp": "Pomník Ludwiga van Beethovena (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "památník",
+  "socha"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  2049.59,
+  229.56
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 2049.59,
+  "y": 229.56,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 0.9
+}

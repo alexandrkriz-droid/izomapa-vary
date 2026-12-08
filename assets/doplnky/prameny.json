@@ -1,0 +1,176 @@
+{
+ "_pozn": "Karlovarské prameny pro doplněk prameny. Data z podklady-soukrome/obsah/prameny.json (souřadnice OSM, teploty a texty podle karlovyvary.cz a Wikipedie, ověřeno 7. 12. 2026). Fakta kontroluje Alex.",
+ "prameny": [
+  {
+   "cislo": 1,
+   "nazev": "Vřídlo",
+   "teplota": 73.4,
+   "kde": "Vřídelní kolonáda (pravý břeh Teplé, u Divadelního náměstí)",
+   "lat": 50.222816,
+   "lon": 12.883588,
+   "text": "Nejteplejší a nejvydatnější karlovarský pramen; tryská pod tlakem do výšky kolem 12 metrů. Jako jediný se dnes používá i ke koupelím a vyrábí se z něj vřídelní sůl.",
+   "zdroj": "https://www.karlovyvary.cz/en/hot-spring"
+  },
+  {
+   "cislo": 2,
+   "nazev": "Pramen Karla IV.",
+   "teplota": 65.8,
+   "kde": "Tržní kolonáda",
+   "lat": 50.223299,
+   "lon": 12.882897,
+   "text": "Jméno odkazuje k pověsti, že si tu císař Karel IV. léčil nemocné nohy; dříve se mu říkalo Žrout. Nad vývěrem visí bronzový reliéf objevení pramenů od Adolfa Zörklera.",
+   "zdroj": "https://www.karlovyvary.cz/en/charles-iv-spring-0"
+  },
+  {
+   "cislo": 3,
+   "nazev": "Dolní zámecký pramen",
+   "teplota": 48.6,
+   "kde": "Tržní kolonáda",
+   "lat": 50.223435,
+   "lon": 12.883075,
+   "text": "Jméno má podle polohy pod Zámeckou věží, „dolní“ proto, že vyvěrá níž a je chladnější než horní větev. Vývěr v roce 1809 zmizel a znovu se objevil až po 14 letech.",
+   "zdroj": "https://www.karlovyvary.cz/en/lower-castle-spring-0"
+  },
+  {
+   "cislo": 4,
+   "nazev": "Horní zámecký pramen",
+   "teplota": 51.1,
+   "kde": "Zámecká kolonáda (sloupový altán pod Zámeckou věží)",
+   "lat": 50.223786,
+   "lon": 12.88279,
+   "text": "Druhá větev Zámeckého pramene, jímaná poprvé roku 1769. V tuhé zimě 1784, kdy zamrzla městská voda, se jeho voda pouštěla do veřejných kašen.",
+   "zdroj": "https://www.karlovyvary.cz/en/upper-castle-spring-0"
+  },
+  {
+   "cislo": 5,
+   "nazev": "Tržní pramen",
+   "teplota": 63.8,
+   "kde": "Tržní kolonáda (půlkruhová apsida)",
+   "lat": 50.223568,
+   "lon": 12.883313,
+   "text": "Objevil se při stavebních pracích v dubnu 1838 a několikrát mizel, než ho zajistily hluboké vrty. Apsida, kde vyvěrá, se díky akustice používá ke koncertům.",
+   "zdroj": "https://www.karlovyvary.cz/en/market-spring-0"
+  },
+  {
+   "cislo": 6,
+   "nazev": "Mlýnský pramen",
+   "teplota": 57.8,
+   "kde": "Mlýnská kolonáda (pavilon vedle kolonády)",
+   "lat": 50.224826,
+   "lon": 12.882389,
+   "text": "Patří k nejstarším jímaným pramenům, znám od 16. století. Roku 1705 byl mezi prvními doporučen k pitné kúře a jeho lahvovaná voda se vyvážela do světa.",
+   "zdroj": "https://www.karlovyvary.cz/en/mill-colonnade"
+  },
+  {
+   "cislo": 7,
+   "nazev": "Pramen Rusalka",
+   "teplota": 60.6,
+   "kde": "Mlýnská kolonáda",
+   "lat": 50.225048,
+   "lon": 12.882252,
+   "text": "Původně vyvěral přímo ze dna Teplé, od poloviny 18. století se mu říkalo Nový pramen. V letech 1792–1793 nad ním vznikla první dřevěná promenádní hala ve Varech.",
+   "zdroj": "https://www.karlovyvary.cz/en/rusalka-spring-0"
+  },
+  {
+   "cislo": 8,
+   "nazev": "Pramen Kníže Václav I",
+   "teplota": 65.4,
+   "kde": "Mlýnská kolonáda (uvnitř promenádní haly)",
+   "lat": 50.225251,
+   "lon": 12.881927,
+   "text": "Objevil se roku 1784 pod Bernardovou skálou, proto se zprvu jmenoval Bernardův pramen. Tehdy tryskal přes 4 metry vysoko a srovnával se s Vřídlem.",
+   "zdroj": "https://www.karlovyvary.cz/en/prince-wenceslas-spring"
+  },
+  {
+   "cislo": 8,
+   "nazev": "Pramen Kníže Václav II",
+   "teplota": 58.6,
+   "kde": "Mlýnská kolonáda (na mostě přes Teplou před kolonádou)",
+   "lat": 50.225323,
+   "lon": 12.882068,
+   "text": "Druhý vývod téhož pramene; Zítkova kolonáda svedla vodu do dvou mís. Z vody se dříve vyráběla léčivá sůl.",
+   "zdroj": "https://www.karlovyvary.cz/en/prince-wenceslas-spring"
+  },
+  {
+   "cislo": 9,
+   "nazev": "Pramen Libuše",
+   "teplota": 61.5,
+   "kde": "Mlýnská kolonáda",
+   "lat": 50.225469,
+   "lon": 12.881604,
+   "text": "Objeven při stavbě Mlýnské kolonády v 70. letech 19. století; voda se do mísy sbíhá ze čtyř vývěrů pod orchestřištěm. Do roku 1947 nesl jméno Pramen Alžbětiných růží.",
+   "zdroj": "https://www.karlovyvary.cz/en/libuse-spring-0"
+  },
+  {
+   "cislo": 10,
+   "nazev": "Skalní pramen",
+   "teplota": 44.9,
+   "kde": "Mlýnská kolonáda (pavilon na jejím konci)",
+   "lat": 50.225834,
+   "lon": 12.881237,
+   "text": "Voda se čerpá z vrtů až 30 m hlubokých ve skále pod Bernardovou skálou. Tůni pod skálou se kdysi říkalo Koňská lázeň, protože se tu koupali koně.",
+   "zdroj": "https://www.karlovyvary.cz/en/rock-spring-0"
+  },
+  {
+   "cislo": 11,
+   "nazev": "Pramen Svoboda",
+   "teplota": 61.7,
+   "kde": "dřevěný altán u Lázní III",
+   "lat": 50.226081,
+   "lon": 12.880765,
+   "text": "Objeven na počátku 60. let 19. století při kopání základů Lázní III. Nejdřív se jmenoval Lázeňský, pak nesl jméno císaře Františka Josefa I.; současné jméno má od roku 1946.",
+   "zdroj": "https://www.karlovyvary.cz/en/freedom-spring-0"
+  },
+  {
+   "cislo": 12,
+   "nazev": "Sadový pramen",
+   "teplota": 39.1,
+   "kde": "Sadová kolonáda / Vojenský lázeňský ústav (Dvořákovy sady)",
+   "lat": 50.227422,
+   "lon": 12.8792,
+   "text": "Objeven roku 1852 při kopání základů Vojenského lázeňského ústavu, původně Císařský pramen. Má hodně oxidu uhličitého a příjemně nakyslou chuť.",
+   "zdroj": "https://www.karlovyvary.cz/en/park-spring-0"
+  },
+  {
+   "cislo": 13,
+   "nazev": "Pramen Dorotka",
+   "teplota": 13,
+   "kde": "pavilon Dorotka u Parkhotelu Richmond (mimo centrum, veřejnosti nepřístupný od 2012)",
+   "lat": 50.218322,
+   "lon": 12.888472,
+   "text": "Spíš silný vývěr suchého oxidu uhličitého s malým množstvím vody než klasický pramen. Dnes slouží jen k měření v síti sledování plynů v západních Čechách.",
+   "zdroj": "https://www.karlovyvary.cz/en/dorotka-spring",
+   "teplota_cca": true
+  },
+  {
+   "cislo": 14,
+   "nazev": "Pramen Štěpánka",
+   "teplota": 14.2,
+   "kde": "Altán Aloise Kleina v parku před Parkhotelem Richmond (mimo centrum)",
+   "lat": 50.216649,
+   "lon": 12.889914,
+   "text": "Pojmenován po rakouské korunní princezně Štěpánce. Jímán 1884, počátkem 20. století zanikl a znovu se objevil ve vrtu z roku 1993.",
+   "zdroj": "https://www.karlovyvary.cz/en/stepanka-spring"
+  },
+  {
+   "cislo": 15,
+   "nazev": "Hadí pramen",
+   "teplota": 28.1,
+   "kde": "Sadová kolonáda (Dvořákovy sady)",
+   "lat": 50.227124,
+   "lon": 12.878722,
+   "text": "Nejmladší zpřístupněný pramen, jímaný v roce 2001. Jméno má po užovkách, kterých bývalo za kolonádami hodně; voda vytéká z hadovitého sloupku s vázou.",
+   "zdroj": "https://www.karlovyvary.cz/en/snake-spring-0"
+  },
+  {
+   "cislo": 16,
+   "nazev": "Železnatý pramen",
+   "teplota": 11.9,
+   "kde": "kolonáda Železnatého pramene, severní část města (mimo centrum)",
+   "lat": 50.231067,
+   "lon": 12.87459,
+   "text": "Nejstudenější karlovarský pramen s vysokým obsahem železa a arsenu. K pitné kúře slouží od roku 1856 na doporučení dr. Rudolfa Mannla.",
+   "zdroj": "https://www.karlovyvary.cz/en/ferrous-spring"
+  }
+ ]
+}

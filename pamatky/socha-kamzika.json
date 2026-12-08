@@ -1,0 +1,34 @@
+{
+ "nazev": "Socha kamzíka na skále Jelení skok",
+ "skupina": "11. várka: vyhlídky a altány",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": "Q74740279",
+ "uskp": null,
+ "lat": 50.223264,
+ "lon": 12.880835,
+ "foto": "Kamzík - panoramio.jpg",
+ "commons": "Statue of chamois at Jelení skok",
+ "wp": null,
+ "text": "bronzová socha kamzíka na skále Jelení skok, symbol Karlových Varů",
+ "typ": [
+  "socha"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1348.85,
+  1002.24
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1348.85,
+  "y": 1002.24,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 54.1
+}

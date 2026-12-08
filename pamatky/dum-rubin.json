@@ -1,0 +1,78 @@
+{
+ "nazev": "dům Rubín",
+ "skupina": "7. várka: Vřídelní a Tržiště",
+ "druh": "památka",
+ "wikidata": "Q31514947",
+ "uskp": "34615/4-4532",
+ "lat": 50.2259,
+ "lon": 12.88216,
+ "foto": "Karlovy Vary, Rubín.jpg",
+ "commons": "Ruby House (Karlovy Vary)",
+ "wp": "Dům Rubín",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f142d857"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1443.24,
+  1293.72
+ ],
+ "budovy": [
+  {
+   "oid": "f142d857-994b-4c4c-a0b0-ea093fdfa6b0",
+   "ring": [
+    [
+     1446.34,
+     1301.66
+    ],
+    [
+     1428.85,
+     1288.13
+    ],
+    [
+     1435.73,
+     1279.84
+    ],
+    [
+     1452.7,
+     1293.12
+    ],
+    [
+     1450.5,
+     1295.98
+    ],
+    [
+     1451.31,
+     1296.58
+    ],
+    [
+     1449.36,
+     1299.2
+    ],
+    [
+     1448.59,
+     1298.64
+    ]
+   ],
+   "base": 4.81,
+   "top": 30.46,
+   "addr": "Vřídelní 83",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1441.21,
+  "y": 1290.97,
+  "a": -2.4776,
+  "L": 22.97,
+  "W": 10.77
+ },
+ "z": 5.41
+}

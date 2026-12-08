@@ -1,0 +1,191 @@
+{
+ "_pozn": "Procházkové trasy (doplněk trasy). Zastavení a texty z rešerše podklady-soukrome/obsah/trasy.json (web města karlovyvary.cz, ověřeno 7. 12. 2026), souřadnice z OpenStreetMap/Overture a Wikidat (Findlaterův obelisk Q73400688). Čára vede po pěšinách z OSM (ODbL) nejkratší pěší cestou mezi zastaveními – ilustrační, ne přesná stopa značené trasy. Vyrobeno nastroje/trasy_router.py.",
+ "trasy": [
+  {
+   "id": "vyhlidky",
+   "cislo": 1,
+   "nazev": "Nejkrásnější vyhlídky: Diana – Jelení skok – Vřídlo",
+   "popis": "Lanovkou od Grandhotelu Pupp na Dianu a pěšky z kopce přes vyhlídky nad městem zpět k Vřídlu.",
+   "delka_km": 3.0,
+   "znaceni": "modrá (Diana – Rozcestí pod Dianou), žlutá (k restauraci Jelení skok), zbytek neuveden",
+   "zdroj": "https://www.karlovyvary.cz/cs/nejkrasnejsi-vyhlidky",
+   "body": [
+    {
+     "nazev": "Rozhledna Diana",
+     "lat": 50.218978,
+     "lon": 12.872236
+    },
+    {
+     "nazev": "Restaurace Jelení skok",
+     "lat": 50.223121,
+     "lon": 12.879171
+    },
+    {
+     "nazev": "Petrova výšina",
+     "lat": 50.222783,
+     "lon": 12.878885
+    },
+    {
+     "nazev": "Mayerův gloriet",
+     "lat": 50.222706,
+     "lon": 12.879931
+    },
+    {
+     "nazev": "Jelení skok (socha kamzíka)",
+     "lat": 50.223223,
+     "lon": 12.880817
+    },
+    {
+     "nazev": "Vřídlo",
+     "lat": 50.222892,
+     "lon": 12.883456
+    }
+   ],
+   "preferuj": [
+    "blue",
+    "yellow"
+   ]
+  },
+  {
+   "id": "vychazka13",
+   "cislo": 2,
+   "nazev": "Vycházka třináctá: Zámecký vrch – Diana",
+   "popis": "Pěší výstup ze Zámeckého vrchu lesem k rozhledně Diana, kde je horní stanice lanovky.",
+   "delka_km": 2.4,
+   "doba_min": 40,
+   "prevyseni_m": 130,
+   "znaceni": "neuvedeno (městská vycházka)",
+   "zdroj": "https://www.karlovyvary.cz/cs/vychazka-trinacta",
+   "body": [
+    {
+     "nazev": "Sovova stezka",
+     "lat": 50.223332,
+     "lon": 12.877443
+    },
+    {
+     "nazev": "Sovova stezka",
+     "lat": 50.220377,
+     "lon": 12.868741,
+     "pruchozi": true
+    },
+    {
+     "nazev": "chata Lesní pobožnost",
+     "lat": 50.217363,
+     "lon": 12.866443
+    },
+    {
+     "nazev": "chata Přátelství",
+     "lat": 50.215786,
+     "lon": 12.868917
+    },
+    {
+     "nazev": "Rozhledna Diana",
+     "lat": 50.218978,
+     "lon": 12.872236
+    }
+   ]
+  },
+  {
+   "id": "karlova",
+   "cislo": 3,
+   "nazev": "Karlova vyhlídka (Vyhlídka Karla IV.)",
+   "popis": "Krátký prudký výstup od Poštovního dvora k cihlové pseudogotické věži z roku 1876 na Jižním vrchu (514 m).",
+   "delka_km": 1.2,
+   "znaceni": "žlutá",
+   "zdroj": "https://www.karlovyvary.cz/en/lookout-charles-iv",
+   "body": [
+    {
+     "nazev": "Poštovní dvůr",
+     "lat": 50.214224,
+     "lon": 12.890083
+    },
+    {
+     "nazev": "Vyhlídka Karla IV.",
+     "lat": 50.216244,
+     "lon": 12.880566
+    }
+   ],
+   "preferuj": [
+    "yellow"
+   ]
+  },
+  {
+   "id": "findlater",
+   "cislo": 4,
+   "nazev": "Findlaterův obelisk",
+   "popis": "Cesta z centra po žluté přes Petrovu výšinu k osmimetrovému pískovcovému obelisku z roku 1804.",
+   "delka_km": null,
+   "znaceni": "žlutá (od Vřídla)",
+   "zdroj": "https://www.karlovyvary.cz/en/findlaters-obelisk",
+   "body": [
+    {
+     "nazev": "Vřídlo",
+     "lat": 50.222892,
+     "lon": 12.883456
+    },
+    {
+     "nazev": "Petrova výšina",
+     "lat": 50.222783,
+     "lon": 12.878885
+    },
+    {
+     "nazev": "sanatorium Myslivna",
+     "lat": 50.221764,
+     "lon": 12.87475
+    },
+    {
+     "nazev": "Findlaterův obelisk",
+     "lat": 50.2206056,
+     "lon": 12.8746617
+    }
+   ],
+   "preferuj": [
+    "yellow"
+   ]
+  },
+  {
+   "id": "vychazka6",
+   "cislo": 5,
+   "nazev": "Vycházka šestá: Jelení skok – Malé Versailles – pravoslavný chrám",
+   "popis": "Pohodová cesta z kopce od mezistanice lanovky lesem kolem Myslivny k jezírku u Malého Versailles a k ruskému chrámu.",
+   "delka_km": 1.5,
+   "doba_min": 25,
+   "znaceni": "neuvedeno (městská vycházka)",
+   "zdroj": "https://www.karlovyvary.cz/cs/vychazka-sesta",
+   "body": [
+    {
+     "nazev": "mezistanice lanovky Jelení skok",
+     "lat": 50.220108,
+     "lon": 12.87504
+    },
+    {
+     "nazev": "sanatorium Myslivna",
+     "lat": 50.221764,
+     "lon": 12.87475
+    },
+    {
+     "nazev": "Fibichova pěšina",
+     "lat": 50.221248,
+     "lon": 12.871834,
+     "pruchozi": true
+    },
+    {
+     "nazev": "Křižíkova ulice",
+     "lat": 50.223016,
+     "lon": 12.872187,
+     "pruchozi": true
+    },
+    {
+     "nazev": "jezírko u Malého Versailles",
+     "lat": 50.223788,
+     "lon": 12.873603
+    },
+    {
+     "nazev": "Chrám sv. Petra a Pavla",
+     "lat": 50.224644,
+     "lon": 12.874903
+    }
+   ]
+  }
+ ]
+}

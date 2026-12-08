@@ -1,0 +1,82 @@
+{
+ "nazev": "dům Mona Lisa",
+ "skupina": "5. várka: lázeňské domy a vily",
+ "druh": "památka",
+ "wikidata": "Q37340325",
+ "uskp": "50859/4-5235",
+ "lat": 50.2337915033,
+ "lon": 12.8713229263,
+ "foto": "Dum Mona Lisa.jpg",
+ "commons": "Mona Lisa House (Karlovy Vary)",
+ "wp": "Dům Mona Lisa",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "09e64877"
+ ],
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  671.25,
+  2166.31
+ ],
+ "budovy": [
+  {
+   "oid": "09e64877-4595-47a7-9bf9-a817ca5ade0f",
+   "ring": [
+    [
+     679.65,
+     2158.44
+    ],
+    [
+     673.01,
+     2169.61
+    ],
+    [
+     651.86,
+     2156.79
+    ],
+    [
+     663.95,
+     2136.73
+    ],
+    [
+     676.83,
+     2144.56
+    ],
+    [
+     673.15,
+     2150.86
+    ],
+    [
+     672.75,
+     2150.96
+    ],
+    [
+     672.02,
+     2150.53
+    ],
+    [
+     670.52,
+     2153.1
+    ]
+   ],
+   "base": -16.61,
+   "top": 9.69,
+   "addr": "nábřeží Jana Palacha 1211",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 668.48,
+  "y": 2153.17,
+  "a": 0.5449,
+  "L": 24.79,
+  "W": 23.42
+ },
+ "z": -16.01
+}

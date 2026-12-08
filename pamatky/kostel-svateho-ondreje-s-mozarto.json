@@ -1,0 +1,97 @@
+{
+ "nazev": "kostel svatého Ondřeje s Mozartovými sady",
+ "skupina": "16. várka: kostely a kaple",
+ "druh": "památka",
+ "wikidata": "Q31514465",
+ "uskp": "37382/4-871",
+ "lat": 50.227404,
+ "lon": 12.881767,
+ "foto": "Karlovy Vary kostel svatého Ondřeje (1).jpg",
+ "commons": "Church of Saint Andrew (Karlovy Vary)",
+ "wp": "Kostel svatého Ondřeje (Karlovy Vary)",
+ "text": "kostel v Karlových Varech",
+ "typ": [
+  "kostel",
+  "kaple"
+ ],
+ "oids": [
+  "d577c715",
+  "6135c4f7"
+ ],
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1415.24,
+  1460.02
+ ],
+ "budovy": [
+  {
+   "oid": "d577c715-026d-421b-a8a3-a3999e9eaad5",
+   "ring": [
+    [
+     1410.88,
+     1468.67
+    ],
+    [
+     1406.85,
+     1466.89
+    ],
+    [
+     1407.31,
+     1462.74
+    ],
+    [
+     1414.65,
+     1451.0
+    ],
+    [
+     1422.48,
+     1455.96
+    ],
+    [
+     1415.06,
+     1467.75
+    ]
+   ],
+   "base": 14.5,
+   "top": 23.31,
+   "addr": "Ondřejská 2",
+   "name": "svatý Ondřej"
+  },
+  {
+   "oid": "6135c4f7-a6b0-41b1-abf7-917e939c652e",
+   "ring": [
+    [
+     1410.9,
+     1448.08
+    ],
+    [
+     1414.65,
+     1451.0
+    ],
+    [
+     1407.52,
+     1462.41
+    ],
+    [
+     1403.63,
+     1459.69
+    ]
+   ],
+   "base": 12.9,
+   "top": 21.9,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1412.01,
+  "y": 1459.46,
+  "a": -1.0091,
+  "L": 18.08,
+  "W": 14.0
+ },
+ "z": 13.5
+}

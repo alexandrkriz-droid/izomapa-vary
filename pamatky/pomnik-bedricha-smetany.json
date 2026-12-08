@@ -1,0 +1,34 @@
+{
+ "nazev": "Pomník Bedřicha Smetany",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340683",
+ "uskp": "18594/4-892",
+ "lat": 50.2161883,
+ "lon": 12.8891461,
+ "foto": "Pomnik Bedricha Smetany.jpg",
+ "commons": "Monument of Bedřich Smetana (Karlovy Vary)",
+ "wp": "Pomník Bedřicha Smetany (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "pomník"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1940.9,
+  219.85
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1940.9,
+  "y": 219.85,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 3.0
+}

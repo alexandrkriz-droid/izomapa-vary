@@ -1,0 +1,8 @@
+{
+  "id": "prameny",
+  "name": "Prameny",
+  "version": "1.0.0",
+  "description": "Karlovarské léčivé prameny jako ikonky s číslem; kliknutím karta s názvem, teplotou, místem a krátkým textem se zdrojem. Vrstva jde vypnout v menu.",
+  "hook": "overlay_hook.py",
+  "scripts": ["prameny.js"]
+}

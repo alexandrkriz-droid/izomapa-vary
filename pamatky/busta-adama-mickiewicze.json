@@ -1,0 +1,36 @@
+{
+ "nazev": "Busta Adama Mickiewicze",
+ "skupina": "12. várka: sochy a pomníky",
+ "druh": "drobná památka (bez budovy)",
+ "wikidata": "Q37340674",
+ "uskp": "17491/4-896",
+ "lat": 50.2171626,
+ "lon": 12.8894976,
+ "foto": "Memorial to Adam Mickiewicz in Karlovy Vary.jpg",
+ "commons": "Bust of Adam Mickiewicz (Karlovy Vary)",
+ "wp": "Busta Adama Mickiewicze (Karlovy Vary)",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "skulptura"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1965.94,
+  327.59
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1965.94,
+  "y": 327.59,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": -0.85,
+ "lat_wikidata": 50.2171047,
+ "lon_wikidata": 12.8895439
+}

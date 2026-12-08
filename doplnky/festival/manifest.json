@@ -1,0 +1,8 @@
+{
+  "id": "festival",
+  "name": "Filmový festival",
+  "version": "1.0.0",
+  "description": "V době Mezinárodního filmového festivalu (začátek července) červený koberec před hotelem Thermal se zábranami, davem fanoušků, fotografy s blesky a hvězdami; v noci reflektory. Mimo termín nic. Náhled kdykoli přes ?festival v adrese.",
+  "hook": "overlay_hook.py",
+  "scripts": ["festival.js"]
+}

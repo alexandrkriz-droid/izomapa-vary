@@ -1,0 +1,66 @@
+{
+ "nazev": "Dům čp. 382",
+ "skupina": "20. várka: historické domy a úřady",
+ "druh": "památka",
+ "wikidata": "Q31516779",
+ "uskp": "19695/4-4562",
+ "lat": 50.22308636,
+ "lon": 12.88247954,
+ "foto": "Mestansky dum Trziste 33.jpg",
+ "commons": "Seven Planets House (Karlovy Vary)",
+ "wp": "Dům Sedm planet",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "da1f46a1"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1466.0,
+  982.6
+ ],
+ "budovy": [
+  {
+   "oid": "da1f46a1-533a-48c7-a784-b1569d1048ce",
+   "ring": [
+    [
+     1454.59,
+     984.68
+    ],
+    [
+     1454.82,
+     979.7
+    ],
+    [
+     1455.4,
+     980.04
+    ],
+    [
+     1474.65,
+     980.46
+    ],
+    [
+     1474.47,
+     985.2
+    ]
+   ],
+   "base": 9.29,
+   "top": 22.46,
+   "addr": "Tržiště 382",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1464.62,
+  "y": 982.57,
+  "a": -3.1033,
+  "L": 19.89,
+  "W": 4.99
+ },
+ "z": 9.89
+}

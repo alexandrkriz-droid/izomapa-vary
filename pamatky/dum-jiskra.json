@@ -1,0 +1,71 @@
+{
+ "nazev": "dům Jiskra",
+ "skupina": "15. várka: lázeňské domy",
+ "druh": "památka",
+ "wikidata": "Q31517111",
+ "uskp": "22377/4-4134",
+ "lat": 50.2201667005,
+ "lon": 12.8795592438,
+ "foto": "Karlovy Vary dům Jiskra (01).jpg",
+ "commons": "Jiskra Spa House (Karlovy Vary)",
+ "wp": "Dům Jiskra",
+ "text": "kulturní památka České republiky na území obce Karlovy Vary",
+ "typ": [
+  "lázeňský dům",
+  "budova hotelu"
+ ],
+ "oids": [
+  "c8448909"
+ ],
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1257.97,
+  659.76
+ ],
+ "budovy": [
+  {
+   "oid": "c8448909-fab6-415a-b7cc-fb8c8b8f3f24",
+   "ring": [
+    [
+     1249.21,
+     649.75
+    ],
+    [
+     1243.96,
+     644.64
+    ],
+    [
+     1247.89,
+     635.45
+    ],
+    [
+     1255.99,
+     640.88
+    ],
+    [
+     1262.83,
+     646.81
+    ],
+    [
+     1256.11,
+     655.52
+    ]
+   ],
+   "base": -0.57,
+   "top": 24.54,
+   "addr": "Mariánskolázeňská 301",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1252.33,
+  "y": 645.09,
+  "a": 0.6964,
+  "L": 19.18,
+  "W": 11.15
+ },
+ "z": 0.03
+}
