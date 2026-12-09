@@ -2237,5 +2237,46 @@
    "c57fc7f8",
    "c60cfb9b"
   ]
+ },
+ "porcelanka-stara-role": {
+  "vrsek": 26.53,
+  "obalka": [
+   -2543.41,
+   3518.79,
+   -2312.47,
+   3661.13
+  ],
+  "oids": [
+   "c0b423f7",
+   "05079901",
+   "7358e66b",
+   "fa36e4c5"
+  ]
+ },
+ "hasicska-zbrojnice-stara-role": {
+  "vrsek": 17.86,
+  "obalka": [
+   -2464.45,
+   3782.02,
+   -2432.39,
+   3802.85
+  ],
+  "oids": [
+   "f0361154"
+  ]
+ },
+ "zakladni-skola-truhlarska": {
+  "vrsek": 32,
+  "obalka": [
+   -1944.42,
+   2975.06,
+   -1826.88,
+   3067.72
+  ],
+  "oids": [
+   "289970b6",
+   "b2ec4e43",
+   "12d6bfa4"
+  ]
  }
 }

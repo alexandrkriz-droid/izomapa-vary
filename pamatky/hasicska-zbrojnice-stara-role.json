@@ -1,0 +1,62 @@
+{
+ "nazev": "Hasičská zbrojnice Stará Role",
+ "skupina": "25. várka: Stará Role podle Alexových fotek",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.24851,
+ "lon": 12.827266,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "hasičská zbrojnice SDH Stará Role, Kostelní 38 (Alexova fotka z dronu: tři části s červenými střechami a garážemi)",
+ "typ": [
+  "hasičská zbrojnice"
+ ],
+ "oids": [
+  "f0361154"
+ ],
+ "ctverec": [
+  -1,
+  2
+ ],
+ "bod": [
+  -2467.18,
+  3793.79
+ ],
+ "budovy": [
+  {
+   "oid": "f0361154-ae9c-49c3-b98e-306d1d001e00",
+   "ring": [
+    [
+     -2436.76,
+     3802.04
+    ],
+    [
+     -2462.55,
+     3790.61
+    ],
+    [
+     -2459.27,
+     3783.31
+    ],
+    [
+     -2432.92,
+     3795.0
+    ]
+   ],
+   "base": 6.61,
+   "top": 13.16,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -2447.73,
+  "y": 3792.81,
+  "a": -2.724,
+  "L": 28.86,
+  "W": 8.0
+ },
+ "z": 7.21
+}
