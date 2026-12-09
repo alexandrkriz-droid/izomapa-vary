@@ -132,6 +132,29 @@ def merge_parts(bs):
     return out
 
 
+# vlastní modely bez budovy z dat (sochy, kříže, stožár vysílače; pamatky/<slug>.json "oids": []): v prepu nemají budovu,
+# tak bez tohohle nešly vybrat a neměly žlutý obrys. Jen schválené (vykreslené), obrys = čtverec kolem bodu modelu
+# (nejvýš 8 × 8 m, menší podle obálky modelu z pamatky/vrsky.json), výška od paty po vršek modelu.
+def drobne_pamatky(chunk):
+    if not (os.path.exists('pamatky/schvalene.json') and os.path.exists('pamatky/vrsky.json')): return []
+    V = json.load(open('pamatky/vrsky.json', encoding='utf-8')); out = []
+    cx, cy = chunk_center(chunk)
+    for s in json.load(open('pamatky/schvalene.json', encoding='utf-8')):
+        f = f'pamatky/{s}.json'
+        if s not in V or not os.path.exists(f): continue
+        p = json.load(open(f, encoding='utf-8'))
+        if p.get('oids') or not p.get('bod') or p.get('z') is None: continue
+        x, y = p['bod'][:2]
+        if (math.floor((x + HALF) / (2 * HALF)), math.floor((y + HALF) / (2 * HALF))) != tuple(chunk): continue
+        o = V[s].get('obalka') or [x - 4, y - 4, x + 4, y + 4]
+        r = max(1.0, min(4.0, (o[2] - o[0]) / 2, (o[3] - o[1]) / 2)); lx, ly = x - cx, y - cy
+        out.append({'id': 'p-' + s, 'oid': None, 'name': p['nazev'], 'cls': (p.get('typ') or ['památka'])[0], 'floors': None,
+                    'h': round(V[s]['vrsek'] - p['z'], 1), 'roof': None, 'addr': [], 'lon': p['lon'], 'lat': p['lat'],
+                    'ring': [[round(lx - r, 2), round(ly - r, 2)], [round(lx + r, 2), round(ly - r, 2)], [round(lx + r, 2), round(ly + r, 2)], [round(lx - r, 2), round(ly + r, 2)]],
+                    'base': round(p['z'], 2), 'top': round(V[s]['vrsek'], 2), 'pam': 1})
+    return out
+
+
 chunks = [c for c in CHUNKS if os.path.exists(f'{chunk_dir(c)}/info_src.json')]
 CKEY = {c: f'c{c[0]}_{c[1]}' for c in chunks}
 streets, grounds, addr_index = [], [], []
@@ -149,7 +172,7 @@ for chunk in chunks:
     buildings, chimneys, roads = [], [], []
 
     # budovy: obrys = konvexní obal půdorysu dole a nahoře
-    for b in merge_parts(src['buildings']):
+    for b in merge_parts(src['buildings']) + drobne_pamatky(chunk):
         ring = np.array(b['ring'])
         top = b['top'] + (22 if b['cls'] == 'kostel' and not b.get('pam') else 0.6)   # věž kostela (vlastní model památky ji má ve vršku)
         pts = [px(x, y, z)[:2] for x, y in ring for z in (b['base'], top)]
