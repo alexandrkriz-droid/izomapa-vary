@@ -24,7 +24,7 @@
   ]
  },
  "grandhotel-pupp": {
-  "vrsek": 52.79,
+  "vrsek": 52.81,
   "obalka": [
    1149.57,
    464.28,
@@ -39,9 +39,9 @@
   ]
  },
  "hotel-thermal": {
-  "vrsek": 65.17,
+  "vrsek": 63.28,
   "obalka": [
-   977.67,
+   970.81,
    1558.32,
    1127.57,
    1663.91
@@ -160,7 +160,7 @@
   ]
  },
  "lazensky-dum-bristol": {
-  "vrsek": 57.74,
+  "vrsek": 58.36,
   "obalka": [
    1195.37,
    1219.78,
@@ -184,7 +184,7 @@
   ]
  },
  "vojensky-lazensky-ustav": {
-  "vrsek": 19.27,
+  "vrsek": 18.65,
   "obalka": [
    1216.33,
    1390.71,
@@ -737,7 +737,7 @@
   ]
  },
  "anglicky-dvur": {
-  "vrsek": 44.7,
+  "vrsek": 44.74,
   "obalka": [
    1054.71,
    1287.84,
@@ -998,7 +998,7 @@
   "oids": []
  },
  "restaurace-jeleni-skok": {
-  "vrsek": 95.01,
+  "vrsek": 95.02,
   "obalka": [
    1212.57,
    977.88,
@@ -1288,7 +1288,7 @@
   ]
  },
  "mattoni-arena": {
-  "vrsek": 10.1,
+  "vrsek": 9.75,
   "obalka": [
    -1294.09,
    1096.65,
@@ -1300,7 +1300,7 @@
   ]
  },
  "hotel-pavlov": {
-  "vrsek": 27.01,
+  "vrsek": 27,
   "obalka": [
    1210.78,
    1526.36,
@@ -1565,7 +1565,7 @@
   ]
  },
  "male-versailles": {
-  "vrsek": 47.25,
+  "vrsek": 47.19,
   "obalka": [
    800.96,
    1043.89,
@@ -1599,7 +1599,7 @@
   "oids": []
  },
  "kaple-svate-anny": {
-  "vrsek": 37.5,
+  "vrsek": 43.53,
   "obalka": [
    1201.61,
    1187.67,
@@ -2093,7 +2093,7 @@
   ]
  },
  "treninkova-hala": {
-  "vrsek": 3.74,
+  "vrsek": 3.63,
   "obalka": [
    -1356.84,
    1031.8,
@@ -2175,6 +2175,67 @@
   ],
   "oids": [
    "064cd240"
+  ]
+ },
+ "nadrazi-stara-role": {
+  "vrsek": 7.26,
+  "obalka": [
+   -1882.98,
+   3454.78,
+   -1846.95,
+   3477.57
+  ],
+  "oids": [
+   "8194c7ec"
+  ]
+ },
+ "lidovy-dum-stara-role": {
+  "vrsek": 30.23,
+  "obalka": [
+   -2056.37,
+   3190.14,
+   -2001.96,
+   3251.32
+  ],
+  "oids": [
+   "6fdfce21"
+  ]
+ },
+ "zakladni-skola-stara-role": {
+  "vrsek": 30.13,
+  "obalka": [
+   -2155.24,
+   3222.67,
+   -2086.18,
+   3293.42
+  ],
+  "oids": [
+   "6303cd3f"
+  ]
+ },
+ "vysilac-stara-role": {
+  "vrsek": 147.79,
+  "obalka": [
+   -2814.06,
+   2658.89,
+   -2739.67,
+   2739.72
+  ],
+  "oids": []
+ },
+ "kostel-nanebevstoupeni-pane": {
+  "vrsek": 40.33,
+  "obalka": [
+   -2326.48,
+   3809.95,
+   -2284.28,
+   3839.01
+  ],
+  "oids": [
+   "19ca2633",
+   "3bef1e3f",
+   "c57fc7f8",
+   "c60cfb9b"
   ]
  }
 }

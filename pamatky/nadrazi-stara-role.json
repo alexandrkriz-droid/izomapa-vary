@@ -1,0 +1,78 @@
+{
+ "nazev": "Nádražní budova Stará Role",
+ "skupina": "24. várka: Stará Role",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.245547,
+ "lon": 12.835713,
+ "foto": null,
+ "commons": "Stará Role (train station)",
+ "wp": null,
+ "text": "výpravní budova železniční stanice Stará Role na trati Karlovy Vary – Johanngeorgenstadt, Nádražní 260",
+ "typ": [
+  "nádraží"
+ ],
+ "oids": [
+  "8194c7ec"
+ ],
+ "ctverec": [
+  -1,
+  2
+ ],
+ "bod": [
+  -1865.45,
+  3466.16
+ ],
+ "budovy": [
+  {
+   "oid": "8194c7ec-fd36-4fae-acad-b51d48b9a3ca",
+   "ring": [
+    [
+     -1875.06,
+     3465.64
+    ],
+    [
+     -1876.48,
+     3460.86
+    ],
+    [
+     -1859.06,
+     3455.76
+    ],
+    [
+     -1857.62,
+     3460.61
+    ],
+    [
+     -1850.16,
+     3458.42
+    ],
+    [
+     -1847.49,
+     3467.46
+    ],
+    [
+     -1879.7,
+     3476.97
+    ],
+    [
+     -1882.48,
+     3467.82
+    ]
+   ],
+   "base": -6.35,
+   "top": 3.96,
+   "addr": "Nádražní 260",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -1865.69,
+  "y": 3465.25,
+  "a": -0.2871,
+  "L": 33.66,
+  "W": 14.54
+ },
+ "z": -5.75
+}

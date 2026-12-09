@@ -1,0 +1,35 @@
+{
+ "nazev": "Středovlnný vysílač Karlovy Vary (Stará Role)",
+ "skupina": "24. várka: Stará Role",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.23859,
+ "lon": 12.82305,
+ "foto": null,
+ "commons": "Karlovy Vary Mediumwave Transmitter",
+ "wp": null,
+ "text": "kotvený stožár středovlnného vysílače u Svobodovy ulice, výška v datech OSM 107 m; na Commons je i menší stožár (ověřit polohu na ortofotu)",
+ "typ": [
+  "vysílač",
+  "stožár"
+ ],
+ "oids": [],
+ "ctverec": [
+  -1,
+  1
+ ],
+ "bod": [
+  -2767.51,
+  2696.9
+ ],
+ "budovy": [],
+ "ram": {
+  "x": -2767.51,
+  "y": 2696.9,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 38.37
+}

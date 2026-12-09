@@ -1,5 +1,32 @@
 [
  {
+  "nazev": "Hotel Thermal",
+  "druh": "pojmenovaná budova",
+  "lat": 50.228784,
+  "lon": 12.876608,
+  "typ": [
+   "hotel"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "accb4dfa"
+  ],
+  "adresa": "I. P. Pavlova 2001",
+  "plocha_m2": 7720,
+  "vyska_m": 71.1,
+  "fasady_px": 193480,
+  "fasady_podil": 0.83,
+  "strecha_px": 96360,
+  "strecha_podil": 1.0,
+  "celkem_px": 289840,
+  "poradi": 1,
+  "vybrano": true,
+  "slug": "hotel-thermal"
+ },
+ {
   "wikidata": "Q1091149",
   "nazev": "Grandhotel Pupp",
   "popis": "hotel v Karlových Varech",
@@ -24,42 +51,135 @@
   ],
   "adresa": "Mírové náměstí 310",
   "plocha_m2": 6628,
-  "vyska_m": 39.8,
-  "fasady_px": 111124,
-  "fasady_podil": 0.6,
-  "strecha_px": 68400,
+  "vyska_m": 52.3,
+  "fasady_px": 137556,
+  "fasady_podil": 0.56,
+  "strecha_px": 68996,
   "strecha_podil": 0.83,
-  "celkem_px": 179524,
-  "poradi": 1,
-  "vybrano": false,
+  "celkem_px": 206552,
+  "poradi": 2,
+  "vybrano": true,
   "slug": "grandhotel-pupp"
  },
  {
-  "nazev": "Rezidence Moser",
+  "nazev": "Spa Resort Sanssouci - Blue House",
   "druh": "pojmenovaná budova",
-  "lat": 50.22948,
-  "lon": 12.840771,
+  "lat": 50.219455,
+  "lon": 12.891382,
   "typ": [
-   "obytný dům"
+   "občanská stavba"
   ],
   "ctverec": [
-   -1,
+   1,
+   0
+  ],
+  "oids": [
+   "98c7fe45"
+  ],
+  "adresa": "Jarní 428",
+  "plocha_m2": 2547,
+  "vyska_m": 35.3,
+  "fasady_px": 73812,
+  "fasady_podil": 0.95,
+  "strecha_px": 32124,
+  "strecha_podil": 1.01,
+  "celkem_px": 105936,
+  "poradi": 3,
+  "vybrano": true,
+  "slug": "spa-resort-sanssouci-blue-house"
+ },
+ {
+  "nazev": "Hotel Imperial",
+  "druh": "pojmenovaná budova",
+  "lat": 50.219534,
+  "lon": 12.886444,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "4e9d6c84"
+  ],
+  "adresa": "Libušina 1212",
+  "plocha_m2": 2969,
+  "vyska_m": 50.3,
+  "fasady_px": 71352,
+  "fasady_podil": 0.64,
+  "strecha_px": 37932,
+  "strecha_podil": 1.02,
+  "celkem_px": 109284,
+  "poradi": 4,
+  "vybrano": true,
+  "slug": "hotel-imperial"
+ },
+ {
+  "wikidata": "Q33255573",
+  "nazev": "Střední průmyslová škola keramická",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "102548",
+  "lat": 50.2347572,
+  "lon": 12.8517614,
+  "foto": "SPŠK, nám.17.listopadu, Karlovy Vary Rybáře.JPG",
+  "commons": "Ceramic school in Rybáře (Karlovy Vary)",
+  "cswiki": null,
+  "typ": [
+   "školní budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
    1
   ],
   "oids": [
-   "d0dc20cf"
+   "6b3219e3"
   ],
-  "adresa": "Chebská 398",
-  "plocha_m2": 2165,
-  "vyska_m": 23.7,
-  "fasady_px": 54572,
-  "fasady_podil": 0.91,
-  "strecha_px": 27612,
+  "adresa": "nám. 17. listopadu 710",
+  "plocha_m2": 2001,
+  "vyska_m": 47.5,
+  "fasady_px": 68944,
+  "fasady_podil": 0.59,
+  "strecha_px": 25388,
   "strecha_podil": 1.02,
-  "celkem_px": 82184,
-  "poradi": 2,
-  "vybrano": false,
-  "slug": "rezidence-moser"
+  "celkem_px": 94332,
+  "poradi": 5,
+  "vybrano": true,
+  "slug": "stredni-prumyslova-skola-keramic"
+ },
+ {
+  "wikidata": "Q14565147",
+  "nazev": "Císařské lázně",
+  "popis": "lázně v Karlových Varech",
+  "uskp": "17027/4-880",
+  "lat": 50.2190151925,
+  "lon": 12.8816423823,
+  "foto": "Kaiserbad Karlovy Vary IMGP3142.jpg",
+  "commons": "Císařské lázně (Karlovy Vary)",
+  "cswiki": "Císařské lázně (Karlovy Vary)",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "3d40748e"
+  ],
+  "adresa": "Mariánskolázeňská 306",
+  "plocha_m2": 2701,
+  "vyska_m": 37.4,
+  "fasady_px": 63820,
+  "fasady_podil": 0.94,
+  "strecha_px": 34412,
+  "strecha_podil": 1.02,
+  "celkem_px": 98232,
+  "poradi": 6,
+  "vybrano": true,
+  "slug": "cisarske-lazne"
  },
  {
   "wikidata": "Q2052713",
@@ -85,15 +205,102 @@
   ],
   "adresa": "Slovenská 567",
   "plocha_m2": 3138,
-  "vyska_m": 21.3,
-  "fasady_px": 53100,
-  "fasady_podil": 0.87,
+  "vyska_m": 25.7,
+  "fasady_px": 62940,
+  "fasady_podil": 0.85,
   "strecha_px": 39792,
   "strecha_podil": 1.01,
-  "celkem_px": 92892,
-  "poradi": 3,
-  "vybrano": false,
+  "celkem_px": 102732,
+  "poradi": 7,
+  "vybrano": true,
   "slug": "parkhotel-richmond"
+ },
+ {
+  "nazev": "Rezidence Moser",
+  "druh": "pojmenovaná budova",
+  "lat": 50.22948,
+  "lon": 12.840771,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   -1,
+   1
+  ],
+  "oids": [
+   "d0dc20cf"
+  ],
+  "adresa": "Chebská 398",
+  "plocha_m2": 2165,
+  "vyska_m": 26.4,
+  "fasady_px": 60300,
+  "fasady_podil": 0.9,
+  "strecha_px": 27800,
+  "strecha_podil": 1.03,
+  "celkem_px": 88100,
+  "poradi": 8,
+  "vybrano": true,
+  "slug": "rezidence-moser"
+ },
+ {
+  "nazev": "Varyáda",
+  "druh": "pojmenovaná budova",
+  "lat": 50.226902,
+  "lon": 12.84109,
+  "typ": [
+   "budova"
+  ],
+  "ctverec": [
+   -1,
+   1
+  ],
+  "oids": [
+   "ab006da2"
+  ],
+  "adresa": "Kpt. Jaroše 375",
+  "plocha_m2": 21392,
+  "vyska_m": 15.0,
+  "fasady_px": 56732,
+  "fasady_podil": 0.94,
+  "strecha_px": 268416,
+  "strecha_podil": 1.0,
+  "celkem_px": 325148,
+  "poradi": 9,
+  "vybrano": true,
+  "slug": "varyada"
+ },
+ {
+  "wikidata": "Q31517949",
+  "nazev": "Hotel Carlsbad Plaza",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "15990/4-4139",
+  "lat": 50.2197092582,
+  "lon": 12.8815317534,
+  "foto": "Lázeňské domy Florencie, Dukla, Kyjev.jpg",
+  "commons": "Hotel Carlsbad Plaza",
+  "cswiki": "Hotel Carlsbad Plaza",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "a9781281"
+  ],
+  "adresa": "Mariánskolázeňská 223",
+  "plocha_m2": 3860,
+  "vyska_m": 35.4,
+  "fasady_px": 54448,
+  "fasady_podil": 0.57,
+  "strecha_px": 48728,
+  "strecha_podil": 1.01,
+  "celkem_px": 103176,
+  "poradi": 10,
+  "vybrano": true,
+  "slug": "hotel-carlsbad-plaza"
  },
  {
   "nazev": "Vietnamská tržnice",
@@ -112,14 +319,14 @@
   ],
   "adresa": "Dolní Kamenná 788",
   "plocha_m2": 6874,
-  "vyska_m": 19.0,
-  "fasady_px": 50676,
-  "fasady_podil": 1.0,
-  "strecha_px": 86936,
+  "vyska_m": 20.5,
+  "fasady_px": 54384,
+  "fasady_podil": 0.99,
+  "strecha_px": 87012,
   "strecha_podil": 1.01,
-  "celkem_px": 137612,
-  "poradi": 4,
-  "vybrano": false,
+  "celkem_px": 141396,
+  "poradi": 11,
+  "vybrano": true,
   "slug": "vietnamska-trznice"
  },
  {
@@ -139,69 +346,15 @@
   ],
   "adresa": "Západní 1812",
   "plocha_m2": 8137,
-  "vyska_m": 23.8,
-  "fasady_px": 50268,
-  "fasady_podil": 0.96,
-  "strecha_px": 102532,
+  "vyska_m": 24.6,
+  "fasady_px": 49120,
+  "fasady_podil": 0.9,
+  "strecha_px": 102332,
   "strecha_podil": 1.01,
-  "celkem_px": 152800,
-  "poradi": 5,
-  "vybrano": false,
+  "celkem_px": 151452,
+  "poradi": 12,
+  "vybrano": true,
   "slug": "mattoni-arena"
- },
- {
-  "nazev": "Hotel Imperial",
-  "druh": "pojmenovaná budova",
-  "lat": 50.219534,
-  "lon": 12.886444,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "4e9d6c84"
-  ],
-  "adresa": "Libušina 1212",
-  "plocha_m2": 2969,
-  "vyska_m": 33.6,
-  "fasady_px": 47664,
-  "fasady_podil": 0.64,
-  "strecha_px": 37036,
-  "strecha_podil": 1.0,
-  "celkem_px": 84700,
-  "poradi": 6,
-  "vybrano": false,
-  "slug": "hotel-imperial"
- },
- {
-  "nazev": "Hotel Thermal",
-  "druh": "pojmenovaná budova",
-  "lat": 50.228784,
-  "lon": 12.876608,
-  "typ": [
-   "hotel"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "accb4dfa"
-  ],
-  "adresa": "I. P. Pavlova 2001",
-  "plocha_m2": 7720,
-  "vyska_m": 16.4,
-  "fasady_px": 45480,
-  "fasady_podil": 0.84,
-  "strecha_px": 96428,
-  "strecha_podil": 1.0,
-  "celkem_px": 141908,
-  "poradi": 7,
-  "vybrano": false,
-  "slug": "hotel-thermal"
  },
  {
   "nazev": "Baumax",
@@ -220,102 +373,15 @@
   ],
   "adresa": "Dolní Kamenná 1004",
   "plocha_m2": 7114,
-  "vyska_m": 15.1,
-  "fasady_px": 41240,
+  "vyska_m": 17.7,
+  "fasady_px": 48368,
   "fasady_podil": 0.95,
-  "strecha_px": 89456,
+  "strecha_px": 89464,
   "strecha_podil": 1.01,
-  "celkem_px": 130696,
-  "poradi": 8,
-  "vybrano": false,
+  "celkem_px": 137832,
+  "poradi": 13,
+  "vybrano": true,
   "slug": "baumax"
- },
- {
-  "nazev": "Varyáda",
-  "druh": "pojmenovaná budova",
-  "lat": 50.226902,
-  "lon": 12.84109,
-  "typ": [
-   "budova"
-  ],
-  "ctverec": [
-   -1,
-   1
-  ],
-  "oids": [
-   "ab006da2"
-  ],
-  "adresa": "Kpt. Jaroše 375",
-  "plocha_m2": 21392,
-  "vyska_m": 10.5,
-  "fasady_px": 39744,
-  "fasady_podil": 0.94,
-  "strecha_px": 268872,
-  "strecha_podil": 1.01,
-  "celkem_px": 308616,
-  "poradi": 9,
-  "vybrano": false,
-  "slug": "varyada"
- },
- {
-  "wikidata": "Q14565147",
-  "nazev": "Císařské lázně",
-  "popis": "lázně v Karlových Varech",
-  "uskp": "17027/4-880",
-  "lat": 50.2190151925,
-  "lon": 12.8816423823,
-  "foto": "Kaiserbad Karlovy Vary IMGP3142.jpg",
-  "commons": "Císařské lázně (Karlovy Vary)",
-  "cswiki": "Císařské lázně (Karlovy Vary)",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "3d40748e"
-  ],
-  "adresa": "Mariánskolázeňská 306",
-  "plocha_m2": 2701,
-  "vyska_m": 22.5,
-  "fasady_px": 38752,
-  "fasady_podil": 0.94,
-  "strecha_px": 34116,
-  "strecha_podil": 1.01,
-  "celkem_px": 72868,
-  "poradi": 10,
-  "vybrano": false,
-  "slug": "cisarske-lazne"
- },
- {
-  "nazev": "Karlovy Vary dolní nádraží",
-  "druh": "pojmenovaná budova",
-  "lat": 50.230057,
-  "lon": 12.86405,
-  "typ": [
-   "train_station"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "858e9d86"
-  ],
-  "adresa": "Západní 2080",
-  "plocha_m2": 1926,
-  "vyska_m": 20.0,
-  "fasady_px": 35444,
-  "fasady_podil": 0.72,
-  "strecha_px": 24688,
-  "strecha_podil": 1.03,
-  "celkem_px": 60132,
-  "poradi": 11,
-  "vybrano": false,
-  "slug": "karlovy-vary-dolni-nadrazi"
  },
  {
   "nazev": "Rezidence Královská vyhlídka",
@@ -334,87 +400,21 @@
   ],
   "adresa": "Libušina 2127",
   "plocha_m2": 1263,
-  "vyska_m": 23.6,
-  "fasady_px": 31384,
-  "fasady_podil": 0.61,
-  "strecha_px": 16080,
+  "vyska_m": 32.5,
+  "fasady_px": 42692,
+  "fasady_podil": 0.6,
+  "strecha_px": 16112,
   "strecha_podil": 1.02,
-  "celkem_px": 47464,
-  "poradi": 12,
-  "vybrano": false,
+  "celkem_px": 58804,
+  "poradi": 14,
+  "vybrano": true,
   "slug": "rezidence-kralovska-vyhlidka"
  },
  {
-  "wikidata": "Q33255573",
-  "nazev": "Střední průmyslová škola keramická",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "102548",
-  "lat": 50.2347572,
-  "lon": 12.8517614,
-  "foto": "SPŠK, nám.17.listopadu, Karlovy Vary Rybáře.JPG",
-  "commons": "Ceramic school in Rybáře (Karlovy Vary)",
-  "cswiki": null,
-  "typ": [
-   "školní budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "6b3219e3"
-  ],
-  "adresa": "nám. 17. listopadu 710",
-  "plocha_m2": 2001,
-  "vyska_m": 16.4,
-  "fasady_px": 29804,
-  "fasady_podil": 0.74,
-  "strecha_px": 24932,
-  "strecha_podil": 1.0,
-  "celkem_px": 54736,
-  "poradi": 13,
-  "vybrano": false,
-  "slug": "stredni-prumyslova-skola-keramic"
- },
- {
-  "wikidata": "Q31514403",
-  "nazev": "Vojenský lázeňský ústav",
-  "popis": "nemocnice a kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "38313/4-884",
-  "lat": 50.22702,
-  "lon": 12.87936,
-  "foto": "Vojenský lázeňský ústav.jpg",
-  "commons": "Vojenský lázeňský ústav",
-  "cswiki": "Vojenský lázeňský ústav (Karlovy Vary)",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "b396bf51"
-  ],
-  "adresa": "Mlýnské nábřeží 574",
-  "plocha_m2": 2173,
-  "vyska_m": 24.8,
-  "fasady_px": 29452,
-  "fasady_podil": 0.62,
-  "strecha_px": 27900,
-  "strecha_podil": 1.03,
-  "celkem_px": 57352,
-  "poradi": 14,
-  "vybrano": false,
-  "slug": "vojensky-lazensky-ustav"
- },
- {
-  "nazev": "bauMax nábytek",
+  "nazev": "Lázně V.",
   "druh": "pojmenovaná budova",
-  "lat": 50.232189,
-  "lon": 12.860869,
+  "lat": 50.23012,
+  "lon": 12.871956,
   "typ": [
    "budova"
   ],
@@ -423,19 +423,19 @@
    1
   ],
   "oids": [
-   "81e2f6c5"
+   "c786c222"
   ],
-  "adresa": "Dolní Kamenná 1016",
-  "plocha_m2": 5533,
-  "vyska_m": 12.9,
-  "fasady_px": 27568,
-  "fasady_podil": 0.94,
-  "strecha_px": 70024,
-  "strecha_podil": 1.01,
-  "celkem_px": 97592,
+  "adresa": null,
+  "plocha_m2": 2385,
+  "vyska_m": 26.6,
+  "fasady_px": 40496,
+  "fasady_podil": 0.52,
+  "strecha_px": 30712,
+  "strecha_podil": 1.03,
+  "celkem_px": 71208,
   "poradi": 15,
-  "vybrano": false,
-  "slug": "baumax-nabytek"
+  "vybrano": true,
+  "slug": "lazne-v"
  },
  {
   "wikidata": "Q31514780",
@@ -461,195 +461,15 @@
   ],
   "adresa": "T. G. Masaryka 1088",
   "plocha_m2": 2175,
-  "vyska_m": 25.4,
-  "fasady_px": 27012,
-  "fasady_podil": 0.83,
-  "strecha_px": 27676,
-  "strecha_podil": 1.02,
-  "celkem_px": 54688,
-  "poradi": 16,
-  "vybrano": false,
-  "slug": "hotel-narodni-dum"
- },
- {
-  "wikidata": "Q31517419",
-  "nazev": "lázeňský dům Bristol",
-  "popis": "hotel v Karlových Varech",
-  "uskp": "45979/4-4164",
-  "lat": 50.22546,
-  "lon": 12.87904,
-  "foto": "Palace Bristol.JPG",
-  "commons": "Palace Bristol",
-  "cswiki": "Bristol Palace",
-  "typ": [
-   "lázeňský dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "8dd64d41"
-  ],
-  "adresa": "Zámecký vrch 918",
-  "plocha_m2": 1220,
-  "vyska_m": 28.6,
-  "fasady_px": 26616,
-  "fasady_podil": 0.84,
-  "strecha_px": 15464,
+  "vyska_m": 35.9,
+  "fasady_px": 40428,
+  "fasady_podil": 0.88,
+  "strecha_px": 27536,
   "strecha_podil": 1.01,
-  "celkem_px": 42080,
-  "poradi": 17,
-  "vybrano": false,
-  "slug": "lazensky-dum-bristol"
- },
- {
-  "nazev": "Spa Resort Sanssouci - Blue House",
-  "druh": "pojmenovaná budova",
-  "lat": 50.219455,
-  "lon": 12.891382,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "98c7fe45"
-  ],
-  "adresa": "Jarní 428",
-  "plocha_m2": 2547,
-  "vyska_m": 12.0,
-  "fasady_px": 25116,
-  "fasady_podil": 0.95,
-  "strecha_px": 32336,
-  "strecha_podil": 1.02,
-  "celkem_px": 57452,
-  "poradi": 18,
-  "vybrano": false,
-  "slug": "spa-resort-sanssouci-blue-house"
- },
- {
-  "nazev": "Lázně V.",
-  "druh": "pojmenovaná budova",
-  "lat": 50.23012,
-  "lon": 12.871956,
-  "typ": [
-   "budova"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "c786c222"
-  ],
-  "adresa": null,
-  "plocha_m2": 2385,
-  "vyska_m": 17.9,
-  "fasady_px": 23752,
-  "fasady_podil": 0.5,
-  "strecha_px": 28848,
-  "strecha_podil": 0.97,
-  "celkem_px": 52600,
-  "poradi": 19,
-  "vybrano": false,
-  "slug": "lazne-v"
- },
- {
-  "wikidata": "Q31518214",
-  "nazev": "Základní škola",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary, rejstříkové číslo 12650/4-4929",
-  "uskp": "12650/4-4929",
-  "lat": 50.2215937032,
-  "lon": 12.8879959477,
-  "foto": "ZS jazyku.jpg",
-  "commons": null,
-  "cswiki": null,
-  "typ": [
-   "školní budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "7952cfe9"
-  ],
-  "adresa": "Libušina 1032",
-  "plocha_m2": 1190,
-  "vyska_m": 25.8,
-  "fasady_px": 22664,
-  "fasady_podil": 0.75,
-  "strecha_px": 15136,
-  "strecha_podil": 1.02,
-  "celkem_px": 37800,
-  "poradi": 20,
-  "vybrano": false,
-  "slug": "zakladni-skola"
- },
- {
-  "nazev": "Tréninková hala",
-  "druh": "pojmenovaná budova",
-  "lat": 50.223907,
-  "lon": 12.843438,
-  "typ": [
-   "budova"
-  ],
-  "ctverec": [
-   -1,
-   0
-  ],
-  "oids": [
-   "f4298e80"
-  ],
-  "adresa": null,
-  "plocha_m2": 3401,
-  "vyska_m": 15.1,
-  "fasady_px": 21864,
-  "fasady_podil": 0.99,
-  "strecha_px": 42644,
-  "strecha_podil": 1.0,
-  "celkem_px": 64508,
-  "poradi": 21,
-  "vybrano": false,
-  "slug": "treninkova-hala"
- },
- {
-  "wikidata": "Q31515278",
-  "nazev": "Lázně III",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "29608/4-883",
-  "lat": 50.22648,
-  "lon": 12.87998,
-  "foto": "Mlýnské nábřeží, Lázně III.jpg",
-  "commons": "Lázně III (Karlovy Vary)",
-  "cswiki": "Lázně III",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "3f586e45"
-  ],
-  "adresa": "Mlýnské nábřeží 507",
-  "plocha_m2": 3962,
-  "vyska_m": 15.2,
-  "fasady_px": 21296,
-  "fasady_podil": 0.41,
-  "strecha_px": 44848,
-  "strecha_podil": 0.91,
-  "celkem_px": 66144,
-  "poradi": 22,
-  "vybrano": false,
-  "slug": "lazne-iii"
+  "celkem_px": 67964,
+  "poradi": 16,
+  "vybrano": true,
+  "slug": "hotel-narodni-dum"
  },
  {
   "wikidata": "Q37340341",
@@ -674,21 +494,147 @@
   ],
   "adresa": "Horova 1223",
   "plocha_m2": 2540,
-  "vyska_m": 13.1,
-  "fasady_px": 19808,
+  "vyska_m": 25.1,
+  "fasady_px": 38008,
   "fasady_podil": 0.93,
-  "strecha_px": 32132,
+  "strecha_px": 32096,
   "strecha_podil": 1.01,
-  "celkem_px": 51940,
-  "poradi": 23,
-  "vybrano": false,
+  "celkem_px": 70104,
+  "poradi": 17,
+  "vybrano": true,
   "slug": "trznice"
  },
  {
-  "nazev": "dům Čajkovskij",
+  "wikidata": "Q31517419",
+  "nazev": "lázeňský dům Bristol",
+  "popis": "hotel v Karlových Varech",
+  "uskp": "45979/4-4164",
+  "lat": 50.22546,
+  "lon": 12.87904,
+  "foto": "Palace Bristol.JPG",
+  "commons": "Palace Bristol",
+  "cswiki": "Bristol Palace",
+  "typ": [
+   "lázeňský dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "8dd64d41"
+  ],
+  "adresa": "Zámecký vrch 918",
+  "plocha_m2": 1220,
+  "vyska_m": 39.0,
+  "fasady_px": 36172,
+  "fasady_podil": 0.84,
+  "strecha_px": 15504,
+  "strecha_podil": 1.02,
+  "celkem_px": 51676,
+  "poradi": 18,
+  "vybrano": true,
+  "slug": "lazensky-dum-bristol"
+ },
+ {
+  "wikidata": "Q31514403",
+  "nazev": "Vojenský lázeňský ústav",
+  "popis": "nemocnice a kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "38313/4-884",
+  "lat": 50.22702,
+  "lon": 12.87936,
+  "foto": "Vojenský lázeňský ústav.jpg",
+  "commons": "Vojenský lázeňský ústav",
+  "cswiki": "Vojenský lázeňský ústav (Karlovy Vary)",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "b396bf51"
+  ],
+  "adresa": "Mlýnské nábřeží 574",
+  "plocha_m2": 2173,
+  "vyska_m": 26.7,
+  "fasady_px": 34292,
+  "fasady_podil": 0.61,
+  "strecha_px": 27972,
+  "strecha_podil": 1.03,
+  "celkem_px": 62264,
+  "poradi": 19,
+  "vybrano": true,
+  "slug": "vojensky-lazensky-ustav"
+ },
+ {
+  "nazev": "Dopravní podnik Karlovy Vary a.s.",
   "druh": "pojmenovaná budova",
-  "lat": 50.225636,
-  "lon": 12.875174,
+  "lat": 50.24034,
+  "lon": 12.895187,
+  "typ": [
+   "garáž"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "a037f121"
+  ],
+  "adresa": null,
+  "plocha_m2": 6131,
+  "vyska_m": 13.6,
+  "fasady_px": 33960,
+  "fasady_podil": 1.02,
+  "strecha_px": 77176,
+  "strecha_podil": 1.01,
+  "celkem_px": 111136,
+  "poradi": 20,
+  "vybrano": true,
+  "slug": "dopravni-podnik-karlovy-vary-a-s"
+ },
+ {
+  "wikidata": "Q31515278",
+  "nazev": "Lázně III",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "29608/4-883",
+  "lat": 50.22648,
+  "lon": 12.87998,
+  "foto": "Mlýnské nábřeží, Lázně III.jpg",
+  "commons": "Lázně III (Karlovy Vary)",
+  "cswiki": "Lázně III",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "3f586e45"
+  ],
+  "adresa": "Mlýnské nábřeží 507",
+  "plocha_m2": 3962,
+  "vyska_m": 25.0,
+  "fasady_px": 33556,
+  "fasady_podil": 0.39,
+  "strecha_px": 45192,
+  "strecha_podil": 0.91,
+  "celkem_px": 78748,
+  "poradi": 21,
+  "vybrano": true,
+  "slug": "lazne-iii"
+ },
+ {
+  "nazev": "bauMax nábytek",
+  "druh": "pojmenovaná budova",
+  "lat": 50.232189,
+  "lon": 12.860869,
   "typ": [
    "budova"
   ],
@@ -697,85 +643,19 @@
    1
   ],
   "oids": [
-   "7051c998"
+   "81e2f6c5"
   ],
-  "adresa": "Sadová 964",
-  "plocha_m2": 797,
-  "vyska_m": 29.9,
-  "fasady_px": 16584,
-  "fasady_podil": 0.59,
-  "strecha_px": 10388,
-  "strecha_podil": 1.04,
-  "celkem_px": 26972,
-  "poradi": 24,
-  "vybrano": false,
-  "slug": "dum-cajkovskij"
- },
- {
-  "wikidata": "Q31517949",
-  "nazev": "Hotel Carlsbad Plaza",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "15990/4-4139",
-  "lat": 50.2197092582,
-  "lon": 12.8815317534,
-  "foto": "Lázeňské domy Florencie, Dukla, Kyjev.jpg",
-  "commons": "Hotel Carlsbad Plaza",
-  "cswiki": "Hotel Carlsbad Plaza",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "a9781281"
-  ],
-  "adresa": "Mariánskolázeňská 223",
-  "plocha_m2": 3860,
-  "vyska_m": 9.0,
-  "fasady_px": 16440,
-  "fasady_podil": 0.67,
-  "strecha_px": 47072,
-  "strecha_podil": 0.98,
-  "celkem_px": 63512,
-  "poradi": 25,
-  "vybrano": false,
-  "slug": "hotel-carlsbad-plaza"
- },
- {
-  "wikidata": "Q37340451",
-  "nazev": "Savoy Westend",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10777/4-5018",
-  "lat": 50.2246,
-  "lon": 12.87659,
-  "foto": "Karlovy Vary Petra Velikého 583-16 Thomayer.jpg",
-  "commons": "Savoy Westend (Karlovy Vary)",
-  "cswiki": "Savoy Westend (hotel)",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "49e5bd43"
-  ],
-  "adresa": "Petra Velikého 583",
-  "plocha_m2": 642,
-  "vyska_m": 25.5,
-  "fasady_px": 16408,
-  "fasady_podil": 0.8,
-  "strecha_px": 8220,
-  "strecha_podil": 1.02,
-  "celkem_px": 24628,
-  "poradi": 26,
-  "vybrano": false,
-  "slug": "savoy-westend"
+  "adresa": "Dolní Kamenná 1016",
+  "plocha_m2": 5533,
+  "vyska_m": 15.6,
+  "fasady_px": 33416,
+  "fasady_podil": 0.95,
+  "strecha_px": 69772,
+  "strecha_podil": 1.01,
+  "celkem_px": 103188,
+  "poradi": 22,
+  "vybrano": true,
+  "slug": "baumax-nabytek"
  },
  {
   "nazev": "svatá Maří Magdaléna",
@@ -794,55 +674,28 @@
   ],
   "adresa": "náměstí Svobody 1",
   "plocha_m2": 763,
-  "vyska_m": 28.7,
-  "fasady_px": 16048,
-  "fasady_podil": 0.55,
+  "vyska_m": 44.8,
+  "fasady_px": 32392,
+  "fasady_podil": 0.71,
   "strecha_px": 9868,
   "strecha_podil": 1.03,
-  "celkem_px": 25916,
-  "poradi": 27,
-  "vybrano": false,
+  "celkem_px": 42260,
+  "poradi": 23,
+  "vybrano": true,
   "slug": "svata-mari-magdalena"
  },
  {
-  "nazev": "Kaufland",
-  "druh": "pojmenovaná budova",
-  "lat": 50.2333,
-  "lon": 12.841334,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   -1,
-   1
-  ],
-  "oids": [
-   "217a3fed"
-  ],
-  "adresa": "Sokolovská 1019",
-  "plocha_m2": 6040,
-  "vyska_m": 8.6,
-  "fasady_px": 15176,
-  "fasady_podil": 0.97,
-  "strecha_px": 76048,
-  "strecha_podil": 1.01,
-  "celkem_px": 91224,
-  "poradi": 28,
-  "vybrano": false,
-  "slug": "kaufland"
- },
- {
-  "wikidata": "Q37340310",
-  "nazev": "dům Am Lido",
+  "wikidata": "Q31515631",
+  "nazev": "Pošta",
   "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "50860/4-5234",
-  "lat": 50.2335760696,
-  "lon": 12.8715298367,
-  "foto": "Dum Am Lido.jpg",
-  "commons": "Am Lido House (Karlovy Vary)",
-  "cswiki": "Dům Am Lido",
+  "uskp": "33261/4-4143",
+  "lat": 50.22904,
+  "lon": 12.87393,
+  "foto": "Karlovy Vary - pošta.jpg",
+  "commons": "Main post office in Karlovy Vary",
+  "cswiki": null,
   "typ": [
-   "dům"
+   "budova pošty"
   ],
   "druh": "památka",
   "ctverec": [
@@ -850,46 +703,19 @@
    1
   ],
   "oids": [
-   "2371feec"
+   "fa4fca3c"
   ],
-  "adresa": "nábřeží Jana Palacha 1217",
-  "plocha_m2": 465,
-  "vyska_m": 25.9,
-  "fasady_px": 14484,
-  "fasady_podil": 1.01,
-  "strecha_px": 6024,
-  "strecha_podil": 1.04,
-  "celkem_px": 20508,
-  "poradi": 29,
-  "vybrano": false,
-  "slug": "dum-am-lido"
- },
- {
-  "nazev": "Spa Hotel Marttel",
-  "druh": "pojmenovaná budova",
-  "lat": 50.230677,
-  "lon": 12.882505,
-  "typ": [
-   "hotel"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "8af17b41"
-  ],
-  "adresa": "Lidická 447",
-  "plocha_m2": 625,
-  "vyska_m": 23.0,
-  "fasady_px": 14408,
-  "fasady_podil": 0.68,
-  "strecha_px": 7744,
-  "strecha_podil": 0.99,
-  "celkem_px": 22152,
-  "poradi": 30,
-  "vybrano": false,
-  "slug": "spa-hotel-marttel"
+  "adresa": "T. G. Masaryka 559",
+  "plocha_m2": 1026,
+  "vyska_m": 39.1,
+  "fasady_px": 31632,
+  "fasady_podil": 0.63,
+  "strecha_px": 13124,
+  "strecha_podil": 1.02,
+  "celkem_px": 44756,
+  "poradi": 24,
+  "vybrano": true,
+  "slug": "posta"
  },
  {
   "wikidata": "Q8453951",
@@ -915,576 +741,15 @@
   ],
   "adresa": "Moskevská 1163",
   "plocha_m2": 1302,
-  "vyska_m": 23.9,
-  "fasady_px": 14308,
-  "fasady_podil": 0.29,
-  "strecha_px": 15980,
-  "strecha_podil": 0.98,
-  "celkem_px": 30288,
-  "poradi": 31,
-  "vybrano": false,
+  "vyska_m": 39.5,
+  "fasady_px": 31168,
+  "fasady_podil": 0.4,
+  "strecha_px": 16572,
+  "strecha_podil": 1.02,
+  "celkem_px": 47740,
+  "poradi": 25,
+  "vybrano": true,
   "slug": "okresni-soud-v-karlovych-varech"
- },
- {
-  "nazev": "Lidl",
-  "druh": "pojmenovaná budova",
-  "lat": 50.23189,
-  "lon": 12.848975,
-  "typ": [
-   "komerční budova"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "1795ac27"
-  ],
-  "adresa": "Dolní Kamenná 1051",
-  "plocha_m2": 2631,
-  "vyska_m": 7.8,
-  "fasady_px": 13600,
-  "fasady_podil": 1.01,
-  "strecha_px": 32912,
-  "strecha_podil": 1.0,
-  "celkem_px": 46512,
-  "poradi": 32,
-  "vybrano": false,
-  "slug": "lidl"
- },
- {
-  "wikidata": "Q124429866",
-  "nazev": "Vila Preciosa",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "107127",
-  "lat": 50.22685277777778,
-  "lon": 12.874511111111111,
-  "foto": "Krále Jiřího - panoramio (1).jpg",
-  "commons": "Vila Preciosa",
-  "cswiki": "Vila Preciosa",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "8ead38b4"
-  ],
-  "adresa": "Krále Jiřího 1137",
-  "plocha_m2": 336,
-  "vyska_m": 24.7,
-  "fasady_px": 13504,
-  "fasady_podil": 0.87,
-  "strecha_px": 4348,
-  "strecha_podil": 1.04,
-  "celkem_px": 17852,
-  "poradi": 33,
-  "vybrano": false,
-  "slug": "vila-preciosa"
- },
- {
-  "wikidata": "Q31517245",
-  "nazev": "dům č. p. 971",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "46147/4-4551",
-  "lat": 50.22488,
-  "lon": 12.88007,
-  "foto": "Karlovy Vary dům Osborne (04).jpg",
-  "commons": "Dům Osborne (Karlovy Vary)",
-  "cswiki": "Dům Osborne",
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "c674f071"
-  ],
-  "adresa": "Zámecký vrch 971",
-  "plocha_m2": 356,
-  "vyska_m": 27.9,
-  "fasady_px": 13468,
-  "fasady_podil": 0.99,
-  "strecha_px": 4672,
-  "strecha_podil": 1.05,
-  "celkem_px": 18140,
-  "poradi": 34,
-  "vybrano": false,
-  "slug": "dum-c-p-971"
- },
- {
-  "wikidata": "Q31516717",
-  "nazev": "dům Olympic Palace",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "20062/4-4561",
-  "lat": 50.22478,
-  "lon": 12.8806,
-  "foto": "Karlovy Vary Zámecký vrch 618-41 Olympic (2).jpg",
-  "commons": "Olympic Palace (Karlovy Vary)",
-  "cswiki": "Dům Olympic Palace",
-  "typ": [
-   "lázeňský dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "ad9fc778"
-  ],
-  "adresa": "Zámecký vrch 618",
-  "plocha_m2": 464,
-  "vyska_m": 28.6,
-  "fasady_px": 13072,
-  "fasady_podil": 0.79,
-  "strecha_px": 5836,
-  "strecha_podil": 1.01,
-  "celkem_px": 18908,
-  "poradi": 35,
-  "vybrano": false,
-  "slug": "dum-olympic-palace"
- },
- {
-  "wikidata": "Q31517568",
-  "nazev": "Kostel svatých Petra a Pavla",
-  "popis": "protestantský kostel v Karlových Varech",
-  "uskp": "89006/4-4989",
-  "lat": 50.2184449646,
-  "lon": 12.8830821558,
-  "foto": "Kirche (Karlsbad).JPG",
-  "commons": "Protestant church of Saints Peter and Paul in Karlovy Vary",
-  "cswiki": "Kostel svatého Petra a Pavla (Karlovy Vary)",
-  "typ": [
-   "kostel"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "162ebfe3"
-  ],
-  "adresa": "Mariánskolázeňská 698",
-  "plocha_m2": 485,
-  "vyska_m": 21.4,
-  "fasady_px": 12648,
-  "fasady_podil": 0.8,
-  "strecha_px": 6084,
-  "strecha_podil": 1.0,
-  "celkem_px": 18732,
-  "poradi": 36,
-  "vybrano": false,
-  "slug": "kostel-svatych-petra-a-pavla"
- },
- {
-  "wikidata": "Q31515631",
-  "nazev": "Pošta",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "33261/4-4143",
-  "lat": 50.22904,
-  "lon": 12.87393,
-  "foto": "Karlovy Vary - pošta.jpg",
-  "commons": "Main post office in Karlovy Vary",
-  "cswiki": null,
-  "typ": [
-   "budova pošty"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "fa4fca3c"
-  ],
-  "adresa": "T. G. Masaryka 559",
-  "plocha_m2": 1026,
-  "vyska_m": 21.1,
-  "fasady_px": 12636,
-  "fasady_podil": 0.47,
-  "strecha_px": 12456,
-  "strecha_podil": 0.97,
-  "celkem_px": 25092,
-  "poradi": 37,
-  "vybrano": false,
-  "slug": "posta"
- },
- {
-  "nazev": "Dopravní podnik Karlovy Vary a.s.",
-  "druh": "pojmenovaná budova",
-  "lat": 50.24034,
-  "lon": 12.895187,
-  "typ": [
-   "garáž"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "a037f121"
-  ],
-  "adresa": null,
-  "plocha_m2": 6131,
-  "vyska_m": 5.1,
-  "fasady_px": 12452,
-  "fasady_podil": 1.01,
-  "strecha_px": 77740,
-  "strecha_podil": 1.01,
-  "celkem_px": 90192,
-  "poradi": 38,
-  "vybrano": false,
-  "slug": "dopravni-podnik-karlovy-vary-a-s"
- },
- {
-  "nazev": "vila Eliška",
-  "druh": "pojmenovaná budova",
-  "lat": 50.224395,
-  "lon": 12.875157,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "1a2984b5"
-  ],
-  "adresa": null,
-  "plocha_m2": 410,
-  "vyska_m": 20.0,
-  "fasady_px": 12312,
-  "fasady_podil": 0.95,
-  "strecha_px": 5216,
-  "strecha_podil": 1.02,
-  "celkem_px": 17528,
-  "poradi": 39,
-  "vybrano": false,
-  "slug": "vila-eliska"
- },
- {
-  "nazev": "dům Bílý kříž",
-  "druh": "pojmenovaná budova",
-  "lat": 50.225256,
-  "lon": 12.874849,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "bc9cbc4d"
-  ],
-  "adresa": "Krále Jiřího 1017",
-  "plocha_m2": 518,
-  "vyska_m": 30.4,
-  "fasady_px": 12028,
-  "fasady_podil": 0.7,
-  "strecha_px": 6560,
-  "strecha_podil": 1.01,
-  "celkem_px": 18588,
-  "poradi": 40,
-  "vybrano": false,
-  "slug": "dum-bily-kriz"
- },
- {
-  "wikidata": "Q31515720",
-  "nazev": "Dům Beseda",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "20493/4-4127",
-  "lat": 50.22941,
-  "lon": 12.86577,
-  "foto": "Karlovy Vary dům Slovanské besedy 04.jpg",
-  "commons": "Dům Slovanské besedy (Karlovy Vary)",
-  "cswiki": "Dům Beseda",
-  "typ": [
-   "bytový dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "35b00267"
-  ],
-  "adresa": "Jaltská 1107",
-  "plocha_m2": 281,
-  "vyska_m": 24.2,
-  "fasady_px": 11808,
-  "fasady_podil": 0.99,
-  "strecha_px": 3684,
-  "strecha_podil": 1.05,
-  "celkem_px": 15492,
-  "poradi": 41,
-  "vybrano": false,
-  "slug": "dum-beseda"
- },
- {
-  "nazev": "Policie ČR",
-  "druh": "pojmenovaná budova",
-  "lat": 50.232595,
-  "lon": 12.872793,
-  "typ": [
-   "komerční budova"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "7e239d66"
-  ],
-  "adresa": "Vítězná 927",
-  "plocha_m2": 487,
-  "vyska_m": 16.8,
-  "fasady_px": 11712,
-  "fasady_podil": 0.93,
-  "strecha_px": 6252,
-  "strecha_podil": 1.03,
-  "celkem_px": 17964,
-  "poradi": 42,
-  "vybrano": false,
-  "slug": "policie-cr"
- },
- {
-  "wikidata": "Q37340325",
-  "nazev": "dům Mona Lisa",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "50859/4-5235",
-  "lat": 50.2337915033,
-  "lon": 12.8713229263,
-  "foto": "Dum Mona Lisa.jpg",
-  "commons": "Mona Lisa House (Karlovy Vary)",
-  "cswiki": "Dům Mona Lisa",
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "09e64877"
-  ],
-  "adresa": "nábřeží Jana Palacha 1211",
-  "plocha_m2": 474,
-  "vyska_m": 26.3,
-  "fasady_px": 11588,
-  "fasady_podil": 0.79,
-  "strecha_px": 6048,
-  "strecha_podil": 1.02,
-  "celkem_px": 17636,
-  "poradi": 43,
-  "vybrano": false,
-  "slug": "dum-mona-lisa"
- },
- {
-  "nazev": "Bazénové centrum",
-  "druh": "pojmenovaná budova",
-  "lat": 50.223563,
-  "lon": 12.845716,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   -1,
-   0
-  ],
-  "oids": [
-   "0d4809b1"
-  ],
-  "adresa": "Západní 1816",
-  "plocha_m2": 2644,
-  "vyska_m": 10.8,
-  "fasady_px": 11552,
-  "fasady_podil": 0.9,
-  "strecha_px": 33416,
-  "strecha_podil": 1.01,
-  "celkem_px": 44968,
-  "poradi": 44,
-  "vybrano": false,
-  "slug": "bazenove-centrum"
- },
- {
-  "nazev": "Hotel Lafonte",
-  "druh": "pojmenovaná budova",
-  "lat": 50.235331,
-  "lon": 12.854492,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "c405c66c"
-  ],
-  "adresa": "Majakovského 707",
-  "plocha_m2": 425,
-  "vyska_m": 16.0,
-  "fasady_px": 11488,
-  "fasady_podil": 0.96,
-  "strecha_px": 5544,
-  "strecha_podil": 1.04,
-  "celkem_px": 17032,
-  "poradi": 45,
-  "vybrano": false,
-  "slug": "hotel-lafonte"
- },
- {
-  "nazev": "vila Pader",
-  "druh": "pojmenovaná budova",
-  "lat": 50.227773,
-  "lon": 12.873093,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "11d6f057"
-  ],
-  "adresa": "Krále Jiřího 1206",
-  "plocha_m2": 297,
-  "vyska_m": 20.9,
-  "fasady_px": 11468,
-  "fasady_podil": 0.93,
-  "strecha_px": 3836,
-  "strecha_podil": 1.03,
-  "celkem_px": 15304,
-  "poradi": 46,
-  "vybrano": false,
-  "slug": "vila-pader"
- },
- {
-  "nazev": "Finanční úřad",
-  "druh": "pojmenovaná budova",
-  "lat": 50.229076,
-  "lon": 12.86067,
-  "typ": [
-   "komerční budova"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "8fb2856c"
-  ],
-  "adresa": "Západní 1800",
-  "plocha_m2": 765,
-  "vyska_m": 19.7,
-  "fasady_px": 11444,
-  "fasady_podil": 0.59,
-  "strecha_px": 9852,
-  "strecha_podil": 1.03,
-  "celkem_px": 21296,
-  "poradi": 47,
-  "vybrano": false,
-  "slug": "financni-urad"
- },
- {
-  "wikidata": "Q31516372",
-  "nazev": "lázeňský dům Trocnov",
-  "popis": "dům v Karlových Varech",
-  "uskp": "10846/4-5037",
-  "lat": 50.22517,
-  "lon": 12.87405,
-  "foto": "KV-Villa-Trocnov.jpg",
-  "commons": "Spa Hotel Trocnov",
-  "cswiki": "Vila Trocnov",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "18172158"
-  ],
-  "adresa": "Krále Jiřího 1053",
-  "plocha_m2": 508,
-  "vyska_m": 25.1,
-  "fasady_px": 11272,
-  "fasady_podil": 0.73,
-  "strecha_px": 6524,
-  "strecha_podil": 1.03,
-  "celkem_px": 17796,
-  "poradi": 48,
-  "vybrano": false,
-  "slug": "lazensky-dum-trocnov"
- },
- {
-  "nazev": "Hotel Pavlov",
-  "druh": "pojmenovaná budova",
-  "lat": 50.228119,
-  "lon": 12.87916,
-  "typ": [
-   "hotel"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "79d961d5"
-  ],
-  "adresa": "I. P. Pavlova 71",
-  "plocha_m2": 462,
-  "vyska_m": 16.7,
-  "fasady_px": 11192,
-  "fasady_podil": 0.92,
-  "strecha_px": 5892,
-  "strecha_podil": 1.02,
-  "celkem_px": 17084,
-  "poradi": 49,
-  "vybrano": false,
-  "slug": "hotel-pavlov"
- },
- {
-  "nazev": "vila Tereza",
-  "druh": "pojmenovaná budova",
-  "lat": 50.225979,
-  "lon": 12.879861,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "835ad0e6"
-  ],
-  "adresa": "Zámecký vrch 916",
-  "plocha_m2": 445,
-  "vyska_m": 26.1,
-  "fasady_px": 11168,
-  "fasady_podil": 0.68,
-  "strecha_px": 5700,
-  "strecha_podil": 1.03,
-  "celkem_px": 16868,
-  "poradi": 50,
-  "vybrano": false,
-  "slug": "vila-tereza"
  },
  {
   "nazev": "Vřídelní kolonáda",
@@ -1503,42 +768,15 @@
   ],
   "adresa": "Divadelní náměstí 2036",
   "plocha_m2": 2212,
-  "vyska_m": 10.7,
-  "fasady_px": 11156,
-  "fasady_podil": 0.68,
-  "strecha_px": 24264,
-  "strecha_podil": 0.88,
-  "celkem_px": 35420,
-  "poradi": 51,
-  "vybrano": false,
+  "vyska_m": 28.5,
+  "fasady_px": 30680,
+  "fasady_podil": 0.7,
+  "strecha_px": 27980,
+  "strecha_podil": 1.01,
+  "celkem_px": 58660,
+  "poradi": 26,
+  "vybrano": true,
   "slug": "vridelni-kolonada"
- },
- {
-  "nazev": "Katastrální úřad pro Karlovarský kraj, Katastrální pracoviště Karlovy Vary",
-  "druh": "pojmenovaná budova",
-  "lat": 50.232605,
-  "lon": 12.841989,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   -1,
-   1
-  ],
-  "oids": [
-   "4b55cb02"
-  ],
-  "adresa": "Sokolovská 875",
-  "plocha_m2": 781,
-  "vyska_m": 22.6,
-  "fasady_px": 10712,
-  "fasady_podil": 0.97,
-  "strecha_px": 10080,
-  "strecha_podil": 1.03,
-  "celkem_px": 20792,
-  "poradi": 52,
-  "vybrano": false,
-  "slug": "katastralni-urad-pro-karlovarsky"
  },
  {
   "wikidata": "Q1054203",
@@ -1563,577 +801,42 @@
   ],
   "adresa": null,
   "plocha_m2": 1805,
-  "vyska_m": 5.3,
-  "fasady_px": 10712,
-  "fasady_podil": 0.86,
-  "strecha_px": 23060,
-  "strecha_podil": 1.02,
-  "celkem_px": 33772,
-  "poradi": 53,
-  "vybrano": false,
+  "vyska_m": 13.3,
+  "fasady_px": 28436,
+  "fasady_podil": 0.9,
+  "strecha_px": 23204,
+  "strecha_podil": 1.03,
+  "celkem_px": 51640,
+  "poradi": 27,
+  "vybrano": true,
   "slug": "mlynska-kolonada"
  },
  {
-  "nazev": "lázeňský dům Mánes",
+  "nazev": "Karlovy Vary dolní nádraží",
   "druh": "pojmenovaná budova",
-  "lat": 50.222553,
-  "lon": 12.869665,
+  "lat": 50.230057,
+  "lon": 12.86405,
   "typ": [
-   "občanská stavba"
+   "train_station"
   ],
   "ctverec": [
    0,
-   0
+   1
   ],
   "oids": [
-   "e25ab0cd"
+   "858e9d86"
   ],
-  "adresa": "Křižíkova 1352",
-  "plocha_m2": 435,
-  "vyska_m": 22.9,
-  "fasady_px": 10308,
-  "fasady_podil": 0.79,
-  "strecha_px": 5552,
+  "adresa": "Západní 2080",
+  "plocha_m2": 1926,
+  "vyska_m": 21.8,
+  "fasady_px": 28028,
+  "fasady_podil": 0.52,
+  "strecha_px": 24676,
   "strecha_podil": 1.02,
-  "celkem_px": 15860,
-  "poradi": 54,
-  "vybrano": false,
-  "slug": "lazensky-dum-manes"
- },
- {
-  "nazev": "Hala pro míčové sporty",
-  "druh": "pojmenovaná budova",
-  "lat": 50.223084,
-  "lon": 12.844741,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   -1,
-   0
-  ],
-  "oids": [
-   "48015a83"
-  ],
-  "adresa": null,
-  "plocha_m2": 2852,
-  "vyska_m": 8.1,
-  "fasady_px": 10148,
-  "fasady_podil": 1.0,
-  "strecha_px": 36300,
-  "strecha_podil": 1.02,
-  "celkem_px": 46448,
-  "poradi": 55,
-  "vybrano": false,
-  "slug": "hala-pro-micove-sporty"
- },
- {
-  "nazev": "vila Eden",
-  "druh": "pojmenovaná budova",
-  "lat": 50.223061,
-  "lon": 12.8699,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "77b32f7d"
-  ],
-  "adresa": "Křižíkova 1345",
-  "plocha_m2": 393,
-  "vyska_m": 22.3,
-  "fasady_px": 9820,
-  "fasady_podil": 0.7,
-  "strecha_px": 5056,
-  "strecha_podil": 1.03,
-  "celkem_px": 14876,
-  "poradi": 56,
-  "vybrano": false,
-  "slug": "vila-eden"
- },
- {
-  "wikidata": "Q31517493",
-  "nazev": "Spořitelna",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "41634/4-4122",
-  "lat": 50.2220132227,
-  "lon": 12.8831960265,
-  "foto": "Karlovy Vary Divadelní náměstí 243-1 Spořitelna červenec 2026.jpg",
-  "commons": "Česká spořitelna (Karlovy Vary)",
-  "cswiki": "Spořitelna (Karlovy Vary)",
-  "typ": [
-   "budova spořitelny"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "43b4146f"
-  ],
-  "adresa": "Divadelní náměstí 243",
-  "plocha_m2": 603,
-  "vyska_m": 26.0,
-  "fasady_px": 9812,
-  "fasady_podil": 0.78,
-  "strecha_px": 7732,
-  "strecha_podil": 1.03,
-  "celkem_px": 17544,
-  "poradi": 57,
-  "vybrano": false,
-  "slug": "sporitelna"
- },
- {
-  "wikidata": "Q31516572",
-  "nazev": "Vila Becher",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "20197/4-4991",
-  "lat": 50.22619,
-  "lon": 12.87469,
-  "foto": "Becherova vila Karlovy Vary.jpg",
-  "commons": "Becherova vila",
-  "cswiki": "Becherova vila",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "37c860e3"
-  ],
-  "adresa": "Krále Jiřího 1196",
-  "plocha_m2": 397,
-  "vyska_m": 21.1,
-  "fasady_px": 9812,
-  "fasady_podil": 0.93,
-  "strecha_px": 5080,
-  "strecha_podil": 1.02,
-  "celkem_px": 14892,
-  "poradi": 58,
-  "vybrano": false,
-  "slug": "vila-becher"
- },
- {
-  "nazev": "vila Bayer",
-  "druh": "pojmenovaná budova",
-  "lat": 50.228121,
-  "lon": 12.87372,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "98c05d55"
-  ],
-  "adresa": "Krále Jiřího 1178",
-  "plocha_m2": 295,
-  "vyska_m": 23.6,
-  "fasady_px": 9704,
-  "fasady_podil": 0.78,
-  "strecha_px": 3948,
-  "strecha_podil": 1.07,
-  "celkem_px": 13652,
-  "poradi": 59,
-  "vybrano": false,
-  "slug": "vila-bayer"
- },
- {
-  "wikidata": "Q783890",
-  "nazev": "Rozhledna Diana",
-  "popis": "rozhledna v Karlových Varech",
-  "uskp": "15221/4-4129",
-  "lat": 50.219,
-  "lon": 12.8724,
-  "foto": "Karlovy Vary, horní stanice lanové dráhy Diana a rozhledna.jpg",
-  "commons": "Rozhledna Diana (Karlovy Vary)",
-  "cswiki": "Rozhledna Diana",
-  "typ": [
-   "rozhledna"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "f269d84b"
-  ],
-  "adresa": null,
-  "plocha_m2": 59,
-  "vyska_m": 41.0,
-  "fasady_px": 9596,
-  "fasady_podil": 0.99,
-  "strecha_px": 800,
-  "strecha_podil": 1.08,
-  "celkem_px": 10396,
-  "poradi": 60,
-  "vybrano": false,
-  "slug": "rozhledna-diana"
- },
- {
-  "nazev": "vila Mignon",
-  "druh": "pojmenovaná budova",
-  "lat": 50.22466,
-  "lon": 12.875766,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "9c49614d"
-  ],
-  "adresa": "Sadová 1049",
-  "plocha_m2": 293,
-  "vyska_m": 22.4,
-  "fasady_px": 9584,
-  "fasady_podil": 0.96,
-  "strecha_px": 3760,
-  "strecha_podil": 1.03,
-  "celkem_px": 13344,
-  "poradi": 61,
-  "vybrano": false,
-  "slug": "vila-mignon"
- },
- {
-  "nazev": "vila Silva",
-  "druh": "pojmenovaná budova",
-  "lat": 50.224346,
-  "lon": 12.876071,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "e1c83814"
-  ],
-  "adresa": "Petra Velikého 974",
-  "plocha_m2": 395,
-  "vyska_m": 19.3,
-  "fasady_px": 9504,
-  "fasady_podil": 0.83,
-  "strecha_px": 5052,
-  "strecha_podil": 1.02,
-  "celkem_px": 14556,
-  "poradi": 62,
-  "vybrano": false,
-  "slug": "vila-silva"
- },
- {
-  "nazev": "vila Chopin",
-  "druh": "pojmenovaná budova",
-  "lat": 50.224106,
-  "lon": 12.875354,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "5ca1aa8e"
-  ],
-  "adresa": "Krále Jiřího 1000",
-  "plocha_m2": 398,
-  "vyska_m": 23.2,
-  "fasady_px": 9484,
-  "fasady_podil": 0.77,
-  "strecha_px": 5128,
-  "strecha_podil": 1.03,
-  "celkem_px": 14612,
-  "poradi": 63,
-  "vybrano": false,
-  "slug": "vila-chopin"
- },
- {
-  "nazev": "svatý Petr a Pavel",
-  "druh": "pojmenovaná budova",
-  "lat": 50.218335,
-  "lon": 12.882993,
-  "typ": [
-   "kostel"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "00c740cc"
-  ],
-  "adresa": "Mariánskolázeňská 3",
-  "plocha_m2": 487,
-  "vyska_m": 10.5,
-  "fasady_px": 9020,
-  "fasady_podil": 0.92,
-  "strecha_px": 6240,
-  "strecha_podil": 1.03,
-  "celkem_px": 15260,
-  "poradi": 64,
-  "vybrano": false,
-  "slug": "svaty-petr-a-pavel"
- },
- {
-  "wikidata": "Q37340440",
-  "nazev": "dům Liberty",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10840/4-5031",
-  "lat": 50.2273683,
-  "lon": 12.8750375,
-  "foto": "Vila Liberty.jpg",
-  "commons": "Vila Liberty–Watzka (Karlovy Vary)",
-  "cswiki": "Vila Liberty",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "495fb5df"
-  ],
-  "adresa": "Krále Jiřího 1106",
-  "plocha_m2": 277,
-  "vyska_m": 27.5,
-  "fasady_px": 9016,
-  "fasady_podil": 0.95,
-  "strecha_px": 3672,
-  "strecha_podil": 1.06,
-  "celkem_px": 12688,
-  "poradi": 65,
-  "vybrano": false,
-  "slug": "dum-liberty"
- },
- {
-  "wikidata": "Q31518562",
-  "nazev": "Lázeňský dům Wolker",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "46834/4-4534",
-  "lat": 50.22291,
-  "lon": 12.883,
-  "foto": "Lázeňský dům Wolker.jpg",
-  "commons": null,
-  "cswiki": null,
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "a0931414"
-  ],
-  "adresa": "Tržiště 35",
-  "plocha_m2": 334,
-  "vyska_m": 28.2,
-  "fasady_px": 8904,
-  "fasady_podil": 0.78,
-  "strecha_px": 4412,
-  "strecha_podil": 1.06,
-  "celkem_px": 13316,
-  "poradi": 66,
-  "vybrano": false,
-  "slug": "lazensky-dum-wolker"
- },
- {
-  "wikidata": "Q31517798",
-  "nazev": "dům Černý orel",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10839/4-5032",
-  "lat": 50.2237751059,
-  "lon": 12.8838716621,
-  "foto": "Karlovy Vary, Černý orel.jpg",
-  "commons": "Černý orel (Karlovy Vary)",
-  "cswiki": "Dům Černý orel",
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "426051a0"
-  ],
-  "adresa": "Tržiště 26",
-  "plocha_m2": 300,
-  "vyska_m": 28.2,
-  "fasady_px": 8652,
-  "fasady_podil": 0.7,
-  "strecha_px": 3916,
-  "strecha_podil": 1.05,
-  "celkem_px": 12568,
-  "poradi": 67,
-  "vybrano": false,
-  "slug": "dum-cerny-orel"
- },
- {
-  "wikidata": "Q37340753",
-  "nazev": "soubor domů Mariánskolázeňské ulice",
-  "popis": "domy Mariánskolázeňská 301/1, 298/3, 302/5,(303/7, 540/9), 304/11, 448/13, 467/15, (472/17), 19, 307/27, 547/29, (580/31), 308/33, 516/35, 698/37 v Karlových Varech",
-  "uskp": "15185/4-4133",
-  "lat": 50.2189829,
-  "lon": 12.8822871,
-  "foto": "LD Sofie.jpg",
-  "commons": "Soubor domů Mariánskolázeňské ulice (Karlovy Vary)",
-  "cswiki": null,
-  "typ": [
-   "komplex budov"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "5daa9332"
-  ],
-  "adresa": "Mariánskolázeňská 307",
-  "plocha_m2": 300,
-  "vyska_m": 25.3,
-  "fasady_px": 8632,
-  "fasady_podil": 0.71,
-  "strecha_px": 3840,
-  "strecha_podil": 1.02,
-  "celkem_px": 12472,
-  "poradi": 68,
-  "vybrano": false,
-  "slug": "soubor-domu-marianskolazenske-ul"
- },
- {
-  "nazev": "Schlosspark",
-  "druh": "pojmenovaná budova",
-  "lat": 50.223173,
-  "lon": 12.885466,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "6595e34f"
-  ],
-  "adresa": "Kolmá 996",
-  "plocha_m2": 241,
-  "vyska_m": 26.3,
-  "fasady_px": 8620,
-  "fasady_podil": 0.85,
-  "strecha_px": 3164,
-  "strecha_podil": 1.05,
-  "celkem_px": 11784,
-  "poradi": 69,
-  "vybrano": false,
-  "slug": "schlosspark"
- },
- {
-  "wikidata": "Q31515892",
-  "nazev": "vila Ritter",
-  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10847/4-5029",
-  "lat": 50.22475,
-  "lon": 12.87395,
-  "foto": "Karlovy Vary Krále Jiřího 991-1 Brno (Ritter) (1).jpg",
-  "commons": "Spa Hotel Villa Ritter",
-  "cswiki": "Vila Ritter (Karlovy Vary)",
-  "typ": [
-   "lázeňský dům",
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "06286458"
-  ],
-  "adresa": "Krále Jiřího 991",
-  "plocha_m2": 275,
-  "vyska_m": 25.2,
-  "fasady_px": 8504,
-  "fasady_podil": 0.85,
-  "strecha_px": 3644,
-  "strecha_podil": 1.06,
-  "celkem_px": 12148,
-  "poradi": 70,
-  "vybrano": false,
-  "slug": "vila-ritter"
- },
- {
-  "nazev": "vila Charlotte",
-  "druh": "pojmenovaná budova",
-  "lat": 50.224841,
-  "lon": 12.87779,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "496bf9d2"
-  ],
-  "adresa": "Petra Velikého 928",
-  "plocha_m2": 224,
-  "vyska_m": 22.2,
-  "fasady_px": 8484,
-  "fasady_podil": 0.92,
-  "strecha_px": 2940,
-  "strecha_podil": 1.05,
-  "celkem_px": 11424,
-  "poradi": 71,
-  "vybrano": false,
-  "slug": "vila-charlotte"
- },
- {
-  "nazev": "vila Titania",
-  "druh": "pojmenovaná budova",
-  "lat": 50.226506,
-  "lon": 12.874705,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "1cc48eaf"
-  ],
-  "adresa": "Krále Jiřího 1264",
-  "plocha_m2": 376,
-  "vyska_m": 18.2,
-  "fasady_px": 8408,
-  "fasady_podil": 0.82,
-  "strecha_px": 4792,
-  "strecha_podil": 1.02,
-  "celkem_px": 13200,
-  "poradi": 72,
-  "vybrano": false,
-  "slug": "vila-titania"
+  "celkem_px": 52704,
+  "poradi": 28,
+  "vybrano": true,
+  "slug": "karlovy-vary-dolni-nadrazi"
  },
  {
   "nazev": "Spa Resort Sanssouci - Green House",
@@ -2152,508 +855,15 @@
   ],
   "adresa": null,
   "plocha_m2": 1971,
-  "vyska_m": 9.9,
-  "fasady_px": 8244,
-  "fasady_podil": 0.74,
-  "strecha_px": 23740,
-  "strecha_podil": 0.96,
-  "celkem_px": 31984,
-  "poradi": 73,
-  "vybrano": false,
+  "vyska_m": 27.6,
+  "fasady_px": 26552,
+  "fasady_podil": 0.85,
+  "strecha_px": 24840,
+  "strecha_podil": 1.01,
+  "celkem_px": 51392,
+  "poradi": 29,
+  "vybrano": true,
   "slug": "spa-resort-sanssouci-green-house"
- },
- {
-  "wikidata": "Q31516116",
-  "nazev": "vila Vyšehrad",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10850/4-5030",
-  "lat": 50.22552,
-  "lon": 12.87429,
-  "foto": "Karlovy Vary Krále Jiřího 1087-5 Vyšehrad (1).jpg",
-  "commons": "Vila Vyšehrad (Karlovy Vary)",
-  "cswiki": "Vila Vyšehrad",
-  "typ": [
-   "lázeňský dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "cfeaf0e4"
-  ],
-  "adresa": "Krále Jiřího 1087",
-  "plocha_m2": 251,
-  "vyska_m": 23.4,
-  "fasady_px": 8152,
-  "fasady_podil": 0.7,
-  "strecha_px": 3228,
-  "strecha_podil": 1.03,
-  "celkem_px": 11380,
-  "poradi": 74,
-  "vybrano": false,
-  "slug": "vila-vysehrad"
- },
- {
-  "nazev": "Apartment Karlovy Vary",
-  "druh": "pojmenovaná budova",
-  "lat": 50.239863,
-  "lon": 12.892552,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "c22debf1"
-  ],
-  "adresa": "Mattoniho nábřeží 204",
-  "plocha_m2": 1141,
-  "vyska_m": 6.6,
-  "fasady_px": 8100,
-  "fasady_podil": 0.94,
-  "strecha_px": 14660,
-  "strecha_podil": 1.03,
-  "celkem_px": 22760,
-  "poradi": 75,
-  "vybrano": false,
-  "slug": "apartment-karlovy-vary"
- },
- {
-  "wikidata": "Q37340479",
-  "nazev": "Vodojem č. I",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "11888/4-4757",
-  "lat": 50.22737,
-  "lon": 12.86757,
-  "foto": "Karlovy Vary vodojem-střelnice (2).jpg",
-  "commons": null,
-  "cswiki": null,
-  "typ": [
-   "vodárenská věž"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "865017de"
-  ],
-  "adresa": "Svahová 2038",
-  "plocha_m2": 688,
-  "vyska_m": 7.0,
-  "fasady_px": 8060,
-  "fasady_podil": 1.01,
-  "strecha_px": 8856,
-  "strecha_podil": 1.03,
-  "celkem_px": 16916,
-  "poradi": 76,
-  "vybrano": false,
-  "slug": "vodojem-c-i"
- },
- {
-  "wikidata": "Q31515360",
-  "nazev": "hotel Palacký",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "28919/4-4558",
-  "lat": 50.2214550029,
-  "lon": 12.8803674598,
-  "foto": "Karlovy Vary, Palacký.jpg",
-  "commons": "Palacký House (Karlovy Vary)",
-  "cswiki": "Dům Palacký",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "ef113ba3"
-  ],
-  "adresa": "Stará Louka 340",
-  "plocha_m2": 434,
-  "vyska_m": 33.0,
-  "fasady_px": 8056,
-  "fasady_podil": 0.4,
-  "strecha_px": 5492,
-  "strecha_podil": 1.01,
-  "celkem_px": 13548,
-  "poradi": 77,
-  "vybrano": false,
-  "slug": "hotel-palacky"
- },
- {
-  "nazev": "Lidl",
-  "druh": "pojmenovaná budova",
-  "lat": 50.234702,
-  "lon": 12.87407,
-  "typ": [
-   "komerční budova"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "de4d6253"
-  ],
-  "adresa": "Vítězná 2117",
-  "plocha_m2": 1499,
-  "vyska_m": 9.1,
-  "fasady_px": 7980,
-  "fasady_podil": 1.02,
-  "strecha_px": 19088,
-  "strecha_podil": 1.02,
-  "celkem_px": 27068,
-  "poradi": 78,
-  "vybrano": false,
-  "slug": "lidl-2"
- },
- {
-  "wikidata": "Q31516179",
-  "nazev": "Vila Pupp",
-  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "104162",
-  "lat": 50.2188081,
-  "lon": 12.8922058,
-  "foto": "Karlovy Vary Vila Pupp (1).jpg",
-  "commons": "Vila Pupp",
-  "cswiki": "Vila Pupp (Karlovy Vary)",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "d45231e0"
-  ],
-  "adresa": "Jarní 1235",
-  "plocha_m2": 372,
-  "vyska_m": 19.3,
-  "fasady_px": 7976,
-  "fasady_podil": 0.94,
-  "strecha_px": 4888,
-  "strecha_podil": 1.05,
-  "celkem_px": 12864,
-  "poradi": 79,
-  "vybrano": false,
-  "slug": "vila-pupp"
- },
- {
-  "wikidata": "Q31516230",
-  "nazev": "Mateřská škola",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10312/4-4906",
-  "lat": 50.22375861111111,
-  "lon": 12.888751666666666,
-  "foto": "MS Na Vyhlidce.jpg",
-  "commons": null,
-  "cswiki": null,
-  "typ": [
-   "školní budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "9232c62a"
-  ],
-  "adresa": "Na Vyhlídce 93",
-  "plocha_m2": 386,
-  "vyska_m": 19.7,
-  "fasady_px": 7896,
-  "fasady_podil": 0.82,
-  "strecha_px": 4960,
-  "strecha_podil": 1.03,
-  "celkem_px": 12856,
-  "poradi": 80,
-  "vybrano": false,
-  "slug": "materska-skola"
- },
- {
-  "wikidata": "Q31517176",
-  "nazev": "vila Marghareta",
-  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "45809/4-4563",
-  "lat": 50.2180564,
-  "lon": 12.8901339,
-  "foto": "P6100147 Villa Marghareta, Karlovy Vary, Czech Republic.JPG",
-  "commons": "Vila Marghareta",
-  "cswiki": "Vila Margareta (Karlovy Vary)",
-  "typ": [
-   "lázeňský dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "7f1cfbc6"
-  ],
-  "adresa": "U Imperiálu 1048",
-  "plocha_m2": 369,
-  "vyska_m": 16.4,
-  "fasady_px": 7872,
-  "fasady_podil": 0.86,
-  "strecha_px": 4768,
-  "strecha_podil": 1.03,
-  "celkem_px": 12640,
-  "poradi": 81,
-  "vybrano": false,
-  "slug": "vila-marghareta"
- },
- {
-  "nazev": "PENNY",
-  "druh": "pojmenovaná budova",
-  "lat": 50.236696,
-  "lon": 12.897472,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "9ce53f95"
-  ],
-  "adresa": "Stará Kysibelská 642",
-  "plocha_m2": 1061,
-  "vyska_m": 7.6,
-  "fasady_px": 7832,
-  "fasady_podil": 0.91,
-  "strecha_px": 13460,
-  "strecha_podil": 1.01,
-  "celkem_px": 21292,
-  "poradi": 82,
-  "vybrano": false,
-  "slug": "penny"
- },
- {
-  "nazev": "vila Fink",
-  "druh": "pojmenovaná budova",
-  "lat": 50.227846,
-  "lon": 12.874279,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "fec67d57"
-  ],
-  "adresa": "Krále Jiřího 1181",
-  "plocha_m2": 392,
-  "vyska_m": 25.1,
-  "fasady_px": 7752,
-  "fasady_podil": 0.71,
-  "strecha_px": 5080,
-  "strecha_podil": 1.04,
-  "celkem_px": 12832,
-  "poradi": 83,
-  "vybrano": false,
-  "slug": "vila-fink"
- },
- {
-  "nazev": "vila Senta",
-  "druh": "pojmenovaná budova",
-  "lat": 50.228314,
-  "lon": 12.871389,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "0be46212"
-  ],
-  "adresa": "Krále Jiřího 1263",
-  "plocha_m2": 260,
-  "vyska_m": 21.0,
-  "fasady_px": 7684,
-  "fasady_podil": 0.86,
-  "strecha_px": 3412,
-  "strecha_podil": 1.05,
-  "celkem_px": 11096,
-  "poradi": 84,
-  "vybrano": false,
-  "slug": "vila-senta"
- },
- {
-  "wikidata": "Q31515142",
-  "nazev": "lázeňský dům Atlantic",
-  "popis": "hotel v Karlových Varech",
-  "uskp": "32832/4-4147",
-  "lat": 50.22253,
-  "lon": 12.88262,
-  "foto": "Atlantic Karlovy Vary.JPG",
-  "commons": "Spa Hotel Atlantic",
-  "cswiki": "Hotel Atlantic Palace",
-  "typ": [
-   "hotel",
-   "budova hotelu"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "d1358033"
-  ],
-  "adresa": "Tržiště 37",
-  "plocha_m2": 314,
-  "vyska_m": 23.2,
-  "fasady_px": 7680,
-  "fasady_podil": 0.98,
-  "strecha_px": 4080,
-  "strecha_podil": 1.04,
-  "celkem_px": 11760,
-  "poradi": 85,
-  "vybrano": false,
-  "slug": "lazensky-dum-atlantic"
- },
- {
-  "wikidata": "Q31514259",
-  "nazev": "dům Embassy",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "40122/4-4536",
-  "lat": 50.2204648753,
-  "lon": 12.8801014104,
-  "foto": "Karlovy Vary, Embassy.jpg",
-  "commons": "Embassy (Karlovy Vary)",
-  "cswiki": "Dům Embassy",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "0ec8d180"
-  ],
-  "adresa": "Nová louka 295",
-  "plocha_m2": 229,
-  "vyska_m": 26.2,
-  "fasady_px": 7580,
-  "fasady_podil": 0.41,
-  "strecha_px": 3016,
-  "strecha_podil": 1.05,
-  "celkem_px": 10596,
-  "poradi": 86,
-  "vybrano": false,
-  "slug": "dum-embassy"
- },
- {
-  "nazev": "Anglický dvůr",
-  "druh": "pojmenovaná budova",
-  "lat": 50.225929,
-  "lon": 12.876859,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "72c65542"
-  ],
-  "adresa": "Sadová 956",
-  "plocha_m2": 266,
-  "vyska_m": 26.5,
-  "fasady_px": 7544,
-  "fasady_podil": 0.57,
-  "strecha_px": 3160,
-  "strecha_podil": 0.95,
-  "celkem_px": 10704,
-  "poradi": 87,
-  "vybrano": false,
-  "slug": "anglicky-dvur"
- },
- {
-  "wikidata": "Q31518488",
-  "nazev": "Obchodní dům čp. 82",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "36635/4-4503",
-  "lat": 50.22599,
-  "lon": 12.88207,
-  "foto": "Karlovy Vary OD Baťa (01).jpg",
-  "commons": "Obchodní dům Baťa (Karlovy Vary)",
-  "cswiki": "Obchodní dům Baťa (Karlovy Vary)",
-  "typ": [
-   "obchodní dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "7073f2fb"
-  ],
-  "adresa": "Vřídelní 82",
-  "plocha_m2": 365,
-  "vyska_m": 28.7,
-  "fasady_px": 7512,
-  "fasady_podil": 0.66,
-  "strecha_px": 4744,
-  "strecha_podil": 1.04,
-  "celkem_px": 12256,
-  "poradi": 88,
-  "vybrano": false,
-  "slug": "obchodni-dum-cp-82"
- },
- {
-  "wikidata": "Q31516650",
-  "nazev": "lázeňský dům Kladno",
-  "popis": "dům v Karlových Varech",
-  "uskp": "19987/4-4555",
-  "lat": 50.2226977597,
-  "lon": 12.8821896028,
-  "foto": "LD Kladno.jpg",
-  "commons": "Börse House (Karlovy Vary)",
-  "cswiki": "Dům Bursa",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "d5cb96c6"
-  ],
-  "adresa": "Tržiště 377",
-  "plocha_m2": 347,
-  "vyska_m": 27.2,
-  "fasady_px": 7504,
-  "fasady_podil": 0.43,
-  "strecha_px": 4468,
-  "strecha_podil": 1.03,
-  "celkem_px": 11972,
-  "poradi": 89,
-  "vybrano": false,
-  "slug": "lazensky-dum-kladno"
  },
  {
   "wikidata": "Q38093299",
@@ -2678,327 +888,228 @@
   ],
   "adresa": null,
   "plocha_m2": 599,
-  "vyska_m": 10.5,
-  "fasady_px": 7496,
-  "fasady_podil": 0.83,
-  "strecha_px": 7732,
+  "vyska_m": 43.4,
+  "fasady_px": 26116,
+  "fasady_podil": 0.7,
+  "strecha_px": 7680,
   "strecha_podil": 1.03,
-  "celkem_px": 15228,
-  "poradi": 90,
-  "vybrano": false,
+  "celkem_px": 33796,
+  "poradi": 30,
+  "vybrano": true,
   "slug": "kostel-svateho-krize"
  },
  {
-  "wikidata": "Q19602464",
-  "nazev": "Městské divadlo Karlovy Vary",
-  "popis": "městské divadlo v Karlových Varech",
-  "uskp": "34181/4-881",
-  "lat": 50.2210789419,
-  "lon": 12.8817838479,
-  "foto": "Karlovy Vary, divadlo.jpg",
-  "commons": "Divadlo Karlovy Vary",
-  "cswiki": "Městské divadlo Karlovy Vary",
-  "typ": [
-   "budova divadla"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "e3b4fb4f"
-  ],
-  "adresa": "Nová louka 22",
-  "plocha_m2": 1038,
-  "vyska_m": 20.7,
-  "fasady_px": 7452,
-  "fasady_podil": 0.4,
-  "strecha_px": 13248,
-  "strecha_podil": 1.02,
-  "celkem_px": 20700,
-  "poradi": 91,
-  "vybrano": false,
-  "slug": "mestske-divadlo-karlovy-vary"
- },
- {
-  "wikidata": "Q31515570",
-  "nazev": "lázeňský dům Paderewski",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "36391/4-4042",
-  "lat": 50.2244865969,
-  "lon": 12.8834098221,
-  "foto": "Karlovy Vary Lázeňská 480-5 Paderewski (1).jpg",
-  "commons": "Spa Hotel Paderewski (Karlovy Vary)",
-  "cswiki": "Dům Paderewski",
+  "nazev": "Tréninková hala",
+  "druh": "pojmenovaná budova",
+  "lat": 50.223907,
+  "lon": 12.843438,
   "typ": [
    "budova"
   ],
-  "druh": "památka",
   "ctverec": [
-   1,
+   -1,
    0
   ],
   "oids": [
-   "e3897e11"
-  ],
-  "adresa": "Lázeňská 480",
-  "plocha_m2": 363,
-  "vyska_m": 22.6,
-  "fasady_px": 7340,
-  "fasady_podil": 0.81,
-  "strecha_px": 4368,
-  "strecha_podil": 0.96,
-  "celkem_px": 11708,
-  "poradi": 92,
-  "vybrano": false,
-  "slug": "lazensky-dum-paderewski"
- },
- {
-  "wikidata": "Q31517733",
-  "nazev": "vila Artemis",
-  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "49748/4-5153",
-  "lat": 50.2249,
-  "lon": 12.87717,
-  "foto": "Karlovy Vary Petra Velikého 853-8 Artemis (2).jpg",
-  "commons": "Vila Artemis (Karlovy Vary)",
-  "cswiki": "Vila Artemis (Karlovy Vary)",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "689dc021"
-  ],
-  "adresa": "Petra Velikého 853",
-  "plocha_m2": 230,
-  "vyska_m": 16.6,
-  "fasady_px": 7192,
-  "fasady_podil": 0.83,
-  "strecha_px": 2984,
-  "strecha_podil": 1.04,
-  "celkem_px": 10176,
-  "poradi": 93,
-  "vybrano": false,
-  "slug": "vila-artemis"
- },
- {
-  "nazev": "Rudolf II",
-  "druh": "pojmenovaná budova",
-  "lat": 50.227808,
-  "lon": 12.875567,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "e82d5908"
-  ],
-  "adresa": "Zahradní 999",
-  "plocha_m2": 399,
-  "vyska_m": 25.0,
-  "fasady_px": 7136,
-  "fasady_podil": 0.66,
-  "strecha_px": 5152,
-  "strecha_podil": 1.03,
-  "celkem_px": 12288,
-  "poradi": 94,
-  "vybrano": false,
-  "slug": "rudolf-ii"
- },
- {
-  "wikidata": "Q37340415",
-  "nazev": "dům Metropole",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "105065",
-  "lat": 50.2223861,
-  "lon": 12.8812808,
-  "foto": "Karlovy Vary - dům Metropole v ul. Pod Jelením skokem čp. 362 (4).jpg",
-  "commons": "Metropole house (Karlovy Vary)",
-  "cswiki": "Dům Metropol",
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "9f309c27"
-  ],
-  "adresa": "Pod Jelením skokem 362",
-  "plocha_m2": 232,
-  "vyska_m": 21.1,
-  "fasady_px": 7012,
-  "fasady_podil": 0.98,
-  "strecha_px": 2968,
-  "strecha_podil": 1.02,
-  "celkem_px": 9980,
-  "poradi": 95,
-  "vybrano": false,
-  "slug": "dum-metropole"
- },
- {
-  "nazev": "vila Jelení",
-  "druh": "pojmenovaná budova",
-  "lat": 50.220149,
-  "lon": 12.877838,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "a60daf11"
-  ],
-  "adresa": "Mariánská 321",
-  "plocha_m2": 223,
-  "vyska_m": 18.6,
-  "fasady_px": 6864,
-  "fasady_podil": 0.99,
-  "strecha_px": 2944,
-  "strecha_podil": 1.06,
-  "celkem_px": 9808,
-  "poradi": 96,
-  "vybrano": false,
-  "slug": "vila-jeleni"
- },
- {
-  "wikidata": "Q31514947",
-  "nazev": "dům Rubín",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "34615/4-4532",
-  "lat": 50.2259,
-  "lon": 12.88216,
-  "foto": "Karlovy Vary, Rubín.jpg",
-  "commons": "Ruby House (Karlovy Vary)",
-  "cswiki": "Dům Rubín",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "f142d857"
-  ],
-  "adresa": "Vřídelní 83",
-  "plocha_m2": 237,
-  "vyska_m": 25.7,
-  "fasady_px": 6812,
-  "fasady_podil": 1.0,
-  "strecha_px": 3060,
-  "strecha_podil": 1.03,
-  "celkem_px": 9872,
-  "poradi": 97,
-  "vybrano": false,
-  "slug": "dum-rubin"
- },
- {
-  "wikidata": "Q31516507",
-  "nazev": "vila Skt. Georg",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "104419",
-  "lat": 50.23032,
-  "lon": 12.87814,
-  "foto": "Vila Skt Georg.jpg",
-  "commons": "Vila Skt. Georg (Karlovy Vary)",
-  "cswiki": "Vila Skt. Georg",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "305d0269"
-  ],
-  "adresa": "Havlíčkova 1370",
-  "plocha_m2": 172,
-  "vyska_m": 16.1,
-  "fasady_px": 6580,
-  "fasady_podil": 1.02,
-  "strecha_px": 2208,
-  "strecha_podil": 1.03,
-  "celkem_px": 8788,
-  "poradi": 98,
-  "vybrano": false,
-  "slug": "vila-skt-georg"
- },
- {
-  "nazev": "Balneo - Spa Resort Sanssouci",
-  "druh": "pojmenovaná budova",
-  "lat": 50.218838,
-  "lon": 12.890384,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "9033e02d"
+   "f4298e80"
   ],
   "adresa": null,
-  "plocha_m2": 811,
-  "vyska_m": 12.3,
-  "fasady_px": 6560,
-  "fasady_podil": 0.76,
-  "strecha_px": 10420,
-  "strecha_podil": 1.03,
-  "celkem_px": 16980,
-  "poradi": 99,
-  "vybrano": false,
-  "slug": "balneo-spa-resort-sanssouci"
+  "plocha_m2": 3401,
+  "vyska_m": 18.2,
+  "fasady_px": 25820,
+  "fasady_podil": 0.96,
+  "strecha_px": 42536,
+  "strecha_podil": 1.0,
+  "celkem_px": 68356,
+  "poradi": 31,
+  "vybrano": true,
+  "slug": "treninkova-hala"
  },
  {
-  "nazev": "vila Carlton",
+  "nazev": "svatý Petr a Pavel",
   "druh": "pojmenovaná budova",
-  "lat": 50.225077,
-  "lon": 12.876717,
+  "lat": 50.218335,
+  "lon": 12.882993,
+  "typ": [
+   "kostel"
+  ],
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "00c740cc"
+  ],
+  "adresa": "Mariánskolázeňská 3",
+  "plocha_m2": 487,
+  "vyska_m": 28.6,
+  "fasady_px": 24360,
+  "fasady_podil": 0.91,
+  "strecha_px": 6144,
+  "strecha_podil": 1.01,
+  "celkem_px": 30504,
+  "poradi": 32,
+  "vybrano": true,
+  "slug": "kostel-svatych-petra-a-pavla"
+ },
+ {
+  "wikidata": "Q31518214",
+  "nazev": "Základní škola",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary, rejstříkové číslo 12650/4-4929",
+  "uskp": "12650/4-4929",
+  "lat": 50.2215937032,
+  "lon": 12.8879959477,
+  "foto": "ZS jazyku.jpg",
+  "commons": null,
+  "cswiki": null,
+  "typ": [
+   "školní budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "7952cfe9"
+  ],
+  "adresa": "Libušina 1032",
+  "plocha_m2": 1190,
+  "vyska_m": 28.5,
+  "fasady_px": 23172,
+  "fasady_podil": 0.7,
+  "strecha_px": 15228,
+  "strecha_podil": 1.02,
+  "celkem_px": 38400,
+  "poradi": 33,
+  "vybrano": true,
+  "slug": "zakladni-skola"
+ },
+ {
+  "nazev": "Hotel Pavlov",
+  "druh": "pojmenovaná budova",
+  "lat": 50.228119,
+  "lon": 12.87916,
   "typ": [
    "hotel"
   ],
   "ctverec": [
-   0,
+   1,
    1
   ],
   "oids": [
-   "de19592b"
+   "79d961d5"
   ],
-  "adresa": "Petra Velikého 1014",
-  "plocha_m2": 372,
-  "vyska_m": 13.3,
-  "fasady_px": 6544,
-  "fasady_podil": 0.81,
-  "strecha_px": 4772,
-  "strecha_podil": 1.03,
-  "celkem_px": 11316,
-  "poradi": 100,
-  "vybrano": false,
-  "slug": "vila-carlton"
+  "adresa": "I. P. Pavlova 71",
+  "plocha_m2": 462,
+  "vyska_m": 32.0,
+  "fasady_px": 21428,
+  "fasady_podil": 0.92,
+  "strecha_px": 6036,
+  "strecha_podil": 1.05,
+  "celkem_px": 27464,
+  "poradi": 34,
+  "vybrano": true,
+  "slug": "hotel-pavlov"
  },
  {
-  "nazev": "Středisko Svatý Linhart",
+  "wikidata": "Q37340451",
+  "nazev": "Savoy Westend",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10777/4-5018",
+  "lat": 50.2246,
+  "lon": 12.87659,
+  "foto": "Karlovy Vary Petra Velikého 583-16 Thomayer.jpg",
+  "commons": "Savoy Westend (Karlovy Vary)",
+  "cswiki": "Savoy Westend (hotel)",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "49e5bd43"
+  ],
+  "adresa": "Petra Velikého 583",
+  "plocha_m2": 642,
+  "vyska_m": 36.7,
+  "fasady_px": 20924,
+  "fasady_podil": 0.71,
+  "strecha_px": 8200,
+  "strecha_podil": 1.02,
+  "celkem_px": 29124,
+  "poradi": 35,
+  "vybrano": true,
+  "slug": "savoy-westend"
+ },
+ {
+  "nazev": "Kaufland",
   "druh": "pojmenovaná budova",
-  "lat": 50.20918,
-  "lon": 12.844353,
+  "lat": 50.2333,
+  "lon": 12.841334,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   -1,
+   1
+  ],
+  "oids": [
+   "217a3fed"
+  ],
+  "adresa": "Sokolovská 1019",
+  "plocha_m2": 6040,
+  "vyska_m": 11.6,
+  "fasady_px": 19896,
+  "fasady_podil": 0.94,
+  "strecha_px": 76432,
+  "strecha_podil": 1.01,
+  "celkem_px": 96328,
+  "poradi": 36,
+  "vybrano": true,
+  "slug": "kaufland"
+ },
+ {
+  "wikidata": "Q27865889",
+  "nazev": "Goethova vyhlídka",
+  "popis": "vyhlídka/ulice v Karlových Varech",
+  "uskp": "15403/4-4131",
+  "lat": 50.2240347,
+  "lon": 12.9033361,
+  "foto": "Goethovarozhledna4.jpg",
+  "commons": "Goethova vyhlídka",
+  "cswiki": "Goethova vyhlídka",
+  "typ": [
+   "rozhledna"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "63e86bac"
+  ],
+  "adresa": "Goethova vyhlídka 244",
+  "plocha_m2": 268,
+  "vyska_m": 40.4,
+  "fasady_px": 19324,
+  "fasady_podil": 0.88,
+  "strecha_px": 3484,
+  "strecha_podil": 1.04,
+  "celkem_px": 22808,
+  "poradi": 37,
+  "vybrano": true,
+  "slug": "goethova-vyhlidka"
+ },
+ {
+  "nazev": "Hala pro míčové sporty",
+  "druh": "pojmenovaná budova",
+  "lat": 50.223084,
+  "lon": 12.844741,
   "typ": [
    "občanská stavba"
   ],
@@ -3007,260 +1118,58 @@
    0
   ],
   "oids": [
-   "9d1fcfe1"
-  ],
-  "adresa": "Sovova stezka 504",
-  "plocha_m2": 361,
-  "vyska_m": 11.7,
-  "fasady_px": 6540,
-  "fasady_podil": 0.84,
-  "strecha_px": 4732,
-  "strecha_podil": 1.05,
-  "celkem_px": 11272,
-  "poradi": 101,
-  "vybrano": false,
-  "slug": "stredisko-svaty-linhart"
- },
- {
-  "nazev": "Villa Mercedes",
-  "druh": "pojmenovaná budova",
-  "lat": 50.219036,
-  "lon": 12.890474,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "562a316f"
-  ],
-  "adresa": "U Imperiálu 1316",
-  "plocha_m2": 270,
-  "vyska_m": 17.5,
-  "fasady_px": 6480,
-  "fasady_podil": 0.79,
-  "strecha_px": 3488,
-  "strecha_podil": 1.03,
-  "celkem_px": 9968,
-  "poradi": 102,
-  "vybrano": false,
-  "slug": "villa-mercedes"
- },
- {
-  "wikidata": "Q31518421",
-  "nazev": "Budova Komerční banky",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "12085/4-4885",
-  "lat": 50.22979,
-  "lon": 12.86641,
-  "foto": "Karlovy Vary Nám. Republiky Komerční banka (1).jpg",
-  "commons": "Former commercial bank (Karlovy Vary)",
-  "cswiki": "Budova Komerční banky (Karlovy Vary)",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "e30501f3"
-  ],
-  "adresa": "náměstí Republiky 1229",
-  "plocha_m2": 555,
-  "vyska_m": 26.3,
-  "fasady_px": 6168,
-  "fasady_podil": 0.37,
-  "strecha_px": 7096,
-  "strecha_podil": 1.02,
-  "celkem_px": 13264,
-  "poradi": 103,
-  "vybrano": false,
-  "slug": "budova-komercni-banky"
- },
- {
-  "nazev": "vila Hess",
-  "druh": "pojmenovaná budova",
-  "lat": 50.222874,
-  "lon": 12.870318,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "59739538"
-  ],
-  "adresa": "Křižíkova 1334",
-  "plocha_m2": 178,
-  "vyska_m": 17.1,
-  "fasady_px": 6148,
-  "fasady_podil": 0.85,
-  "strecha_px": 2292,
-  "strecha_podil": 1.03,
-  "celkem_px": 8440,
-  "poradi": 104,
-  "vybrano": false,
-  "slug": "vila-hess"
- },
- {
-  "wikidata": "Q31516046",
-  "nazev": "lázeňský dům Smetana",
-  "popis": "dům v Karlových Varech",
-  "uskp": "10849/4-5036",
-  "lat": 50.22575,
-  "lon": 12.87444,
-  "foto": "Karlovy Vary Krále Jiřího 1096-7 Smetana.jpg",
-  "commons": "Vila Smetana (Karlovy Vary)",
-  "cswiki": "Vila Smetana",
-  "typ": [
-   "lázeňský dům",
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "f6989700"
-  ],
-  "adresa": "Krále Jiřího 1096",
-  "plocha_m2": 358,
-  "vyska_m": 25.6,
-  "fasady_px": 6040,
-  "fasady_podil": 0.38,
-  "strecha_px": 4556,
-  "strecha_podil": 1.02,
-  "celkem_px": 10596,
-  "poradi": 105,
-  "vybrano": false,
-  "slug": "lazensky-dum-smetana"
- },
- {
-  "nazev": "Kino Čas",
-  "druh": "pojmenovaná budova",
-  "lat": 50.228846,
-  "lon": 12.873053,
-  "typ": [
-   "budova"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "2138eb3a"
+   "48015a83"
   ],
   "adresa": null,
-  "plocha_m2": 365,
-  "vyska_m": 12.5,
-  "fasady_px": 6016,
-  "fasady_podil": 1.0,
-  "strecha_px": 4676,
-  "strecha_podil": 1.02,
-  "celkem_px": 10692,
-  "poradi": 106,
-  "vybrano": false,
-  "slug": "kino-cas"
+  "plocha_m2": 2852,
+  "vyska_m": 15.2,
+  "fasady_px": 19140,
+  "fasady_podil": 1.01,
+  "strecha_px": 36008,
+  "strecha_podil": 1.01,
+  "celkem_px": 55148,
+  "poradi": 38,
+  "vybrano": true,
+  "slug": "hala-pro-micove-sporty"
  },
  {
-  "nazev": "vila Kleopatra",
-  "druh": "pojmenovaná budova",
-  "lat": 50.224997,
-  "lon": 12.876068,
-  "typ": [
-   "hotel"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "913eeb28"
-  ],
-  "adresa": "Petra Velikého 990",
-  "plocha_m2": 323,
-  "vyska_m": 13.7,
-  "fasady_px": 6008,
-  "fasady_podil": 0.67,
-  "strecha_px": 4160,
-  "strecha_podil": 1.03,
-  "celkem_px": 10168,
-  "poradi": 107,
-  "vybrano": false,
-  "slug": "vila-kleopatra"
- },
- {
-  "nazev": "vila Rusalka",
-  "druh": "pojmenovaná budova",
-  "lat": 50.224608,
-  "lon": 12.877127,
-  "typ": [
-   "hotel"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "f4e4261a"
-  ],
-  "adresa": "Petra Velikého 1020",
-  "plocha_m2": 191,
-  "vyska_m": 14.0,
-  "fasady_px": 5920,
-  "fasady_podil": 0.99,
-  "strecha_px": 2528,
-  "strecha_podil": 1.06,
-  "celkem_px": 8448,
-  "poradi": 108,
-  "vybrano": false,
-  "slug": "vila-rusalka"
- },
- {
-  "wikidata": "Q139494082",
-  "nazev": "Dům Monplaisir",
+  "wikidata": "Q37340310",
+  "nazev": "dům Am Lido",
   "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "107499",
-  "lat": 50.224088888888886,
-  "lon": 12.881669444444444,
-  "foto": null,
-  "commons": null,
-  "cswiki": null,
+  "uskp": "50860/4-5234",
+  "lat": 50.2335760696,
+  "lon": 12.8715298367,
+  "foto": "Dum Am Lido.jpg",
+  "commons": "Am Lido House (Karlovy Vary)",
+  "cswiki": "Dům Am Lido",
   "typ": [
    "dům"
   ],
   "druh": "památka",
   "ctverec": [
-   1,
-   0
+   0,
+   1
   ],
   "oids": [
-   "85ba0efe"
+   "2371feec"
   ],
-  "adresa": "Zámecký vrch 414",
-  "plocha_m2": 218,
-  "vyska_m": 16.4,
-  "fasady_px": 5820,
-  "fasady_podil": 0.97,
-  "strecha_px": 2908,
-  "strecha_podil": 1.07,
-  "celkem_px": 8728,
-  "poradi": 109,
-  "vybrano": false,
-  "slug": "dum-monplaisir"
+  "adresa": "nábřeží Jana Palacha 1217",
+  "plocha_m2": 465,
+  "vyska_m": 28.8,
+  "fasady_px": 18104,
+  "fasady_podil": 1.01,
+  "strecha_px": 5964,
+  "strecha_podil": 1.03,
+  "celkem_px": 24068,
+  "poradi": 39,
+  "vybrano": true,
+  "slug": "dum-am-lido"
  },
  {
-  "nazev": "vila Mimosa",
+  "nazev": "vila Eliška",
   "druh": "pojmenovaná budova",
-  "lat": 50.22288,
-  "lon": 12.870662,
+  "lat": 50.224395,
+  "lon": 12.875157,
   "typ": [
    "občanská stavba"
   ],
@@ -3269,187 +1178,19 @@
    0
   ],
   "oids": [
-   "595d14ad"
+   "1a2984b5"
   ],
-  "adresa": "Křižíkova 1319",
-  "plocha_m2": 220,
-  "vyska_m": 17.6,
-  "fasady_px": 5772,
-  "fasady_podil": 0.86,
-  "strecha_px": 2876,
-  "strecha_podil": 1.04,
-  "celkem_px": 8648,
-  "poradi": 110,
-  "vybrano": false,
-  "slug": "vila-mimosa"
- },
- {
-  "nazev": "Festival",
-  "druh": "pojmenovaná budova",
-  "lat": 50.223388,
-  "lon": 12.885328,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "cb0d19a8"
-  ],
-  "adresa": "Kolmá 538",
-  "plocha_m2": 208,
-  "vyska_m": 14.3,
-  "fasady_px": 5724,
-  "fasady_podil": 0.91,
-  "strecha_px": 2724,
-  "strecha_podil": 1.05,
-  "celkem_px": 8448,
-  "poradi": 111,
-  "vybrano": false,
-  "slug": "festival"
- },
- {
-  "nazev": "Billa",
-  "druh": "pojmenovaná budova",
-  "lat": 50.234858,
-  "lon": 12.897395,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "fa0031ab"
-  ],
-  "adresa": "Krokova 649",
-  "plocha_m2": 1347,
-  "vyska_m": 7.4,
-  "fasady_px": 5692,
-  "fasady_podil": 1.0,
-  "strecha_px": 17232,
-  "strecha_podil": 1.02,
+  "adresa": null,
+  "plocha_m2": 410,
+  "vyska_m": 28.7,
+  "fasady_px": 17672,
+  "fasady_podil": 0.95,
+  "strecha_px": 5252,
+  "strecha_podil": 1.03,
   "celkem_px": 22924,
-  "poradi": 112,
-  "vybrano": false,
-  "slug": "billa"
- },
- {
-  "nazev": "vila Schmidt",
-  "druh": "pojmenovaná budova",
-  "lat": 50.22255,
-  "lon": 12.870956,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "7bbf2e99"
-  ],
-  "adresa": "Křižíkova 1306",
-  "plocha_m2": 226,
-  "vyska_m": 17.7,
-  "fasady_px": 5460,
-  "fasady_podil": 0.77,
-  "strecha_px": 2960,
-  "strecha_podil": 1.05,
-  "celkem_px": 8420,
-  "poradi": 113,
-  "vybrano": false,
-  "slug": "vila-schmidt"
- },
- {
-  "wikidata": "Q37340429",
-  "nazev": "Dům Perun",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10841/4-5033",
-  "lat": 50.223537045,
-  "lon": 12.8824172362,
-  "foto": "Dům Perun.jpg",
-  "commons": "Chebský dvůr (Karlovy Vary)",
-  "cswiki": "Dům Chebský dvůr",
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "30ae11d2"
-  ],
-  "adresa": "Tržiště 387",
-  "plocha_m2": 253,
-  "vyska_m": 26.9,
-  "fasady_px": 5448,
-  "fasady_podil": 0.48,
-  "strecha_px": 3288,
-  "strecha_podil": 1.04,
-  "celkem_px": 8736,
-  "poradi": 114,
-  "vybrano": false,
-  "slug": "dum-perun"
- },
- {
-  "nazev": "Zámecké lázně",
-  "druh": "pojmenovaná budova",
-  "lat": 50.223577,
-  "lon": 12.883042,
-  "typ": [
-   "budova"
-  ],
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "9e0e8ce5"
-  ],
-  "adresa": null,
-  "plocha_m2": 296,
-  "vyska_m": 18.1,
-  "fasady_px": 5156,
-  "fasady_podil": 0.69,
-  "strecha_px": 3756,
-  "strecha_podil": 1.02,
-  "celkem_px": 8912,
-  "poradi": 115,
-  "vybrano": false,
-  "slug": "zamecke-lazne"
- },
- {
-  "nazev": "vila Dieterle",
-  "druh": "pojmenovaná budova",
-  "lat": 50.227969,
-  "lon": 12.873997,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "5db30aa4"
-  ],
-  "adresa": "Krále Jiřího 1268",
-  "plocha_m2": 246,
-  "vyska_m": 17.3,
-  "fasady_px": 4908,
-  "fasady_podil": 0.85,
-  "strecha_px": 3152,
-  "strecha_podil": 1.03,
-  "celkem_px": 8060,
-  "poradi": 116,
-  "vybrano": false,
-  "slug": "vila-dieterle"
+  "poradi": 40,
+  "vybrano": true,
+  "slug": "vila-eliska"
  },
  {
   "nazev": "Myslivna",
@@ -3468,82 +1209,15 @@
   ],
   "adresa": "Sovova stezka 470",
   "plocha_m2": 568,
-  "vyska_m": 12.4,
-  "fasady_px": 4860,
-  "fasady_podil": 0.67,
-  "strecha_px": 7324,
+  "vyska_m": 28.5,
+  "fasady_px": 17080,
+  "fasady_podil": 0.73,
+  "strecha_px": 7328,
   "strecha_podil": 1.03,
-  "celkem_px": 12184,
-  "poradi": 117,
-  "vybrano": false,
+  "celkem_px": 24408,
+  "poradi": 41,
+  "vybrano": true,
   "slug": "myslivna"
- },
- {
-  "wikidata": "Q31516779",
-  "nazev": "Dům čp. 382",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "19695/4-4562",
-  "lat": 50.2232062003,
-  "lon": 12.8825197707,
-  "foto": "Mestansky dum Trziste 33.jpg",
-  "commons": "Seven Planets House (Karlovy Vary)",
-  "cswiki": "Dům Sedm planet",
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "91ef05af"
-  ],
-  "adresa": "Tržiště 384",
-  "plocha_m2": 509,
-  "vyska_m": 24.8,
-  "fasady_px": 4776,
-  "fasady_podil": 0.26,
-  "strecha_px": 5368,
-  "strecha_podil": 0.84,
-  "celkem_px": 10144,
-  "poradi": 118,
-  "vybrano": false,
-  "slug": "dum-cp-382"
- },
- {
-  "wikidata": "Q12030877",
-  "nazev": "Kostel svatého Lukáše",
-  "popis": "kostel v Karlových Varech",
-  "uskp": "32855/4-4128",
-  "lat": 50.2249903,
-  "lon": 12.8796094,
-  "foto": "Anglikánský kostel svatého Lukáše.jpg",
-  "commons": "Church of Saint Luke (Karlovy Vary)",
-  "cswiki": "Kostel svatého Lukáše (Karlovy Vary)",
-  "typ": [
-   "kostel",
-   "budova muzea"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "5759888e"
-  ],
-  "adresa": "Zámecký vrch 4",
-  "plocha_m2": 310,
-  "vyska_m": 8.1,
-  "fasady_px": 4676,
-  "fasady_podil": 0.74,
-  "strecha_px": 4176,
-  "strecha_podil": 1.08,
-  "celkem_px": 8852,
-  "poradi": 119,
-  "vybrano": false,
-  "slug": "kostel-svateho-lukase"
  },
  {
   "wikidata": "Q4177453",
@@ -3569,48 +1243,547 @@
   ],
   "adresa": "Krále Jiřího 1039",
   "plocha_m2": 454,
-  "vyska_m": 11.6,
-  "fasady_px": 4608,
-  "fasady_podil": 0.75,
+  "vyska_m": 38.6,
+  "fasady_px": 17008,
+  "fasady_podil": 0.71,
   "strecha_px": 5912,
   "strecha_podil": 1.04,
-  "celkem_px": 10520,
-  "poradi": 120,
-  "vybrano": false,
+  "celkem_px": 22920,
+  "poradi": 42,
+  "vybrano": true,
   "slug": "chram-svateho-petra-a-pavla"
  },
  {
-  "nazev": "Restaurace Jelení skok",
+  "wikidata": "Q12030877",
+  "nazev": "Kostel svatého Lukáše",
+  "popis": "kostel v Karlových Varech",
+  "uskp": "32855/4-4128",
+  "lat": 50.2249903,
+  "lon": 12.8796094,
+  "foto": "Anglikánský kostel svatého Lukáše.jpg",
+  "commons": "Church of Saint Luke (Karlovy Vary)",
+  "cswiki": "Kostel svatého Lukáše (Karlovy Vary)",
+  "typ": [
+   "kostel",
+   "budova muzea"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "5759888e"
+  ],
+  "adresa": "Zámecký vrch 4",
+  "plocha_m2": 310,
+  "vyska_m": 30.5,
+  "fasady_px": 17004,
+  "fasady_podil": 0.71,
+  "strecha_px": 4076,
+  "strecha_podil": 1.05,
+  "celkem_px": 21080,
+  "poradi": 43,
+  "vybrano": true,
+  "slug": "kostel-svateho-lukase"
+ },
+ {
+  "wikidata": "Q124429866",
+  "nazev": "Vila Preciosa",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "107127",
+  "lat": 50.22685277777778,
+  "lon": 12.874511111111111,
+  "foto": "Krále Jiřího - panoramio (1).jpg",
+  "commons": "Vila Preciosa",
+  "cswiki": "Vila Preciosa",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "8ead38b4"
+  ],
+  "adresa": "Krále Jiřího 1137",
+  "plocha_m2": 336,
+  "vyska_m": 30.8,
+  "fasady_px": 16864,
+  "fasady_podil": 0.87,
+  "strecha_px": 4360,
+  "strecha_podil": 1.04,
+  "celkem_px": 21224,
+  "poradi": 44,
+  "vybrano": true,
+  "slug": "vila-preciosa"
+ },
+ {
+  "nazev": "Spa Hotel Marttel",
   "druh": "pojmenovaná budova",
-  "lat": 50.223121,
-  "lon": 12.879171,
+  "lat": 50.230677,
+  "lon": 12.882505,
+  "typ": [
+   "hotel"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "8af17b41"
+  ],
+  "adresa": "Lidická 447",
+  "plocha_m2": 625,
+  "vyska_m": 26.3,
+  "fasady_px": 16608,
+  "fasady_podil": 0.69,
+  "strecha_px": 7936,
+  "strecha_podil": 1.02,
+  "celkem_px": 24544,
+  "poradi": 45,
+  "vybrano": true,
+  "slug": "spa-hotel-marttel"
+ },
+ {
+  "wikidata": "Q31516372",
+  "nazev": "lázeňský dům Trocnov",
+  "popis": "dům v Karlových Varech",
+  "uskp": "10846/4-5037",
+  "lat": 50.22517,
+  "lon": 12.87405,
+  "foto": "KV-Villa-Trocnov.jpg",
+  "commons": "Spa Hotel Trocnov",
+  "cswiki": "Vila Trocnov",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "18172158"
+  ],
+  "adresa": "Krále Jiřího 1053",
+  "plocha_m2": 508,
+  "vyska_m": 30.2,
+  "fasady_px": 16132,
+  "fasady_podil": 0.76,
+  "strecha_px": 6424,
+  "strecha_podil": 1.01,
+  "celkem_px": 22556,
+  "poradi": 46,
+  "vybrano": true,
+  "slug": "lazensky-dum-trocnov"
+ },
+ {
+  "wikidata": "Q31516717",
+  "nazev": "dům Olympic Palace",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "20062/4-4561",
+  "lat": 50.22478,
+  "lon": 12.8806,
+  "foto": "Karlovy Vary Zámecký vrch 618-41 Olympic (2).jpg",
+  "commons": "Olympic Palace (Karlovy Vary)",
+  "cswiki": "Dům Olympic Palace",
+  "typ": [
+   "lázeňský dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "ad9fc778"
+  ],
+  "adresa": "Zámecký vrch 618",
+  "plocha_m2": 464,
+  "vyska_m": 29.3,
+  "fasady_px": 15484,
+  "fasady_podil": 0.8,
+  "strecha_px": 5824,
+  "strecha_podil": 1.0,
+  "celkem_px": 21308,
+  "poradi": 47,
+  "vybrano": true,
+  "slug": "dum-olympic-palace"
+ },
+ {
+  "nazev": "vila Carlton",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225077,
+  "lon": 12.876717,
+  "typ": [
+   "hotel"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "de19592b"
+  ],
+  "adresa": "Petra Velikého 1014",
+  "plocha_m2": 372,
+  "vyska_m": 30.7,
+  "fasady_px": 15432,
+  "fasady_podil": 0.83,
+  "strecha_px": 4740,
+  "strecha_podil": 1.02,
+  "celkem_px": 20172,
+  "poradi": 48,
+  "vybrano": true,
+  "slug": "vila-carlton"
+ },
+ {
+  "wikidata": "Q31517245",
+  "nazev": "dům č. p. 971",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "46147/4-4551",
+  "lat": 50.22488,
+  "lon": 12.88007,
+  "foto": "Karlovy Vary dům Osborne (04).jpg",
+  "commons": "Dům Osborne (Karlovy Vary)",
+  "cswiki": "Dům Osborne",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "c674f071"
+  ],
+  "adresa": "Zámecký vrch 971",
+  "plocha_m2": 356,
+  "vyska_m": 28.0,
+  "fasady_px": 15320,
+  "fasady_podil": 0.99,
+  "strecha_px": 4584,
+  "strecha_podil": 1.03,
+  "celkem_px": 19904,
+  "poradi": 49,
+  "vybrano": true,
+  "slug": "dum-c-p-971"
+ },
+ {
+  "nazev": "Lidl",
+  "druh": "pojmenovaná budova",
+  "lat": 50.23189,
+  "lon": 12.848975,
+  "typ": [
+   "komerční budova"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "1795ac27"
+  ],
+  "adresa": "Dolní Kamenná 1051",
+  "plocha_m2": 2631,
+  "vyska_m": 8.8,
+  "fasady_px": 15200,
+  "fasady_podil": 1.0,
+  "strecha_px": 32912,
+  "strecha_podil": 1.0,
+  "celkem_px": 48112,
+  "poradi": 50,
+  "vybrano": true,
+  "slug": "lidl"
+ },
+ {
+  "wikidata": "Q31516572",
+  "nazev": "Vila Becher",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "20197/4-4991",
+  "lat": 50.22619,
+  "lon": 12.87469,
+  "foto": "Becherova vila Karlovy Vary.jpg",
+  "commons": "Becherova vila",
+  "cswiki": "Becherova vila",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "37c860e3"
+  ],
+  "adresa": "Krále Jiřího 1196",
+  "plocha_m2": 397,
+  "vyska_m": 27.0,
+  "fasady_px": 14976,
+  "fasady_podil": 0.93,
+  "strecha_px": 5128,
+  "strecha_podil": 1.03,
+  "celkem_px": 20104,
+  "poradi": 51,
+  "vybrano": true,
+  "slug": "vila-becher"
+ },
+ {
+  "nazev": "dům Čajkovskij",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225636,
+  "lon": 12.875174,
+  "typ": [
+   "budova"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "7051c998"
+  ],
+  "adresa": "Sadová 964",
+  "plocha_m2": 797,
+  "vyska_m": 26.2,
+  "fasady_px": 14572,
+  "fasady_podil": 0.53,
+  "strecha_px": 10536,
+  "strecha_podil": 1.06,
+  "celkem_px": 25108,
+  "poradi": 52,
+  "vybrano": true,
+  "slug": "dum-cajkovskij"
+ },
+ {
+  "nazev": "Hotel Lafonte",
+  "druh": "pojmenovaná budova",
+  "lat": 50.235331,
+  "lon": 12.854492,
   "typ": [
    "občanská stavba"
   ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "c405c66c"
+  ],
+  "adresa": "Majakovského 707",
+  "plocha_m2": 425,
+  "vyska_m": 19.9,
+  "fasady_px": 14308,
+  "fasady_podil": 0.97,
+  "strecha_px": 5452,
+  "strecha_podil": 1.03,
+  "celkem_px": 19760,
+  "poradi": 53,
+  "vybrano": true,
+  "slug": "hotel-lafonte"
+ },
+ {
+  "wikidata": "Q37340325",
+  "nazev": "dům Mona Lisa",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "50859/4-5235",
+  "lat": 50.2337915033,
+  "lon": 12.8713229263,
+  "foto": "Dum Mona Lisa.jpg",
+  "commons": "Mona Lisa House (Karlovy Vary)",
+  "cswiki": "Dům Mona Lisa",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "09e64877"
+  ],
+  "adresa": "nábřeží Jana Palacha 1211",
+  "plocha_m2": 474,
+  "vyska_m": 28.9,
+  "fasady_px": 14308,
+  "fasady_podil": 0.79,
+  "strecha_px": 6064,
+  "strecha_podil": 1.02,
+  "celkem_px": 20372,
+  "poradi": 54,
+  "vybrano": true,
+  "slug": "dum-mona-lisa"
+ },
+ {
+  "wikidata": "Q19602464",
+  "nazev": "Městské divadlo Karlovy Vary",
+  "popis": "městské divadlo v Karlových Varech",
+  "uskp": "34181/4-881",
+  "lat": 50.2210789419,
+  "lon": 12.8817838479,
+  "foto": "Karlovy Vary, divadlo.jpg",
+  "commons": "Divadlo Karlovy Vary",
+  "cswiki": "Městské divadlo Karlovy Vary",
+  "typ": [
+   "budova divadla"
+  ],
+  "druh": "památka",
   "ctverec": [
    1,
    0
   ],
   "oids": [
-   "c0d193a6"
+   "e3b4fb4f"
   ],
-  "adresa": "Pod Jelením skokem 884",
-  "plocha_m2": 276,
-  "vyska_m": 10.8,
-  "fasady_px": 4432,
-  "fasady_podil": 0.81,
-  "strecha_px": 3580,
-  "strecha_podil": 1.04,
-  "celkem_px": 8012,
-  "poradi": 121,
-  "vybrano": false,
-  "slug": "restaurace-jeleni-skok"
+  "adresa": "Nová louka 22",
+  "plocha_m2": 1038,
+  "vyska_m": 27.8,
+  "fasady_px": 13924,
+  "fasady_podil": 0.56,
+  "strecha_px": 13232,
+  "strecha_podil": 1.02,
+  "celkem_px": 27156,
+  "poradi": 55,
+  "vybrano": true,
+  "slug": "mestske-divadlo-karlovy-vary"
  },
  {
-  "nazev": "vila Koretz",
+  "nazev": "vila Mignon",
   "druh": "pojmenovaná budova",
-  "lat": 50.225083,
-  "lon": 12.877956,
+  "lat": 50.22466,
+  "lon": 12.875766,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "9c49614d"
+  ],
+  "adresa": "Sadová 1049",
+  "plocha_m2": 293,
+  "vyska_m": 28.0,
+  "fasady_px": 13916,
+  "fasady_podil": 0.95,
+  "strecha_px": 3760,
+  "strecha_podil": 1.03,
+  "celkem_px": 17676,
+  "poradi": 56,
+  "vybrano": true,
+  "slug": "vila-mignon"
+ },
+ {
+  "wikidata": "Q31517176",
+  "nazev": "vila Marghareta",
+  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "45809/4-4563",
+  "lat": 50.2180564,
+  "lon": 12.8901339,
+  "foto": "P6100147 Villa Marghareta, Karlovy Vary, Czech Republic.JPG",
+  "commons": "Vila Marghareta",
+  "cswiki": "Vila Margareta (Karlovy Vary)",
+  "typ": [
+   "lázeňský dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "7f1cfbc6"
+  ],
+  "adresa": "U Imperiálu 1048",
+  "plocha_m2": 369,
+  "vyska_m": 23.4,
+  "fasady_px": 13744,
+  "fasady_podil": 0.86,
+  "strecha_px": 4716,
+  "strecha_podil": 1.02,
+  "celkem_px": 18460,
+  "poradi": 57,
+  "vybrano": true,
+  "slug": "vila-marghareta"
+ },
+ {
+  "wikidata": "Q31517493",
+  "nazev": "Spořitelna",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "41634/4-4122",
+  "lat": 50.2220132227,
+  "lon": 12.8831960265,
+  "foto": "Karlovy Vary Divadelní náměstí 243-1 Spořitelna červenec 2026.jpg",
+  "commons": "Česká spořitelna (Karlovy Vary)",
+  "cswiki": "Spořitelna (Karlovy Vary)",
+  "typ": [
+   "budova spořitelny"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "43b4146f"
+  ],
+  "adresa": "Divadelní náměstí 243",
+  "plocha_m2": 603,
+  "vyska_m": 31.9,
+  "fasady_px": 13600,
+  "fasady_podil": 0.78,
+  "strecha_px": 7836,
+  "strecha_podil": 1.04,
+  "celkem_px": 21436,
+  "poradi": 58,
+  "vybrano": true,
+  "slug": "sporitelna"
+ },
+ {
+  "wikidata": "Q31515720",
+  "nazev": "Dům Beseda",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "20493/4-4127",
+  "lat": 50.22941,
+  "lon": 12.86577,
+  "foto": "Karlovy Vary dům Slovanské besedy 04.jpg",
+  "commons": "Dům Slovanské besedy (Karlovy Vary)",
+  "cswiki": "Dům Beseda",
+  "typ": [
+   "bytový dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "35b00267"
+  ],
+  "adresa": "Jaltská 1107",
+  "plocha_m2": 281,
+  "vyska_m": 24.6,
+  "fasady_px": 13528,
+  "fasady_podil": 0.99,
+  "strecha_px": 3648,
+  "strecha_podil": 1.04,
+  "celkem_px": 17176,
+  "poradi": 59,
+  "vybrano": true,
+  "slug": "dum-beseda"
+ },
+ {
+  "nazev": "dům Bílý kříž",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225256,
+  "lon": 12.874849,
   "typ": [
    "obytný dům"
   ],
@@ -3619,30 +1792,781 @@
    1
   ],
   "oids": [
-   "5b09fd58"
+   "bc9cbc4d"
   ],
-  "adresa": "Petra Velikého 862",
-  "plocha_m2": 200,
-  "vyska_m": 18.9,
-  "fasady_px": 4400,
-  "fasady_podil": 0.54,
-  "strecha_px": 2596,
-  "strecha_podil": 1.04,
-  "celkem_px": 6996,
-  "poradi": 122,
-  "vybrano": false,
-  "slug": "vila-koretz"
+  "adresa": "Krále Jiřího 1017",
+  "plocha_m2": 518,
+  "vyska_m": 29.7,
+  "fasady_px": 13460,
+  "fasady_podil": 0.71,
+  "strecha_px": 6632,
+  "strecha_podil": 1.02,
+  "celkem_px": 20092,
+  "poradi": 60,
+  "vybrano": true,
+  "slug": "dum-bily-kriz"
  },
  {
-  "wikidata": "Q31516917",
-  "nazev": "dům U tří mouřenínů",
+  "nazev": "vila Silva",
+  "druh": "pojmenovaná budova",
+  "lat": 50.224346,
+  "lon": 12.876071,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "e1c83814"
+  ],
+  "adresa": "Petra Velikého 974",
+  "plocha_m2": 395,
+  "vyska_m": 27.8,
+  "fasady_px": 13280,
+  "fasady_podil": 0.81,
+  "strecha_px": 5112,
+  "strecha_podil": 1.03,
+  "celkem_px": 18392,
+  "poradi": 61,
+  "vybrano": true,
+  "slug": "vila-silva"
+ },
+ {
+  "nazev": "lázeňský dům Mánes",
+  "druh": "pojmenovaná budova",
+  "lat": 50.222553,
+  "lon": 12.869665,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "e25ab0cd"
+  ],
+  "adresa": "Křižíkova 1352",
+  "plocha_m2": 435,
+  "vyska_m": 23.8,
+  "fasady_px": 13092,
+  "fasady_podil": 0.81,
+  "strecha_px": 5556,
+  "strecha_podil": 1.02,
+  "celkem_px": 18648,
+  "poradi": 62,
+  "vybrano": true,
+  "slug": "lazensky-dum-manes"
+ },
+ {
+  "nazev": "vila Kleopatra",
+  "druh": "pojmenovaná budova",
+  "lat": 50.224997,
+  "lon": 12.876068,
+  "typ": [
+   "hotel"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "913eeb28"
+  ],
+  "adresa": "Petra Velikého 990",
+  "plocha_m2": 323,
+  "vyska_m": 29.7,
+  "fasady_px": 12644,
+  "fasady_podil": 0.65,
+  "strecha_px": 4120,
+  "strecha_podil": 1.02,
+  "celkem_px": 16764,
+  "poradi": 63,
+  "vybrano": true,
+  "slug": "vila-kleopatra"
+ },
+ {
+  "nazev": "vila Eden",
+  "druh": "pojmenovaná budova",
+  "lat": 50.223061,
+  "lon": 12.8699,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "77b32f7d"
+  ],
+  "adresa": "Křižíkova 1345",
+  "plocha_m2": 393,
+  "vyska_m": 23.6,
+  "fasady_px": 12464,
+  "fasady_podil": 0.72,
+  "strecha_px": 5048,
+  "strecha_podil": 1.03,
+  "celkem_px": 17512,
+  "poradi": 64,
+  "vybrano": true,
+  "slug": "vila-eden"
+ },
+ {
+  "nazev": "vila Chopin",
+  "druh": "pojmenovaná budova",
+  "lat": 50.224106,
+  "lon": 12.875354,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "5ca1aa8e"
+  ],
+  "adresa": "Krále Jiřího 1000",
+  "plocha_m2": 398,
+  "vyska_m": 26.7,
+  "fasady_px": 12336,
+  "fasady_podil": 0.76,
+  "strecha_px": 5084,
+  "strecha_podil": 1.02,
+  "celkem_px": 17420,
+  "poradi": 65,
+  "vybrano": true,
+  "slug": "vila-chopin"
+ },
+ {
+  "wikidata": "Q31516179",
+  "nazev": "Vila Pupp",
+  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "104162",
+  "lat": 50.2188081,
+  "lon": 12.8922058,
+  "foto": "Karlovy Vary Vila Pupp (1).jpg",
+  "commons": "Vila Pupp",
+  "cswiki": "Vila Pupp (Karlovy Vary)",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "d45231e0"
+  ],
+  "adresa": "Jarní 1235",
+  "plocha_m2": 372,
+  "vyska_m": 24.0,
+  "fasady_px": 11876,
+  "fasady_podil": 0.94,
+  "strecha_px": 4732,
+  "strecha_podil": 1.02,
+  "celkem_px": 16608,
+  "poradi": 66,
+  "vybrano": true,
+  "slug": "vila-pupp"
+ },
+ {
+  "wikidata": "Q37340479",
+  "nazev": "Vodojem č. I",
   "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "22592/4-4146",
-  "lat": 50.2227773004,
-  "lon": 12.8822573424,
-  "foto": "Karlovy Vary dům U tří mouřenínů (03).jpg",
-  "commons": "U tří mouřenínů (Karlovy Vary)",
-  "cswiki": "Dům U Tří mouřenínů",
+  "uskp": "11888/4-4757",
+  "lat": 50.22737,
+  "lon": 12.86757,
+  "foto": "Karlovy Vary vodojem-střelnice (2).jpg",
+  "commons": null,
+  "cswiki": null,
+  "typ": [
+   "vodárenská věž"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "865017de"
+  ],
+  "adresa": "Svahová 2038",
+  "plocha_m2": 688,
+  "vyska_m": 10.6,
+  "fasady_px": 11752,
+  "fasady_podil": 0.96,
+  "strecha_px": 8976,
+  "strecha_podil": 1.04,
+  "celkem_px": 20728,
+  "poradi": 67,
+  "vybrano": true,
+  "slug": "vodojem-c-i"
+ },
+ {
+  "nazev": "Policie ČR",
+  "druh": "pojmenovaná budova",
+  "lat": 50.232595,
+  "lon": 12.872793,
+  "typ": [
+   "komerční budova"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "7e239d66"
+  ],
+  "adresa": "Vítězná 927",
+  "plocha_m2": 487,
+  "vyska_m": 16.8,
+  "fasady_px": 11712,
+  "fasady_podil": 0.93,
+  "strecha_px": 6252,
+  "strecha_podil": 1.03,
+  "celkem_px": 17964,
+  "poradi": 68,
+  "vybrano": true,
+  "slug": "policie-cr"
+ },
+ {
+  "wikidata": "Q31515892",
+  "nazev": "vila Ritter",
+  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10847/4-5029",
+  "lat": 50.22475,
+  "lon": 12.87395,
+  "foto": "Karlovy Vary Krále Jiřího 991-1 Brno (Ritter) (1).jpg",
+  "commons": "Spa Hotel Villa Ritter",
+  "cswiki": "Vila Ritter (Karlovy Vary)",
+  "typ": [
+   "lázeňský dům",
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "06286458"
+  ],
+  "adresa": "Krále Jiřího 991",
+  "plocha_m2": 275,
+  "vyska_m": 29.3,
+  "fasady_px": 11564,
+  "fasady_podil": 0.88,
+  "strecha_px": 3548,
+  "strecha_podil": 1.03,
+  "celkem_px": 15112,
+  "poradi": 69,
+  "vybrano": true,
+  "slug": "vila-ritter"
+ },
+ {
+  "nazev": "vila Bayer",
+  "druh": "pojmenovaná budova",
+  "lat": 50.228121,
+  "lon": 12.87372,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "98c05d55"
+  ],
+  "adresa": "Krále Jiřího 1178",
+  "plocha_m2": 295,
+  "vyska_m": 27.5,
+  "fasady_px": 11484,
+  "fasady_podil": 0.8,
+  "strecha_px": 3860,
+  "strecha_podil": 1.05,
+  "celkem_px": 15344,
+  "poradi": 70,
+  "vybrano": true,
+  "slug": "vila-bayer"
+ },
+ {
+  "nazev": "vila Pader",
+  "druh": "pojmenovaná budova",
+  "lat": 50.227773,
+  "lon": 12.873093,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "11d6f057"
+  ],
+  "adresa": "Krále Jiřího 1206",
+  "plocha_m2": 297,
+  "vyska_m": 20.9,
+  "fasady_px": 11468,
+  "fasady_podil": 0.93,
+  "strecha_px": 3836,
+  "strecha_podil": 1.03,
+  "celkem_px": 15304,
+  "poradi": 71,
+  "vybrano": true,
+  "slug": "vila-pader"
+ },
+ {
+  "nazev": "Finanční úřad",
+  "druh": "pojmenovaná budova",
+  "lat": 50.229076,
+  "lon": 12.86067,
+  "typ": [
+   "komerční budova"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "8fb2856c"
+  ],
+  "adresa": "Západní 1800",
+  "plocha_m2": 765,
+  "vyska_m": 19.7,
+  "fasady_px": 11444,
+  "fasady_podil": 0.59,
+  "strecha_px": 9852,
+  "strecha_podil": 1.03,
+  "celkem_px": 21296,
+  "poradi": 72,
+  "vybrano": true,
+  "slug": "financni-urad"
+ },
+ {
+  "nazev": "vila Schwarzer",
+  "druh": "pojmenovaná budova",
+  "lat": 50.227987,
+  "lon": 12.87261,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "419a2f05"
+  ],
+  "adresa": "Krále Jiřího 1224",
+  "plocha_m2": 375,
+  "vyska_m": 21.3,
+  "fasady_px": 11272,
+  "fasady_podil": 0.91,
+  "strecha_px": 4872,
+  "strecha_podil": 1.04,
+  "celkem_px": 16144,
+  "poradi": 73,
+  "vybrano": true,
+  "slug": "vila-schwarzer"
+ },
+ {
+  "wikidata": "Q31516116",
+  "nazev": "vila Vyšehrad",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10850/4-5030",
+  "lat": 50.22552,
+  "lon": 12.87429,
+  "foto": "Karlovy Vary Krále Jiřího 1087-5 Vyšehrad (1).jpg",
+  "commons": "Vila Vyšehrad (Karlovy Vary)",
+  "cswiki": "Vila Vyšehrad",
+  "typ": [
+   "lázeňský dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "cfeaf0e4"
+  ],
+  "adresa": "Krále Jiřího 1087",
+  "plocha_m2": 251,
+  "vyska_m": 33.1,
+  "fasady_px": 11268,
+  "fasady_podil": 0.69,
+  "strecha_px": 3228,
+  "strecha_podil": 1.03,
+  "celkem_px": 14496,
+  "poradi": 74,
+  "vybrano": true,
+  "slug": "vila-vysehrad"
+ },
+ {
+  "nazev": "vila Titania",
+  "druh": "pojmenovaná budova",
+  "lat": 50.226506,
+  "lon": 12.874705,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "1cc48eaf"
+  ],
+  "adresa": "Krále Jiřího 1264",
+  "plocha_m2": 376,
+  "vyska_m": 21.0,
+  "fasady_px": 11084,
+  "fasady_podil": 0.78,
+  "strecha_px": 4812,
+  "strecha_podil": 1.02,
+  "celkem_px": 15896,
+  "poradi": 75,
+  "vybrano": true,
+  "slug": "vila-titania"
+ },
+ {
+  "wikidata": "Q31518421",
+  "nazev": "Budova Komerční banky",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "12085/4-4885",
+  "lat": 50.22979,
+  "lon": 12.86641,
+  "foto": "Karlovy Vary Nám. Republiky Komerční banka (1).jpg",
+  "commons": "Former commercial bank (Karlovy Vary)",
+  "cswiki": "Budova Komerční banky (Karlovy Vary)",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "e30501f3"
+  ],
+  "adresa": "náměstí Republiky 1229",
+  "plocha_m2": 555,
+  "vyska_m": 29.7,
+  "fasady_px": 10972,
+  "fasady_podil": 0.51,
+  "strecha_px": 7032,
+  "strecha_podil": 1.01,
+  "celkem_px": 18004,
+  "poradi": 76,
+  "vybrano": true,
+  "slug": "budova-komercni-banky"
+ },
+ {
+  "nazev": "vila Rusalka",
+  "druh": "pojmenovaná budova",
+  "lat": 50.224608,
+  "lon": 12.877127,
+  "typ": [
+   "hotel"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "f4e4261a"
+  ],
+  "adresa": "Petra Velikého 1020",
+  "plocha_m2": 191,
+  "vyska_m": 26.2,
+  "fasady_px": 10932,
+  "fasady_podil": 0.98,
+  "strecha_px": 2528,
+  "strecha_podil": 1.06,
+  "celkem_px": 13460,
+  "poradi": 77,
+  "vybrano": true,
+  "slug": "vila-rusalka"
+ },
+ {
+  "wikidata": "Q37340440",
+  "nazev": "dům Liberty",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10840/4-5031",
+  "lat": 50.2273683,
+  "lon": 12.8750375,
+  "foto": "Vila Liberty.jpg",
+  "commons": "Vila Liberty–Watzka (Karlovy Vary)",
+  "cswiki": "Vila Liberty",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "495fb5df"
+  ],
+  "adresa": "Krále Jiřího 1106",
+  "plocha_m2": 277,
+  "vyska_m": 30.4,
+  "fasady_px": 10864,
+  "fasady_podil": 0.92,
+  "strecha_px": 3664,
+  "strecha_podil": 1.06,
+  "celkem_px": 14528,
+  "poradi": 78,
+  "vybrano": true,
+  "slug": "dum-liberty"
+ },
+ {
+  "nazev": "Anglický dvůr",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225929,
+  "lon": 12.876859,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "72c65542"
+  ],
+  "adresa": "Sadová 956",
+  "plocha_m2": 266,
+  "vyska_m": 29.7,
+  "fasady_px": 10740,
+  "fasady_podil": 0.64,
+  "strecha_px": 3436,
+  "strecha_podil": 1.03,
+  "celkem_px": 14176,
+  "poradi": 79,
+  "vybrano": true,
+  "slug": "anglicky-dvur"
+ },
+ {
+  "nazev": "Katastrální úřad pro Karlovarský kraj, Katastrální pracoviště Karlovy Vary",
+  "druh": "pojmenovaná budova",
+  "lat": 50.232605,
+  "lon": 12.841989,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   -1,
+   1
+  ],
+  "oids": [
+   "4b55cb02"
+  ],
+  "adresa": "Sokolovská 875",
+  "plocha_m2": 781,
+  "vyska_m": 22.6,
+  "fasady_px": 10712,
+  "fasady_podil": 0.97,
+  "strecha_px": 10080,
+  "strecha_podil": 1.03,
+  "celkem_px": 20792,
+  "poradi": 80,
+  "vybrano": true,
+  "slug": "katastralni-urad-pro-karlovarsky"
+ },
+ {
+  "nazev": "vila Charlotte",
+  "druh": "pojmenovaná budova",
+  "lat": 50.224841,
+  "lon": 12.87779,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "496bf9d2"
+  ],
+  "adresa": "Petra Velikého 928",
+  "plocha_m2": 224,
+  "vyska_m": 24.8,
+  "fasady_px": 10680,
+  "fasady_podil": 0.91,
+  "strecha_px": 2864,
+  "strecha_podil": 1.02,
+  "celkem_px": 13544,
+  "poradi": 81,
+  "vybrano": true,
+  "slug": "vila-charlotte"
+ },
+ {
+  "nazev": "vila Tereza",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225979,
+  "lon": 12.879861,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "835ad0e6"
+  ],
+  "adresa": "Zámecký vrch 916",
+  "plocha_m2": 445,
+  "vyska_m": 31.9,
+  "fasady_px": 10532,
+  "fasady_podil": 0.46,
+  "strecha_px": 5776,
+  "strecha_podil": 1.04,
+  "celkem_px": 16308,
+  "poradi": 82,
+  "vybrano": true,
+  "slug": "vila-tereza"
+ },
+ {
+  "wikidata": "Q31516230",
+  "nazev": "Mateřská škola",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10312/4-4906",
+  "lat": 50.22375861111111,
+  "lon": 12.888751666666666,
+  "foto": "MS Na Vyhlidce.jpg",
+  "commons": null,
+  "cswiki": null,
+  "typ": [
+   "školní budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "9232c62a"
+  ],
+  "adresa": "Na Vyhlídce 93",
+  "plocha_m2": 386,
+  "vyska_m": 21.1,
+  "fasady_px": 10312,
+  "fasady_podil": 0.82,
+  "strecha_px": 5036,
+  "strecha_podil": 1.04,
+  "celkem_px": 15348,
+  "poradi": 83,
+  "vybrano": true,
+  "slug": "materska-skola"
+ },
+ {
+  "nazev": "Královská vila",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225472,
+  "lon": 12.879762,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "25455517"
+  ],
+  "adresa": null,
+  "plocha_m2": 561,
+  "vyska_m": 26.4,
+  "fasady_px": 10236,
+  "fasady_podil": 0.48,
+  "strecha_px": 7188,
+  "strecha_podil": 1.03,
+  "celkem_px": 17424,
+  "poradi": 84,
+  "vybrano": true,
+  "slug": "kralovska-vila"
+ },
+ {
+  "wikidata": "Q783890",
+  "nazev": "Rozhledna Diana",
+  "popis": "rozhledna v Karlových Varech",
+  "uskp": "15221/4-4129",
+  "lat": 50.219,
+  "lon": 12.8724,
+  "foto": "Karlovy Vary, horní stanice lanové dráhy Diana a rozhledna.jpg",
+  "commons": "Rozhledna Diana (Karlovy Vary)",
+  "cswiki": "Rozhledna Diana",
+  "typ": [
+   "rozhledna"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "f269d84b"
+  ],
+  "adresa": null,
+  "plocha_m2": 59,
+  "vyska_m": 42.7,
+  "fasady_px": 10000,
+  "fasady_podil": 0.99,
+  "strecha_px": 772,
+  "strecha_podil": 1.05,
+  "celkem_px": 10772,
+  "poradi": 85,
+  "vybrano": true,
+  "slug": "rozhledna-diana"
+ },
+ {
+  "nazev": "vila Senta",
+  "druh": "pojmenovaná budova",
+  "lat": 50.228314,
+  "lon": 12.871389,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "0be46212"
+  ],
+  "adresa": "Krále Jiřího 1263",
+  "plocha_m2": 260,
+  "vyska_m": 23.7,
+  "fasady_px": 9916,
+  "fasady_podil": 0.86,
+  "strecha_px": 3356,
+  "strecha_podil": 1.03,
+  "celkem_px": 13272,
+  "poradi": 86,
+  "vybrano": true,
+  "slug": "vila-senta"
+ },
+ {
+  "wikidata": "Q139494082",
+  "nazev": "Dům Monplaisir",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "107499",
+  "lat": 50.224088888888886,
+  "lon": 12.881669444444444,
+  "foto": null,
+  "commons": null,
+  "cswiki": null,
   "typ": [
    "dům"
   ],
@@ -3652,19 +2576,200 @@
    0
   ],
   "oids": [
-   "b6cae17c"
+   "85ba0efe"
   ],
-  "adresa": "Tržiště 378",
-  "plocha_m2": 478,
-  "vyska_m": 28.9,
-  "fasady_px": 4380,
-  "fasady_podil": 0.21,
-  "strecha_px": 6104,
+  "adresa": "Zámecký vrch 414",
+  "plocha_m2": 218,
+  "vyska_m": 23.7,
+  "fasady_px": 9908,
+  "fasady_podil": 0.99,
+  "strecha_px": 2908,
+  "strecha_podil": 1.07,
+  "celkem_px": 12816,
+  "poradi": 87,
+  "vybrano": true,
+  "slug": "dum-monplaisir"
+ },
+ {
+  "nazev": "vila Fink",
+  "druh": "pojmenovaná budova",
+  "lat": 50.227846,
+  "lon": 12.874279,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "fec67d57"
+  ],
+  "adresa": "Krále Jiřího 1181",
+  "plocha_m2": 392,
+  "vyska_m": 30.3,
+  "fasady_px": 9644,
+  "fasady_podil": 0.73,
+  "strecha_px": 5080,
+  "strecha_podil": 1.04,
+  "celkem_px": 14724,
+  "poradi": 88,
+  "vybrano": true,
+  "slug": "vila-fink"
+ },
+ {
+  "nazev": "PENNY",
+  "druh": "pojmenovaná budova",
+  "lat": 50.236696,
+  "lon": 12.897472,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "9ce53f95"
+  ],
+  "adresa": "Stará Kysibelská 642",
+  "plocha_m2": 1061,
+  "vyska_m": 9.5,
+  "fasady_px": 9624,
+  "fasady_podil": 0.89,
+  "strecha_px": 13460,
+  "strecha_podil": 1.01,
+  "celkem_px": 23084,
+  "poradi": 89,
+  "vybrano": true,
+  "slug": "penny"
+ },
+ {
+  "wikidata": "Q31518562",
+  "nazev": "Lázeňský dům Wolker",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "46834/4-4534",
+  "lat": 50.22291,
+  "lon": 12.883,
+  "foto": "Lázeňský dům Wolker.jpg",
+  "commons": null,
+  "cswiki": null,
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "a0931414"
+  ],
+  "adresa": "Tržiště 35",
+  "plocha_m2": 334,
+  "vyska_m": 29.8,
+  "fasady_px": 9620,
+  "fasady_podil": 0.7,
+  "strecha_px": 4412,
+  "strecha_podil": 1.06,
+  "celkem_px": 14032,
+  "poradi": 90,
+  "vybrano": true,
+  "slug": "lazensky-dum-wolker"
+ },
+ {
+  "wikidata": "Q31515142",
+  "nazev": "lázeňský dům Atlantic",
+  "popis": "hotel v Karlových Varech",
+  "uskp": "32832/4-4147",
+  "lat": 50.22253,
+  "lon": 12.88262,
+  "foto": "Atlantic Karlovy Vary.JPG",
+  "commons": "Spa Hotel Atlantic",
+  "cswiki": "Hotel Atlantic Palace",
+  "typ": [
+   "hotel",
+   "budova hotelu"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "d1358033"
+  ],
+  "adresa": "Tržiště 37",
+  "plocha_m2": 314,
+  "vyska_m": 26.1,
+  "fasady_px": 9572,
+  "fasady_podil": 1.0,
+  "strecha_px": 4080,
+  "strecha_podil": 1.04,
+  "celkem_px": 13652,
+  "poradi": 91,
+  "vybrano": true,
+  "slug": "lazensky-dum-atlantic"
+ },
+ {
+  "nazev": "Středisko Svatý Linhart",
+  "druh": "pojmenovaná budova",
+  "lat": 50.20918,
+  "lon": 12.844353,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   -1,
+   0
+  ],
+  "oids": [
+   "9d1fcfe1"
+  ],
+  "adresa": "Sovova stezka 504",
+  "plocha_m2": 361,
+  "vyska_m": 14.1,
+  "fasady_px": 9460,
+  "fasady_podil": 0.8,
+  "strecha_px": 4724,
+  "strecha_podil": 1.05,
+  "celkem_px": 14184,
+  "poradi": 92,
+  "vybrano": true,
+  "slug": "stredisko-svaty-linhart"
+ },
+ {
+  "wikidata": "Q31515570",
+  "nazev": "lázeňský dům Paderewski",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "36391/4-4042",
+  "lat": 50.2244865969,
+  "lon": 12.8834098221,
+  "foto": "Karlovy Vary Lázeňská 480-5 Paderewski (1).jpg",
+  "commons": "Spa Hotel Paderewski (Karlovy Vary)",
+  "cswiki": "Dům Paderewski",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "e3897e11"
+  ],
+  "adresa": "Lázeňská 480",
+  "plocha_m2": 363,
+  "vyska_m": 24.2,
+  "fasady_px": 9288,
+  "fasady_podil": 0.82,
+  "strecha_px": 4616,
   "strecha_podil": 1.02,
-  "celkem_px": 10484,
-  "poradi": 123,
-  "vybrano": false,
-  "slug": "dum-u-tri-moureninu"
+  "celkem_px": 13904,
+  "poradi": 93,
+  "vybrano": true,
+  "slug": "lazensky-dum-paderewski"
  },
  {
   "wikidata": "Q38093291",
@@ -3689,15 +2794,763 @@
   ],
   "adresa": "Sokolovská 338",
   "plocha_m2": 429,
-  "vyska_m": 10.3,
-  "fasady_px": 4320,
-  "fasady_podil": 1.01,
-  "strecha_px": 5404,
-  "strecha_podil": 1.01,
-  "celkem_px": 9724,
-  "poradi": 124,
-  "vybrano": false,
+  "vyska_m": 14.4,
+  "fasady_px": 9132,
+  "fasady_podil": 1.0,
+  "strecha_px": 5548,
+  "strecha_podil": 1.04,
+  "celkem_px": 14680,
+  "poradi": 94,
+  "vybrano": true,
   "slug": "porcelanka-karla-knolla-vzorkovn"
+ },
+ {
+  "wikidata": "Q31518488",
+  "nazev": "Obchodní dům čp. 82",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "36635/4-4503",
+  "lat": 50.22599,
+  "lon": 12.88207,
+  "foto": "Karlovy Vary OD Baťa (01).jpg",
+  "commons": "Obchodní dům Baťa (Karlovy Vary)",
+  "cswiki": "Obchodní dům Baťa (Karlovy Vary)",
+  "typ": [
+   "obchodní dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "7073f2fb"
+  ],
+  "adresa": "Vřídelní 82",
+  "plocha_m2": 365,
+  "vyska_m": 31.0,
+  "fasady_px": 9004,
+  "fasady_podil": 0.66,
+  "strecha_px": 4800,
+  "strecha_podil": 1.05,
+  "celkem_px": 13804,
+  "poradi": 95,
+  "vybrano": true,
+  "slug": "obchodni-dum-cp-82"
+ },
+ {
+  "nazev": "Kino Čas",
+  "druh": "pojmenovaná budova",
+  "lat": 50.228846,
+  "lon": 12.873053,
+  "typ": [
+   "budova"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "2138eb3a"
+  ],
+  "adresa": null,
+  "plocha_m2": 365,
+  "vyska_m": 14.7,
+  "fasady_px": 8816,
+  "fasady_podil": 1.0,
+  "strecha_px": 4676,
+  "strecha_podil": 1.02,
+  "celkem_px": 13492,
+  "poradi": 96,
+  "vybrano": true,
+  "slug": "kino-cas"
+ },
+ {
+  "nazev": "Lidl",
+  "druh": "pojmenovaná budova",
+  "lat": 50.234702,
+  "lon": 12.87407,
+  "typ": [
+   "komerční budova"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "de4d6253"
+  ],
+  "adresa": "Vítězná 2117",
+  "plocha_m2": 1499,
+  "vyska_m": 10.0,
+  "fasady_px": 8788,
+  "fasady_podil": 1.02,
+  "strecha_px": 19088,
+  "strecha_podil": 1.02,
+  "celkem_px": 27876,
+  "poradi": 97,
+  "vybrano": true,
+  "slug": "lidl-2"
+ },
+ {
+  "wikidata": "Q31517650",
+  "nazev": "vila Ahlan",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "49738/4-5152",
+  "lat": 50.22503,
+  "lon": 12.87549,
+  "foto": "Vila Ahlan, Sadová ul 53, Karlovy Vary (4).JPG",
+  "commons": "Vila Ahlan",
+  "cswiki": "Vila Ahlan",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "86ec48fd"
+  ],
+  "adresa": "Sadová 1075",
+  "plocha_m2": 287,
+  "vyska_m": 31.6,
+  "fasady_px": 8756,
+  "fasady_podil": 0.48,
+  "strecha_px": 3688,
+  "strecha_podil": 1.03,
+  "celkem_px": 12444,
+  "poradi": 98,
+  "vybrano": true,
+  "slug": "vila-ahlan"
+ },
+ {
+  "nazev": "Villa Mercedes",
+  "druh": "pojmenovaná budova",
+  "lat": 50.219036,
+  "lon": 12.890474,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "562a316f"
+  ],
+  "adresa": "U Imperiálu 1316",
+  "plocha_m2": 270,
+  "vyska_m": 19.5,
+  "fasady_px": 8748,
+  "fasady_podil": 0.81,
+  "strecha_px": 3544,
+  "strecha_podil": 1.05,
+  "celkem_px": 12292,
+  "poradi": 99,
+  "vybrano": true,
+  "slug": "villa-mercedes"
+ },
+ {
+  "wikidata": "Q37340415",
+  "nazev": "dům Metropole",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "105065",
+  "lat": 50.2223861,
+  "lon": 12.8812808,
+  "foto": "Karlovy Vary - dům Metropole v ul. Pod Jelením skokem čp. 362 (4).jpg",
+  "commons": "Metropole house (Karlovy Vary)",
+  "cswiki": "Dům Metropol",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "9f309c27"
+  ],
+  "adresa": "Pod Jelením skokem 362",
+  "plocha_m2": 232,
+  "vyska_m": 26.1,
+  "fasady_px": 8688,
+  "fasady_podil": 0.98,
+  "strecha_px": 2972,
+  "strecha_podil": 1.02,
+  "celkem_px": 11660,
+  "poradi": 100,
+  "vybrano": true,
+  "slug": "dum-metropole"
+ },
+ {
+  "wikidata": "Q140387307",
+  "nazev": "Q140387307",
+  "popis": null,
+  "uskp": "45663/4-4138",
+  "lat": 50.21962,
+  "lon": 12.88119,
+  "foto": "Karlovy Vary - lázeňský dům Albánie v ul. Mariánskolázeňská čp. 472.jpg",
+  "commons": null,
+  "cswiki": null,
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "39f732f3"
+  ],
+  "adresa": "Mariánskolázeňská 472",
+  "plocha_m2": 227,
+  "vyska_m": 24.4,
+  "fasady_px": 8628,
+  "fasady_podil": 0.74,
+  "strecha_px": 2908,
+  "strecha_podil": 1.02,
+  "celkem_px": 11536,
+  "poradi": 101,
+  "vybrano": true,
+  "slug": "q140387307"
+ },
+ {
+  "nazev": "Schlosspark",
+  "druh": "pojmenovaná budova",
+  "lat": 50.223173,
+  "lon": 12.885466,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "6595e34f"
+  ],
+  "adresa": "Kolmá 996",
+  "plocha_m2": 241,
+  "vyska_m": 26.3,
+  "fasady_px": 8628,
+  "fasady_podil": 0.85,
+  "strecha_px": 3096,
+  "strecha_podil": 1.03,
+  "celkem_px": 11724,
+  "poradi": 102,
+  "vybrano": false,
+  "slug": "schlosspark"
+ },
+ {
+  "wikidata": "Q31514947",
+  "nazev": "dům Rubín",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "34615/4-4532",
+  "lat": 50.2259,
+  "lon": 12.88216,
+  "foto": "Karlovy Vary, Rubín.jpg",
+  "commons": "Ruby House (Karlovy Vary)",
+  "cswiki": "Dům Rubín",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "f142d857"
+  ],
+  "adresa": "Vřídelní 83",
+  "plocha_m2": 237,
+  "vyska_m": 28.3,
+  "fasady_px": 8308,
+  "fasady_podil": 1.01,
+  "strecha_px": 3028,
+  "strecha_podil": 1.02,
+  "celkem_px": 11336,
+  "poradi": 103,
+  "vybrano": true,
+  "slug": "dum-rubin"
+ },
+ {
+  "nazev": "Bazénové centrum",
+  "druh": "pojmenovaná budova",
+  "lat": 50.223563,
+  "lon": 12.845716,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   -1,
+   0
+  ],
+  "oids": [
+   "0d4809b1"
+  ],
+  "adresa": "Západní 1816",
+  "plocha_m2": 2644,
+  "vyska_m": 12.2,
+  "fasady_px": 8176,
+  "fasady_podil": 0.57,
+  "strecha_px": 33508,
+  "strecha_podil": 1.01,
+  "celkem_px": 41684,
+  "poradi": 104,
+  "vybrano": true,
+  "slug": "bazenove-centrum"
+ },
+ {
+  "nazev": "Apartment Karlovy Vary",
+  "druh": "pojmenovaná budova",
+  "lat": 50.239863,
+  "lon": 12.892552,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "c22debf1"
+  ],
+  "adresa": "Mattoniho nábřeží 204",
+  "plocha_m2": 1141,
+  "vyska_m": 6.6,
+  "fasady_px": 8100,
+  "fasady_podil": 0.94,
+  "strecha_px": 14660,
+  "strecha_podil": 1.03,
+  "celkem_px": 22760,
+  "poradi": 105,
+  "vybrano": false,
+  "slug": "apartment-karlovy-vary"
+ },
+ {
+  "wikidata": "Q31516507",
+  "nazev": "vila Skt. Georg",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "104419",
+  "lat": 50.23032,
+  "lon": 12.87814,
+  "foto": "Vila Skt Georg.jpg",
+  "commons": "Vila Skt. Georg (Karlovy Vary)",
+  "cswiki": "Vila Skt. Georg",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "305d0269"
+  ],
+  "adresa": "Havlíčkova 1370",
+  "plocha_m2": 172,
+  "vyska_m": 19.7,
+  "fasady_px": 8036,
+  "fasady_podil": 1.01,
+  "strecha_px": 2208,
+  "strecha_podil": 1.03,
+  "celkem_px": 10244,
+  "poradi": 106,
+  "vybrano": true,
+  "slug": "vila-skt-georg"
+ },
+ {
+  "nazev": "Rudolf II",
+  "druh": "pojmenovaná budova",
+  "lat": 50.227808,
+  "lon": 12.875567,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "e82d5908"
+  ],
+  "adresa": "Zahradní 999",
+  "plocha_m2": 399,
+  "vyska_m": 27.0,
+  "fasady_px": 7992,
+  "fasady_podil": 0.6,
+  "strecha_px": 5140,
+  "strecha_podil": 1.03,
+  "celkem_px": 13132,
+  "poradi": 107,
+  "vybrano": true,
+  "slug": "rudolf-ii"
+ },
+ {
+  "wikidata": "Q31517733",
+  "nazev": "vila Artemis",
+  "popis": "vila a kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "49748/4-5153",
+  "lat": 50.2249,
+  "lon": 12.87717,
+  "foto": "Karlovy Vary Petra Velikého 853-8 Artemis (2).jpg",
+  "commons": "Vila Artemis (Karlovy Vary)",
+  "cswiki": "Vila Artemis (Karlovy Vary)",
+  "typ": [
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "689dc021"
+  ],
+  "adresa": "Petra Velikého 853",
+  "plocha_m2": 230,
+  "vyska_m": 18.6,
+  "fasady_px": 7956,
+  "fasady_podil": 0.82,
+  "strecha_px": 2968,
+  "strecha_podil": 1.03,
+  "celkem_px": 10924,
+  "poradi": 108,
+  "vybrano": true,
+  "slug": "vila-artemis"
+ },
+ {
+  "wikidata": "Q31517798",
+  "nazev": "dům Černý orel",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10839/4-5032",
+  "lat": 50.2237751059,
+  "lon": 12.8838716621,
+  "foto": "Karlovy Vary, Černý orel.jpg",
+  "commons": "Černý orel (Karlovy Vary)",
+  "cswiki": "Dům Černý orel",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "426051a0"
+  ],
+  "adresa": "Tržiště 26",
+  "plocha_m2": 300,
+  "vyska_m": 28.2,
+  "fasady_px": 7844,
+  "fasady_podil": 0.63,
+  "strecha_px": 3924,
+  "strecha_podil": 1.05,
+  "celkem_px": 11768,
+  "poradi": 109,
+  "vybrano": true,
+  "slug": "dum-cerny-orel"
+ },
+ {
+  "nazev": "Billa",
+  "druh": "pojmenovaná budova",
+  "lat": 50.234858,
+  "lon": 12.897395,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "fa0031ab"
+  ],
+  "adresa": "Krokova 649",
+  "plocha_m2": 1347,
+  "vyska_m": 10.0,
+  "fasady_px": 7784,
+  "fasady_podil": 1.01,
+  "strecha_px": 17228,
+  "strecha_podil": 1.02,
+  "celkem_px": 25012,
+  "poradi": 110,
+  "vybrano": true,
+  "slug": "billa"
+ },
+ {
+  "nazev": "vila Čapek",
+  "druh": "pojmenovaná budova",
+  "lat": 50.222547,
+  "lon": 12.870228,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "0014ed62"
+  ],
+  "adresa": "Křižíkova 1336",
+  "plocha_m2": 203,
+  "vyska_m": 21.2,
+  "fasady_px": 7672,
+  "fasady_podil": 0.81,
+  "strecha_px": 2632,
+  "strecha_podil": 1.04,
+  "celkem_px": 10304,
+  "poradi": 111,
+  "vybrano": true,
+  "slug": "vila-capek"
+ },
+ {
+  "nazev": "vila Jelení",
+  "druh": "pojmenovaná budova",
+  "lat": 50.220149,
+  "lon": 12.877838,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "a60daf11"
+  ],
+  "adresa": "Mariánská 321",
+  "plocha_m2": 223,
+  "vyska_m": 20.4,
+  "fasady_px": 7552,
+  "fasady_podil": 0.99,
+  "strecha_px": 2944,
+  "strecha_podil": 1.06,
+  "celkem_px": 10496,
+  "poradi": 112,
+  "vybrano": true,
+  "slug": "vila-jeleni"
+ },
+ {
+  "wikidata": "Q31516779",
+  "nazev": "Dům čp. 382",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "19695/4-4562",
+  "lat": 50.2232062003,
+  "lon": 12.8825197707,
+  "foto": "Mestansky dum Trziste 33.jpg",
+  "commons": "Seven Planets House (Karlovy Vary)",
+  "cswiki": "Dům Sedm planet",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "91ef05af"
+  ],
+  "adresa": "Tržiště 384",
+  "plocha_m2": 509,
+  "vyska_m": 28.2,
+  "fasady_px": 7384,
+  "fasady_podil": 0.32,
+  "strecha_px": 6348,
+  "strecha_podil": 1.0,
+  "celkem_px": 13732,
+  "poradi": 113,
+  "vybrano": true,
+  "slug": "dum-cp-382"
+ },
+ {
+  "nazev": "vila Schmidt",
+  "druh": "pojmenovaná budova",
+  "lat": 50.22255,
+  "lon": 12.870956,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "7bbf2e99"
+  ],
+  "adresa": "Křižíkova 1306",
+  "plocha_m2": 226,
+  "vyska_m": 19.3,
+  "fasady_px": 7272,
+  "fasady_podil": 0.81,
+  "strecha_px": 2948,
+  "strecha_podil": 1.04,
+  "celkem_px": 10220,
+  "poradi": 114,
+  "vybrano": true,
+  "slug": "vila-schmidt"
+ },
+ {
+  "wikidata": "Q31516046",
+  "nazev": "lázeňský dům Smetana",
+  "popis": "dům v Karlových Varech",
+  "uskp": "10849/4-5036",
+  "lat": 50.22575,
+  "lon": 12.87444,
+  "foto": "Karlovy Vary Krále Jiřího 1096-7 Smetana.jpg",
+  "commons": "Vila Smetana (Karlovy Vary)",
+  "cswiki": "Vila Smetana",
+  "typ": [
+   "lázeňský dům",
+   "vila"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "f6989700"
+  ],
+  "adresa": "Krále Jiřího 1096",
+  "plocha_m2": 358,
+  "vyska_m": 27.0,
+  "fasady_px": 6788,
+  "fasady_podil": 0.36,
+  "strecha_px": 3576,
+  "strecha_podil": 0.8,
+  "celkem_px": 10364,
+  "poradi": 115,
+  "vybrano": true,
+  "slug": "lazensky-dum-smetana"
+ },
+ {
+  "wikidata": "Q31515075",
+  "nazev": "dům Petr Veliký",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "33006/4-4550",
+  "lat": 50.2213970398,
+  "lon": 12.8802326811,
+  "foto": "Karlovy Vary 054.jpg",
+  "commons": "Petr Veliký House (Karlovy Vary)",
+  "cswiki": "Dům Petr Veliký",
+  "typ": [
+   "lázeňský dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "9f25221d"
+  ],
+  "adresa": "Stará Louka 339",
+  "plocha_m2": 274,
+  "vyska_m": 29.3,
+  "fasady_px": 6780,
+  "fasady_podil": 0.37,
+  "strecha_px": 3540,
+  "strecha_podil": 1.04,
+  "celkem_px": 10320,
+  "poradi": 116,
+  "vybrano": true,
+  "slug": "dum-petr-veliky"
+ },
+ {
+  "nazev": "Balneo - Spa Resort Sanssouci",
+  "druh": "pojmenovaná budova",
+  "lat": 50.218838,
+  "lon": 12.890384,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "9033e02d"
+  ],
+  "adresa": null,
+  "plocha_m2": 811,
+  "vyska_m": 12.3,
+  "fasady_px": 6696,
+  "fasady_podil": 0.77,
+  "strecha_px": 10380,
+  "strecha_podil": 1.02,
+  "celkem_px": 17076,
+  "poradi": 117,
+  "vybrano": false,
+  "slug": "balneo-spa-resort-sanssouci"
+ },
+ {
+  "wikidata": "Q31516437",
+  "nazev": "Malé Versailles",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "20420/4-4548",
+  "lat": 50.22381,
+  "lon": 12.87342,
+  "foto": "LD Male Versailles.jpg",
+  "commons": "Malé Versailles",
+  "cswiki": "Malé Versailles",
+  "typ": [
+   "lázeňský dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "3db426ef"
+  ],
+  "adresa": "Křižíkova 420",
+  "plocha_m2": 492,
+  "vyska_m": 13.8,
+  "fasady_px": 6560,
+  "fasady_podil": 0.8,
+  "strecha_px": 6404,
+  "strecha_podil": 1.04,
+  "celkem_px": 12964,
+  "poradi": 118,
+  "vybrano": true,
+  "slug": "male-versailles"
+ },
+ {
+  "nazev": "Penny",
+  "druh": "pojmenovaná budova",
+  "lat": 50.228431,
+  "lon": 12.854399,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "d1140bb2"
+  ],
+  "adresa": "Západní 1807",
+  "plocha_m2": 1301,
+  "vyska_m": 10.5,
+  "fasady_px": 6500,
+  "fasady_podil": 0.5,
+  "strecha_px": 13320,
+  "strecha_podil": 0.82,
+  "celkem_px": 19820,
+  "poradi": 119,
+  "vybrano": true,
+  "slug": "penny-2"
  },
  {
   "nazev": "Villa Basileia",
@@ -3716,48 +3569,81 @@
   ],
   "adresa": "Mariánskolázeňská 675",
   "plocha_m2": 202,
-  "vyska_m": 12.9,
-  "fasady_px": 4288,
+  "vyska_m": 15.3,
+  "fasady_px": 6500,
   "fasady_podil": 1.02,
-  "strecha_px": 2660,
-  "strecha_podil": 1.05,
-  "celkem_px": 6948,
-  "poradi": 125,
-  "vybrano": false,
+  "strecha_px": 2724,
+  "strecha_podil": 1.08,
+  "celkem_px": 9224,
+  "poradi": 120,
+  "vybrano": true,
   "slug": "villa-basileia"
  },
  {
-  "nazev": "Královská vila",
+  "nazev": "Restaurace Jelení skok",
   "druh": "pojmenovaná budova",
-  "lat": 50.225472,
-  "lon": 12.879762,
+  "lat": 50.223121,
+  "lon": 12.879171,
   "typ": [
    "občanská stavba"
   ],
   "ctverec": [
    1,
-   1
+   0
   ],
   "oids": [
-   "25455517"
+   "c0d193a6"
   ],
-  "adresa": null,
-  "plocha_m2": 561,
-  "vyska_m": 9.9,
-  "fasady_px": 4284,
-  "fasady_podil": 0.54,
-  "strecha_px": 7048,
-  "strecha_podil": 1.01,
-  "celkem_px": 11332,
-  "poradi": 126,
-  "vybrano": false,
-  "slug": "kralovska-vila"
+  "adresa": "Pod Jelením skokem 884",
+  "plocha_m2": 276,
+  "vyska_m": 13.4,
+  "fasady_px": 6356,
+  "fasady_podil": 0.8,
+  "strecha_px": 3612,
+  "strecha_podil": 1.05,
+  "celkem_px": 9968,
+  "poradi": 121,
+  "vybrano": true,
+  "slug": "restaurace-jeleni-skok"
  },
  {
-  "nazev": "vila Schwarzer",
+  "wikidata": "Q31516917",
+  "nazev": "dům U tří mouřenínů",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "22592/4-4146",
+  "lat": 50.2227773004,
+  "lon": 12.8822573424,
+  "foto": "Karlovy Vary dům U tří mouřenínů (03).jpg",
+  "commons": "U tří mouřenínů (Karlovy Vary)",
+  "cswiki": "Dům U Tří mouřenínů",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "b6cae17c"
+  ],
+  "adresa": "Tržiště 378",
+  "plocha_m2": 478,
+  "vyska_m": 28.8,
+  "fasady_px": 6276,
+  "fasady_podil": 0.28,
+  "strecha_px": 6160,
+  "strecha_podil": 1.03,
+  "celkem_px": 12436,
+  "poradi": 122,
+  "vybrano": true,
+  "slug": "dum-u-tri-moureninu"
+ },
+ {
+  "nazev": "vila Dieterle",
   "druh": "pojmenovaná budova",
-  "lat": 50.227987,
-  "lon": 12.87261,
+  "lat": 50.227969,
+  "lon": 12.873997,
   "typ": [
    "obytný dům"
   ],
@@ -3766,19 +3652,100 @@
    1
   ],
   "oids": [
-   "419a2f05"
+   "5db30aa4"
   ],
-  "adresa": "Krále Jiřího 1224",
-  "plocha_m2": 375,
-  "vyska_m": 11.3,
-  "fasady_px": 4192,
-  "fasady_podil": 0.93,
-  "strecha_px": 4800,
+  "adresa": "Krále Jiřího 1268",
+  "plocha_m2": 246,
+  "vyska_m": 21.4,
+  "fasady_px": 6264,
+  "fasady_podil": 0.88,
+  "strecha_px": 3200,
+  "strecha_podil": 1.04,
+  "celkem_px": 9464,
+  "poradi": 123,
+  "vybrano": true,
+  "slug": "vila-dieterle"
+ },
+ {
+  "nazev": "Hotel Adria",
+  "druh": "pojmenovaná budova",
+  "lat": 50.229588,
+  "lon": 12.865108,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "8abd8932"
+  ],
+  "adresa": "Západní 1128",
+  "plocha_m2": 418,
+  "vyska_m": 26.8,
+  "fasady_px": 6176,
+  "fasady_podil": 0.38,
+  "strecha_px": 5312,
   "strecha_podil": 1.02,
-  "celkem_px": 8992,
-  "poradi": 127,
-  "vybrano": false,
-  "slug": "vila-schwarzer"
+  "celkem_px": 11488,
+  "poradi": 124,
+  "vybrano": true,
+  "slug": "hotel-adria"
+ },
+ {
+  "nazev": "vila Mimosa",
+  "druh": "pojmenovaná budova",
+  "lat": 50.22288,
+  "lon": 12.870662,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "595d14ad"
+  ],
+  "adresa": "Křižíkova 1319",
+  "plocha_m2": 220,
+  "vyska_m": 19.7,
+  "fasady_px": 6168,
+  "fasady_podil": 0.67,
+  "strecha_px": 2884,
+  "strecha_podil": 1.05,
+  "celkem_px": 9052,
+  "poradi": 125,
+  "vybrano": true,
+  "slug": "vila-mimosa"
+ },
+ {
+  "nazev": "vila Shakespeare",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225121,
+  "lon": 12.877428,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "28485049"
+  ],
+  "adresa": "Petra Velikého 829",
+  "plocha_m2": 226,
+  "vyska_m": 19.9,
+  "fasady_px": 6088,
+  "fasady_podil": 0.64,
+  "strecha_px": 2908,
+  "strecha_podil": 1.03,
+  "celkem_px": 8996,
+  "poradi": 126,
+  "vybrano": true,
+  "slug": "vila-shakespeare"
  },
  {
   "wikidata": "Q31515014",
@@ -3803,135 +3770,102 @@
   ],
   "adresa": "Stezka Jeana De Carro 542",
   "plocha_m2": 265,
-  "vyska_m": 12.1,
-  "fasady_px": 4176,
+  "vyska_m": 13.7,
+  "fasady_px": 6024,
   "fasady_podil": 0.85,
-  "strecha_px": 3444,
+  "strecha_px": 3464,
   "strecha_podil": 1.04,
-  "celkem_px": 7620,
-  "poradi": 128,
-  "vybrano": false,
+  "celkem_px": 9488,
+  "poradi": 127,
+  "vybrano": true,
   "slug": "lutzowova-vila"
  },
  {
-  "nazev": "Penny",
+  "nazev": "vila Hess",
   "druh": "pojmenovaná budova",
-  "lat": 50.228431,
-  "lon": 12.854399,
+  "lat": 50.222874,
+  "lon": 12.870318,
   "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "d1140bb2"
-  ],
-  "adresa": "Západní 1807",
-  "plocha_m2": 1301,
-  "vyska_m": 10.8,
-  "fasady_px": 4164,
-  "fasady_podil": 0.44,
-  "strecha_px": 13376,
-  "strecha_podil": 0.82,
-  "celkem_px": 17540,
-  "poradi": 129,
-  "vybrano": false,
-  "slug": "penny-2"
- },
- {
-  "wikidata": "Q31514614",
-  "nazev": "Dům Petr",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "37556/4-4559",
-  "lat": 50.22582,
-  "lon": 12.88227,
-  "foto": "Karlovy Vary, Petr.jpg",
-  "commons": "Petr (Karlovy Vary)",
-  "cswiki": "Dům Petr",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "5d75c2b0"
-  ],
-  "adresa": "Vřídelní 85",
-  "plocha_m2": 322,
-  "vyska_m": 19.0,
-  "fasady_px": 3808,
-  "fasady_podil": 0.67,
-  "strecha_px": 3632,
-  "strecha_podil": 0.9,
-  "celkem_px": 7440,
-  "poradi": 130,
-  "vybrano": false,
-  "slug": "dum-petr"
- },
- {
-  "nazev": "Lanovka Diana",
-  "druh": "pojmenovaná budova",
-  "lat": 50.219906,
-  "lon": 12.877906,
-  "typ": [
-   "stavba pro dopravu"
+   "obytný dům"
   ],
   "ctverec": [
    0,
    0
   ],
   "oids": [
-   "6a6a6280"
+   "59739538"
   ],
-  "adresa": "Mariánská 1218",
-  "plocha_m2": 187,
-  "vyska_m": 11.5,
-  "fasady_px": 3744,
-  "fasady_podil": 0.79,
-  "strecha_px": 2484,
-  "strecha_podil": 1.06,
-  "celkem_px": 6228,
-  "poradi": 131,
-  "vybrano": false,
-  "slug": "lanovka-diana"
+  "adresa": "Křižíkova 1334",
+  "plocha_m2": 178,
+  "vyska_m": 19.4,
+  "fasady_px": 5808,
+  "fasady_podil": 0.71,
+  "strecha_px": 2292,
+  "strecha_podil": 1.03,
+  "celkem_px": 8100,
+  "poradi": 128,
+  "vybrano": true,
+  "slug": "vila-hess"
  },
  {
-  "wikidata": "Q19801133",
-  "nazev": "Kostel svatého Urbana",
-  "popis": "kostel v Karlových Varech",
-  "uskp": "32766/4-902",
-  "lat": 50.2332,
-  "lon": 12.85028,
-  "foto": "Kostel sv. Urbana Karlovy Vary - Rybáře duben 2020 (1).jpg",
-  "commons": "Saint Urban church in Rybáře (Karlovy Vary)",
-  "cswiki": "Kostel svatého Urbana (Karlovy Vary)",
+  "nazev": "Festival",
+  "druh": "pojmenovaná budova",
+  "lat": 50.223388,
+  "lon": 12.885328,
   "typ": [
-   "kostel"
+   "obytný dům"
+  ],
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "cb0d19a8"
+  ],
+  "adresa": "Kolmá 538",
+  "plocha_m2": 208,
+  "vyska_m": 14.3,
+  "fasady_px": 5800,
+  "fasady_podil": 0.93,
+  "strecha_px": 2720,
+  "strecha_podil": 1.05,
+  "celkem_px": 8520,
+  "poradi": 129,
+  "vybrano": false,
+  "slug": "festival"
+ },
+ {
+  "wikidata": "Q37340753",
+  "nazev": "soubor domů Mariánskolázeňské ulice",
+  "popis": "domy Mariánskolázeňská 301/1, 298/3, 302/5,(303/7, 540/9), 304/11, 448/13, 467/15, (472/17), 19, 307/27, 547/29, (580/31), 308/33, 516/35, 698/37 v Karlových Varech",
+  "uskp": "15185/4-4133",
+  "lat": 50.2189829,
+  "lon": 12.8822871,
+  "foto": "LD Sofie.jpg",
+  "commons": "Soubor domů Mariánskolázeňské ulice (Karlovy Vary)",
+  "cswiki": null,
+  "typ": [
+   "komplex budov"
   ],
   "druh": "památka",
   "ctverec": [
-   0,
-   1
+   1,
+   0
   ],
   "oids": [
-   "3f08222a"
+   "5daa9332"
   ],
-  "adresa": null,
-  "plocha_m2": 121,
-  "vyska_m": 11.1,
-  "fasady_px": 3488,
-  "fasady_podil": 0.95,
-  "strecha_px": 1600,
+  "adresa": "Mariánskolázeňská 307",
+  "plocha_m2": 300,
+  "vyska_m": 31.1,
+  "fasady_px": 5464,
+  "fasady_podil": 0.32,
+  "strecha_px": 3968,
   "strecha_podil": 1.06,
-  "celkem_px": 5088,
-  "poradi": 132,
-  "vybrano": false,
-  "slug": "kostel-svateho-urbana"
+  "celkem_px": 9432,
+  "poradi": 130,
+  "vybrano": true,
+  "slug": "soubor-domu-marianskolazenske-ul"
  },
  {
   "wikidata": "Q31518285",
@@ -3956,21 +3890,87 @@
   ],
   "adresa": "Tržiště 388",
   "plocha_m2": 287,
-  "vyska_m": 26.9,
-  "fasady_px": 3464,
-  "fasady_podil": 0.28,
-  "strecha_px": 3348,
-  "strecha_podil": 0.93,
-  "celkem_px": 6812,
-  "poradi": 133,
-  "vybrano": false,
+  "vyska_m": 28.3,
+  "fasady_px": 5416,
+  "fasady_podil": 0.37,
+  "strecha_px": 3772,
+  "strecha_podil": 1.05,
+  "celkem_px": 9188,
+  "poradi": 131,
+  "vybrano": true,
   "slug": "lazensky-dum-heluan"
  },
  {
-  "nazev": "vila Shakespeare",
+  "wikidata": "Q31514259",
+  "nazev": "dům Embassy",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "40122/4-4536",
+  "lat": 50.2204648753,
+  "lon": 12.8801014104,
+  "foto": "Karlovy Vary, Embassy.jpg",
+  "commons": "Embassy (Karlovy Vary)",
+  "cswiki": "Dům Embassy",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "0ec8d180"
+  ],
+  "adresa": "Nová louka 295",
+  "plocha_m2": 229,
+  "vyska_m": 26.2,
+  "fasady_px": 5276,
+  "fasady_podil": 0.29,
+  "strecha_px": 2920,
+  "strecha_podil": 1.02,
+  "celkem_px": 8196,
+  "poradi": 132,
+  "vybrano": true,
+  "slug": "dum-embassy"
+ },
+ {
+  "wikidata": "Q19801133",
+  "nazev": "Kostel svatého Urbana",
+  "popis": "kostel v Karlových Varech",
+  "uskp": "32766/4-902",
+  "lat": 50.2332,
+  "lon": 12.85028,
+  "foto": "Kostel sv. Urbana Karlovy Vary - Rybáře duben 2020 (1).jpg",
+  "commons": "Saint Urban church in Rybáře (Karlovy Vary)",
+  "cswiki": "Kostel svatého Urbana (Karlovy Vary)",
+  "typ": [
+   "kostel"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "3f08222a"
+  ],
+  "adresa": null,
+  "plocha_m2": 121,
+  "vyska_m": 16.3,
+  "fasady_px": 5072,
+  "fasady_podil": 0.94,
+  "strecha_px": 1640,
+  "strecha_podil": 1.09,
+  "celkem_px": 6712,
+  "poradi": 133,
+  "vybrano": true,
+  "slug": "kostel-svateho-urbana"
+ },
+ {
+  "nazev": "vila Koretz",
   "druh": "pojmenovaná budova",
-  "lat": 50.225121,
-  "lon": 12.877428,
+  "lat": 50.225083,
+  "lon": 12.877956,
   "typ": [
    "obytný dům"
   ],
@@ -3979,19 +3979,238 @@
    1
   ],
   "oids": [
-   "28485049"
+   "5b09fd58"
   ],
-  "adresa": "Petra Velikého 829",
-  "plocha_m2": 226,
-  "vyska_m": 16.7,
-  "fasady_px": 3440,
-  "fasady_podil": 0.53,
-  "strecha_px": 2920,
-  "strecha_podil": 1.03,
-  "celkem_px": 6360,
+  "adresa": "Petra Velikého 862",
+  "plocha_m2": 200,
+  "vyska_m": 20.7,
+  "fasady_px": 4988,
+  "fasady_podil": 0.49,
+  "strecha_px": 2632,
+  "strecha_podil": 1.05,
+  "celkem_px": 7620,
   "poradi": 134,
+  "vybrano": true,
+  "slug": "vila-koretz"
+ },
+ {
+  "nazev": "Hotel Slovan",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225551,
+  "lon": 12.877182,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "d8aa72ea"
+  ],
+  "adresa": "Sadová 850",
+  "plocha_m2": 302,
+  "vyska_m": 26.2,
+  "fasady_px": 4976,
+  "fasady_podil": 0.34,
+  "strecha_px": 3936,
+  "strecha_podil": 1.04,
+  "celkem_px": 8912,
+  "poradi": 135,
+  "vybrano": true,
+  "slug": "hotel-slovan"
+ },
+ {
+  "nazev": "Lanovka Diana",
+  "druh": "pojmenovaná budova",
+  "lat": 50.219906,
+  "lon": 12.877906,
+  "typ": [
+   "stavba pro dopravu"
+  ],
+  "ctverec": [
+   0,
+   0
+  ],
+  "oids": [
+   "6a6a6280"
+  ],
+  "adresa": "Mariánská 1218",
+  "plocha_m2": 187,
+  "vyska_m": 14.2,
+  "fasady_px": 4892,
+  "fasady_podil": 0.83,
+  "strecha_px": 2464,
+  "strecha_podil": 1.06,
+  "celkem_px": 7356,
+  "poradi": 136,
+  "vybrano": true,
+  "slug": "lanovka-diana"
+ },
+ {
+  "wikidata": "Q28090622",
+  "nazev": "Ústřední hřbitov",
+  "popis": "hřbitov v Karlových Varech",
+  "uskp": "11490/4-4530",
+  "lat": 50.2304739,
+  "lon": 12.8891408,
+  "foto": "Mattoni Tomb in Karlovy Vary 2.jpg",
+  "commons": "Central cemetery in Karlovy Vary",
+  "cswiki": "Ústřední hřbitov (Karlovy Vary)",
+  "typ": [
+   "hřbitov"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "591cf936"
+  ],
+  "adresa": "Hřbitovní 721",
+  "plocha_m2": 145,
+  "vyska_m": 11.8,
+  "fasady_px": 4888,
+  "fasady_podil": 1.04,
+  "strecha_px": 1912,
+  "strecha_podil": 1.06,
+  "celkem_px": 6800,
+  "poradi": 137,
+  "vybrano": true,
+  "slug": "ustredni-hrbitov"
+ },
+ {
+  "wikidata": "Q37340429",
+  "nazev": "Dům Perun",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10841/4-5033",
+  "lat": 50.223537045,
+  "lon": 12.8824172362,
+  "foto": "Dům Perun.jpg",
+  "commons": "Chebský dvůr (Karlovy Vary)",
+  "cswiki": "Dům Chebský dvůr",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "30ae11d2"
+  ],
+  "adresa": "Tržiště 387",
+  "plocha_m2": 253,
+  "vyska_m": 25.1,
+  "fasady_px": 4868,
+  "fasady_podil": 0.41,
+  "strecha_px": 3200,
+  "strecha_podil": 1.01,
+  "celkem_px": 8068,
+  "poradi": 138,
+  "vybrano": true,
+  "slug": "dum-perun"
+ },
+ {
+  "wikidata": "Q37340495",
+  "nazev": "zájezdní hostinec Helenin dvůr",
+  "popis": "budova čp. 438 v Karlových Varech",
+  "uskp": "12091/4-4909",
+  "lat": 50.2206299509,
+  "lon": 12.8850285572,
+  "foto": "Zajezdni hostinec Helenin dvur.jpg",
+  "commons": "Helen’s Courtyard Inn (Karlovy Vary)",
+  "cswiki": "Helenin dvůr",
+  "typ": [
+   "hospoda"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "ec0bbf83"
+  ],
+  "adresa": "Libušina 438",
+  "plocha_m2": 200,
+  "vyska_m": 14.2,
+  "fasady_px": 4772,
+  "fasady_podil": 0.79,
+  "strecha_px": 2588,
+  "strecha_podil": 1.04,
+  "celkem_px": 7360,
+  "poradi": 139,
+  "vybrano": true,
+  "slug": "zajezdni-hostinec-helenin-dvur"
+ },
+ {
+  "wikidata": "Q31514614",
+  "nazev": "Dům Petr",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "37556/4-4559",
+  "lat": 50.22582,
+  "lon": 12.88227,
+  "foto": "Karlovy Vary, Petr.jpg",
+  "commons": "Petr (Karlovy Vary)",
+  "cswiki": "Dům Petr",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "5d75c2b0"
+  ],
+  "adresa": "Vřídelní 85",
+  "plocha_m2": 322,
+  "vyska_m": 20.0,
+  "fasady_px": 4756,
+  "fasady_podil": 0.69,
+  "strecha_px": 3708,
+  "strecha_podil": 0.92,
+  "celkem_px": 8464,
+  "poradi": 140,
+  "vybrano": true,
+  "slug": "dum-petr"
+ },
+ {
+  "wikidata": "Q37340508",
+  "nazev": "Kostel Nanebevstoupení Páně",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "100656",
+  "lat": 50.2487808,
+  "lon": 12.8295042,
+  "foto": "Kirche in Stará Role (Altrohlau).jpg",
+  "commons": "Church of the Ascension of Christ (Stará Role)",
+  "cswiki": "Kostel Nanebevstoupení Páně (Stará Role)",
+  "typ": [
+   "kostel"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   -1,
+   2
+  ],
+  "oids": [
+   "19ca2633"
+  ],
+  "adresa": null,
+  "plocha_m2": 496,
+  "vyska_m": 19.3,
+  "fasady_px": 4528,
+  "fasady_podil": 0.45,
+  "strecha_px": 6272,
+  "strecha_podil": 1.01,
+  "celkem_px": 10800,
+  "poradi": 141,
   "vybrano": false,
-  "slug": "vila-shakespeare"
+  "slug": "kostel-nanebevstoupeni-pane"
  },
  {
   "wikidata": "Q37340467",
@@ -4016,48 +4235,69 @@
   ],
   "adresa": "Mariánskolázeňská 580",
   "plocha_m2": 118,
-  "vyska_m": 14.6,
-  "fasady_px": 3304,
-  "fasady_podil": 1.03,
-  "strecha_px": 1528,
-  "strecha_podil": 1.04,
-  "celkem_px": 4832,
-  "poradi": 135,
-  "vybrano": false,
+  "vyska_m": 16.9,
+  "fasady_px": 4376,
+  "fasady_podil": 1.01,
+  "strecha_px": 1592,
+  "strecha_podil": 1.08,
+  "celkem_px": 5968,
+  "poradi": 142,
+  "vybrano": true,
   "slug": "dum-cp-580"
  },
  {
-  "wikidata": "Q31514860",
-  "nazev": "dům Mickiewicz",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "35026/4-4132",
-  "lat": 50.220845119,
-  "lon": 12.880813997,
-  "foto": "Lázeňský dům Mickiewicz.jpg",
-  "commons": "Mickiewicz House (Karlovy Vary)",
-  "cswiki": "Dům Mickiewicz",
+  "nazev": "Zámecké lázně",
+  "druh": "pojmenovaná budova",
+  "lat": 50.223577,
+  "lon": 12.883042,
   "typ": [
    "budova"
   ],
-  "druh": "památka",
   "ctverec": [
    1,
    0
   ],
   "oids": [
-   "4bf74ae5"
+   "9e0e8ce5"
   ],
-  "adresa": "Nová louka 285",
-  "plocha_m2": 188,
-  "vyska_m": 18.8,
-  "fasady_px": 3096,
-  "fasady_podil": 0.33,
-  "strecha_px": 2500,
-  "strecha_podil": 1.06,
-  "celkem_px": 5596,
-  "poradi": 136,
-  "vybrano": false,
-  "slug": "dum-mickiewicz"
+  "adresa": null,
+  "plocha_m2": 296,
+  "vyska_m": 16.4,
+  "fasady_px": 3324,
+  "fasady_podil": 0.42,
+  "strecha_px": 3840,
+  "strecha_podil": 1.04,
+  "celkem_px": 7164,
+  "poradi": 143,
+  "vybrano": true,
+  "slug": "zamecke-lazne"
+ },
+ {
+  "nazev": "Sadová kolonáda",
+  "druh": "pojmenovaná budova",
+  "lat": 50.227282,
+  "lon": 12.878983,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "718a4f76"
+  ],
+  "adresa": null,
+  "plocha_m2": 300,
+  "vyska_m": 14.3,
+  "fasady_px": 3240,
+  "fasady_podil": 0.6,
+  "strecha_px": 4068,
+  "strecha_podil": 1.08,
+  "celkem_px": 7308,
+  "poradi": 144,
+  "vybrano": true,
+  "slug": "sadova-kolonada"
  },
  {
   "wikidata": "Q3501799",
@@ -4083,12 +4323,12 @@
   "adresa": "náměstí Svobody 217",
   "plocha_m2": 283,
   "vyska_m": 22.9,
-  "fasady_px": 3052,
+  "fasady_px": 3056,
   "fasady_podil": 0.24,
-  "strecha_px": 3108,
-  "strecha_podil": 0.88,
-  "celkem_px": 6160,
-  "poradi": 137,
+  "strecha_px": 3096,
+  "strecha_podil": 0.87,
+  "celkem_px": 6152,
+  "poradi": 145,
   "vybrano": false,
   "slug": "kostel-svate-mari-magdaleny"
  },
@@ -4115,75 +4355,9 @@
   "strecha_px": 2836,
   "strecha_podil": 1.08,
   "celkem_px": 5828,
-  "poradi": 138,
+  "poradi": 146,
   "vybrano": false,
   "slug": "ubytovna-vodaku-karlovy-vary"
- },
- {
-  "wikidata": "Q31517650",
-  "nazev": "vila Ahlan",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "49738/4-5152",
-  "lat": 50.22503,
-  "lon": 12.87549,
-  "foto": "Vila Ahlan, Sadová ul 53, Karlovy Vary (4).JPG",
-  "commons": "Vila Ahlan",
-  "cswiki": "Vila Ahlan",
-  "typ": [
-   "vila"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "86ec48fd"
-  ],
-  "adresa": "Sadová 1075",
-  "plocha_m2": 287,
-  "vyska_m": 8.5,
-  "fasady_px": 2992,
-  "fasady_podil": 0.89,
-  "strecha_px": 3716,
-  "strecha_podil": 1.03,
-  "celkem_px": 6708,
-  "poradi": 139,
-  "vybrano": false,
-  "slug": "vila-ahlan"
- },
- {
-  "wikidata": "Q31516437",
-  "nazev": "Malé Versailles",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "20420/4-4548",
-  "lat": 50.22381,
-  "lon": 12.87342,
-  "foto": "LD Male Versailles.jpg",
-  "commons": "Malé Versailles",
-  "cswiki": "Malé Versailles",
-  "typ": [
-   "lázeňský dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   0
-  ],
-  "oids": [
-   "3db426ef"
-  ],
-  "adresa": "Křižíkova 420",
-  "plocha_m2": 492,
-  "vyska_m": 9.4,
-  "fasady_px": 2884,
-  "fasady_podil": 0.69,
-  "strecha_px": 6428,
-  "strecha_podil": 1.04,
-  "celkem_px": 9312,
-  "poradi": 140,
-  "vybrano": false,
-  "slug": "male-versailles"
  },
  {
   "nazev": "RE/MAX Glorion",
@@ -4208,42 +4382,42 @@
   "strecha_px": 2436,
   "strecha_podil": 1.01,
   "celkem_px": 5268,
-  "poradi": 141,
+  "poradi": 147,
   "vybrano": false,
   "slug": "re-max-glorion"
  },
  {
-  "wikidata": "Q28090622",
-  "nazev": "Ústřední hřbitov",
-  "popis": "hřbitov v Karlových Varech",
-  "uskp": "11490/4-4530",
-  "lat": 50.2304739,
-  "lon": 12.8891408,
-  "foto": "Mattoni Tomb in Karlovy Vary 2.jpg",
-  "commons": "Central cemetery in Karlovy Vary",
-  "cswiki": "Ústřední hřbitov (Karlovy Vary)",
+  "wikidata": "Q37340788",
+  "nazev": "Tržní kolonáda",
+  "popis": "kolonáda a kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "16086/4-4327",
+  "lat": 50.2235729048,
+  "lon": 12.8832615183,
+  "foto": "Karlovy Vary Trzni kolonada pruceli.JPG",
+  "commons": "Tržní kolonáda",
+  "cswiki": "Tržní kolonáda",
   "typ": [
-   "hřbitov"
+   "lázeňská kolonáda"
   ],
   "druh": "památka",
   "ctverec": [
    1,
-   1
+   0
   ],
   "oids": [
-   "591cf936"
+   "98e3e9ee"
   ],
-  "adresa": "Hřbitovní 721",
-  "plocha_m2": 145,
-  "vyska_m": 8.6,
-  "fasady_px": 2820,
-  "fasady_podil": 1.06,
-  "strecha_px": 1912,
-  "strecha_podil": 1.06,
-  "celkem_px": 4732,
-  "poradi": 142,
-  "vybrano": false,
-  "slug": "ustredni-hrbitov"
+  "adresa": "Tržiště 2091",
+  "plocha_m2": 513,
+  "vyska_m": 12.1,
+  "fasady_px": 2776,
+  "fasady_podil": 0.46,
+  "strecha_px": 6684,
+  "strecha_podil": 1.04,
+  "celkem_px": 9460,
+  "poradi": 148,
+  "vybrano": true,
+  "slug": "trzni-kolonada"
  },
  {
   "wikidata": "Q31515215",
@@ -4269,54 +4443,27 @@
   "adresa": "Pod Jelením skokem 395",
   "plocha_m2": 146,
   "vyska_m": 26.4,
-  "fasady_px": 2812,
-  "fasady_podil": 0.29,
-  "strecha_px": 1904,
-  "strecha_podil": 1.04,
-  "celkem_px": 4716,
-  "poradi": 143,
-  "vybrano": false,
+  "fasady_px": 2736,
+  "fasady_podil": 0.28,
+  "strecha_px": 1912,
+  "strecha_podil": 1.05,
+  "celkem_px": 4648,
+  "poradi": 149,
+  "vybrano": true,
   "slug": "dum-walter-scott"
  },
  {
-  "nazev": "Hotel Slovan",
-  "druh": "pojmenovaná budova",
-  "lat": 50.225551,
-  "lon": 12.877182,
+  "wikidata": "Q10937617",
+  "nazev": "Zámecká věž",
+  "popis": "Přestavěný hrad v Karlových Varech",
+  "uskp": "15836/4-868",
+  "lat": 50.2237,
+  "lon": 12.8832,
+  "foto": "Tržní kolonáda a Zámecká věž.jpg",
+  "commons": "Zámecká věž (Karlovy Vary)",
+  "cswiki": "Zámecká věž",
   "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "d8aa72ea"
-  ],
-  "adresa": "Sadová 850",
-  "plocha_m2": 302,
-  "vyska_m": 25.1,
-  "fasady_px": 2656,
-  "fasady_podil": 0.21,
-  "strecha_px": 3924,
-  "strecha_podil": 1.04,
-  "celkem_px": 6580,
-  "poradi": 144,
-  "vybrano": false,
-  "slug": "hotel-slovan"
- },
- {
-  "wikidata": "Q37340495",
-  "nazev": "zájezdní hostinec Helenin dvůr",
-  "popis": "budova čp. 438 v Karlových Varech",
-  "uskp": "12091/4-4909",
-  "lat": 50.2206299509,
-  "lon": 12.8850285572,
-  "foto": "Zajezdni hostinec Helenin dvur.jpg",
-  "commons": "Helen’s Courtyard Inn (Karlovy Vary)",
-  "cswiki": "Helenin dvůr",
-  "typ": [
-   "hospoda"
+   "hrad"
   ],
   "druh": "památka",
   "ctverec": [
@@ -4324,30 +4471,30 @@
    0
   ],
   "oids": [
-   "ec0bbf83"
+   "cc0168cd"
   ],
-  "adresa": "Libušina 438",
-  "plocha_m2": 200,
-  "vyska_m": 11.9,
-  "fasady_px": 2568,
-  "fasady_podil": 0.66,
-  "strecha_px": 2588,
-  "strecha_podil": 1.04,
-  "celkem_px": 5156,
-  "poradi": 145,
-  "vybrano": false,
-  "slug": "zajezdni-hostinec-helenin-dvur"
+  "adresa": "Zámecký vrch 431",
+  "plocha_m2": 100,
+  "vyska_m": 27.0,
+  "fasady_px": 2628,
+  "fasady_podil": 0.46,
+  "strecha_px": 1356,
+  "strecha_podil": 1.09,
+  "celkem_px": 3984,
+  "poradi": 150,
+  "vybrano": true,
+  "slug": "zamecka-vez"
  },
  {
-  "wikidata": "Q140387307",
-  "nazev": "Q140387307",
-  "popis": null,
-  "uskp": "45663/4-4138",
-  "lat": 50.21962,
-  "lon": 12.88119,
-  "foto": "Karlovy Vary - lázeňský dům Albánie v ul. Mariánskolázeňská čp. 472.jpg",
-  "commons": null,
-  "cswiki": null,
+  "wikidata": "Q31515360",
+  "nazev": "hotel Palacký",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "28919/4-4558",
+  "lat": 50.2214550029,
+  "lon": 12.8803674598,
+  "foto": "Karlovy Vary, Palacký.jpg",
+  "commons": "Palacký House (Karlovy Vary)",
+  "cswiki": "Dům Palacký",
   "typ": [
    "budova"
   ],
@@ -4357,30 +4504,30 @@
    0
   ],
   "oids": [
-   "39f732f3"
+   "ef113ba3"
   ],
-  "adresa": "Mariánskolázeňská 472",
-  "plocha_m2": 227,
-  "vyska_m": 12.4,
-  "fasady_px": 2528,
-  "fasady_podil": 0.54,
-  "strecha_px": 2076,
-  "strecha_podil": 0.73,
-  "celkem_px": 4604,
-  "poradi": 146,
-  "vybrano": false,
-  "slug": "q140387307"
+  "adresa": "Stará Louka 340",
+  "plocha_m2": 434,
+  "vyska_m": 33.0,
+  "fasady_px": 2600,
+  "fasady_podil": 0.13,
+  "strecha_px": 5224,
+  "strecha_podil": 0.96,
+  "celkem_px": 7824,
+  "poradi": 151,
+  "vybrano": true,
+  "slug": "hotel-palacky"
  },
  {
-  "wikidata": "Q31515075",
-  "nazev": "dům Petr Veliký",
+  "wikidata": "Q31514528",
+  "nazev": "dům Romance",
   "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "33006/4-4550",
-  "lat": 50.2213970398,
-  "lon": 12.8802326811,
-  "foto": "Karlovy Vary 054.jpg",
-  "commons": "Petr Veliký House (Karlovy Vary)",
-  "cswiki": "Dům Petr Veliký",
+  "uskp": "37404/4-4538",
+  "lat": 50.223395623,
+  "lon": 12.8824015586,
+  "foto": "Karlsbad, Hotel Romance IMG 6369.JPG",
+  "commons": "Hotel Romance Puškin",
+  "cswiki": "Dům Romance",
   "typ": [
    "lázeňský dům"
   ],
@@ -4390,65 +4537,32 @@
    0
   ],
   "oids": [
-   "9f25221d"
+   "a767e425"
   ],
-  "adresa": "Stará Louka 339",
-  "plocha_m2": 274,
-  "vyska_m": 22.1,
-  "fasady_px": 2172,
-  "fasady_podil": 0.18,
-  "strecha_px": 1532,
-  "strecha_podil": 0.45,
-  "celkem_px": 3704,
-  "poradi": 147,
-  "vybrano": false,
-  "slug": "dum-petr-veliky"
+  "adresa": null,
+  "plocha_m2": 676,
+  "vyska_m": 19.1,
+  "fasady_px": 2244,
+  "fasady_podil": 0.11,
+  "strecha_px": 5072,
+  "strecha_podil": 0.6,
+  "celkem_px": 7316,
+  "poradi": 152,
+  "vybrano": true,
+  "slug": "dum-romance"
  },
  {
-  "wikidata": "Q37340788",
-  "nazev": "Tržní kolonáda",
-  "popis": "kolonáda a kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "16086/4-4327",
-  "lat": 50.2235729048,
-  "lon": 12.8832615183,
-  "foto": "Karlovy Vary Trzni kolonada pruceli.JPG",
-  "commons": "Tržní kolonáda",
-  "cswiki": "Tržní kolonáda",
-  "typ": [
-   "lázeňská kolonáda"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "98e3e9ee"
-  ],
-  "adresa": "Tržiště 2091",
-  "plocha_m2": 513,
-  "vyska_m": 9.1,
-  "fasady_px": 2096,
-  "fasady_podil": 0.54,
-  "strecha_px": 6608,
-  "strecha_podil": 1.03,
-  "celkem_px": 8704,
-  "poradi": 148,
-  "vybrano": false,
-  "slug": "trzni-kolonada"
- },
- {
-  "wikidata": "Q31516843",
-  "nazev": "lázeňský dům Quisisana",
+  "wikidata": "Q31518002",
+  "nazev": "dům Zawojski",
   "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "18222/4-4135",
-  "lat": 50.2199286,
-  "lon": 12.8795739,
-  "foto": "Karlovy Vary, Quissisana.jpg",
-  "commons": "Hotel Quisisana Palace",
-  "cswiki": "Quisisana Palace",
+  "uskp": "17153/4-4123",
+  "lat": 50.2236155288,
+  "lon": 12.8837885319,
+  "foto": "Karlovy Vary lázeňský dům Zawojski květen 2022.jpg",
+  "commons": "Hotel Felix Zawojski",
+  "cswiki": "Dům Felix Zawojski",
   "typ": [
-   "budova"
+   "lázeňský dům"
   ],
   "druh": "památka",
   "ctverec": [
@@ -4456,19 +4570,52 @@
    0
   ],
   "oids": [
-   "b91b9543"
+   "0a5fbe0b"
   ],
-  "adresa": "Mariánskolázeňská 298",
-  "plocha_m2": 374,
-  "vyska_m": 27.0,
-  "fasady_px": 2008,
-  "fasady_podil": 0.15,
-  "strecha_px": 4512,
-  "strecha_podil": 0.97,
-  "celkem_px": 6520,
-  "poradi": 149,
-  "vybrano": false,
-  "slug": "lazensky-dum-quisisana"
+  "adresa": "Tržiště 27",
+  "plocha_m2": 129,
+  "vyska_m": 18.2,
+  "fasady_px": 2176,
+  "fasady_podil": 0.32,
+  "strecha_px": 1076,
+  "strecha_podil": 0.67,
+  "celkem_px": 3252,
+  "poradi": 153,
+  "vybrano": true,
+  "slug": "dum-zawojski"
+ },
+ {
+  "wikidata": "Q31515495",
+  "nazev": "Základní škola",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "10848/4-5038",
+  "lat": 50.22813,
+  "lon": 12.86477,
+  "foto": "Moskevská street, elementary school, Karlovy Vary.jpg",
+  "commons": "Základní škola Karlovy Vary - Moskevská",
+  "cswiki": "Základní škola Dukelských hrdinů (Karlovy Vary)",
+  "typ": [
+   "školní budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "3070e474"
+  ],
+  "adresa": "Moskevská 1117",
+  "plocha_m2": 309,
+  "vyska_m": 31.1,
+  "fasady_px": 1888,
+  "fasady_podil": 0.11,
+  "strecha_px": 3972,
+  "strecha_podil": 1.03,
+  "celkem_px": 5860,
+  "poradi": 154,
+  "vybrano": true,
+  "slug": "zakladni-skola-2"
  },
  {
   "wikidata": "Q31518154",
@@ -4494,80 +4641,48 @@
   "adresa": "Zámecký vrch 390",
   "plocha_m2": 329,
   "vyska_m": 22.8,
-  "fasady_px": 1932,
+  "fasady_px": 1888,
   "fasady_podil": 0.2,
-  "strecha_px": 2872,
-  "strecha_podil": 0.7,
-  "celkem_px": 4804,
-  "poradi": 150,
-  "vybrano": false,
+  "strecha_px": 2092,
+  "strecha_podil": 0.51,
+  "celkem_px": 3980,
+  "poradi": 155,
+  "vybrano": true,
   "slug": "lazensky-dum-split"
  },
  {
-  "wikidata": "Q31514528",
-  "nazev": "dům Romance",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "37404/4-4538",
-  "lat": 50.223395623,
-  "lon": 12.8824015586,
-  "foto": "Karlsbad, Hotel Romance IMG 6369.JPG",
-  "commons": "Hotel Romance Puškin",
-  "cswiki": "Dům Romance",
+  "wikidata": "Q31514465",
+  "nazev": "kostel svatého Ondřeje s Mozartovými sady",
+  "popis": "kostel v Karlových Varech",
+  "uskp": "37382/4-871",
+  "lat": 50.227404,
+  "lon": 12.881767,
+  "foto": "Karlovy Vary kostel svatého Ondřeje (1).jpg",
+  "commons": "Church of Saint Andrew (Karlovy Vary)",
+  "cswiki": "Kostel svatého Ondřeje (Karlovy Vary)",
   "typ": [
-   "lázeňský dům"
+   "kostel",
+   "kaple"
   ],
   "druh": "památka",
   "ctverec": [
    1,
-   0
+   1
   ],
   "oids": [
-   "a767e425"
+   "d577c715"
   ],
-  "adresa": null,
-  "plocha_m2": 676,
-  "vyska_m": 18.1,
-  "fasady_px": 1920,
-  "fasady_podil": 0.11,
-  "strecha_px": 5232,
-  "strecha_podil": 0.62,
-  "celkem_px": 7152,
-  "poradi": 151,
-  "vybrano": false,
-  "slug": "dum-romance"
- },
- {
-  "wikidata": "Q27865889",
-  "nazev": "Goethova vyhlídka",
-  "popis": "vyhlídka/ulice v Karlových Varech",
-  "uskp": "15403/4-4131",
-  "lat": 50.2240347,
-  "lon": 12.9033361,
-  "foto": "Goethovarozhledna4.jpg",
-  "commons": "Goethova vyhlídka",
-  "cswiki": "Goethova vyhlídka",
-  "typ": [
-   "rozhledna"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "63e86bac"
-  ],
-  "adresa": "Goethova vyhlídka 244",
-  "plocha_m2": 268,
-  "vyska_m": 3.5,
-  "fasady_px": 1748,
-  "fasady_podil": 0.91,
-  "strecha_px": 3480,
-  "strecha_podil": 1.04,
-  "celkem_px": 5228,
-  "poradi": 152,
-  "vybrano": false,
-  "slug": "goethova-vyhlidka"
+  "adresa": "Ondřejská 2",
+  "plocha_m2": 151,
+  "vyska_m": 18.8,
+  "fasady_px": 1704,
+  "fasady_podil": 0.22,
+  "strecha_px": 1884,
+  "strecha_podil": 1.0,
+  "celkem_px": 3588,
+  "poradi": 156,
+  "vybrano": true,
+  "slug": "kostel-svateho-ondreje-s-mozarto"
  },
  {
   "wikidata": "Q37340527",
@@ -4595,72 +4710,12 @@
   "vyska_m": 18.7,
   "fasady_px": 1660,
   "fasady_podil": 0.35,
-  "strecha_px": 1412,
-  "strecha_podil": 1.02,
-  "celkem_px": 3072,
-  "poradi": 153,
-  "vybrano": false,
+  "strecha_px": 1428,
+  "strecha_podil": 1.03,
+  "celkem_px": 3088,
+  "poradi": 157,
+  "vybrano": true,
   "slug": "stara-prazska-silnice"
- },
- {
-  "wikidata": "Q31518002",
-  "nazev": "dům Zawojski",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "17153/4-4123",
-  "lat": 50.2236155288,
-  "lon": 12.8837885319,
-  "foto": "Karlovy Vary lázeňský dům Zawojski květen 2022.jpg",
-  "commons": "Hotel Felix Zawojski",
-  "cswiki": "Dům Felix Zawojski",
-  "typ": [
-   "lázeňský dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "0a5fbe0b"
-  ],
-  "adresa": "Tržiště 27",
-  "plocha_m2": 129,
-  "vyska_m": 16.8,
-  "fasady_px": 1604,
-  "fasady_podil": 0.29,
-  "strecha_px": 1252,
-  "strecha_podil": 0.77,
-  "celkem_px": 2856,
-  "poradi": 154,
-  "vybrano": false,
-  "slug": "dum-zawojski"
- },
- {
-  "nazev": "Apartments Victoria",
-  "druh": "pojmenovaná budova",
-  "lat": 50.230428,
-  "lon": 12.870665,
-  "typ": [
-   "obytný dům"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "8201778f"
-  ],
-  "adresa": "Jugoslávská 1272",
-  "plocha_m2": 211,
-  "vyska_m": 24.9,
-  "fasady_px": 1588,
-  "fasady_podil": 0.15,
-  "strecha_px": 2592,
-  "strecha_podil": 0.98,
-  "celkem_px": 4180,
-  "poradi": 155,
-  "vybrano": false,
-  "slug": "apartments-victoria"
  },
  {
   "nazev": "F1rst Carwash",
@@ -4685,42 +4740,9 @@
   "strecha_px": 3352,
   "strecha_podil": 1.07,
   "celkem_px": 4872,
-  "poradi": 156,
+  "poradi": 158,
   "vybrano": false,
   "slug": "f1rst-carwash"
- },
- {
-  "wikidata": "Q31516980",
-  "nazev": "dům Olympie",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "27713/4-4560",
-  "lat": 50.2217160418,
-  "lon": 12.8831598271,
-  "foto": "Karlovy Vary Divadelní náměstí 43-5 Olympia.jpg",
-  "commons": "Olympia (Karlovy Vary)",
-  "cswiki": "Dům Olympie",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "1c0a76bd"
-  ],
-  "adresa": "Divadelní náměstí 247",
-  "plocha_m2": 164,
-  "vyska_m": 8.4,
-  "fasady_px": 1460,
-  "fasady_podil": 0.38,
-  "strecha_px": 1412,
-  "strecha_podil": 0.69,
-  "celkem_px": 2872,
-  "poradi": 157,
-  "vybrano": false,
-  "slug": "dum-olympie"
  },
  {
   "wikidata": "Q37340803",
@@ -4751,257 +4773,42 @@
   "strecha_px": 1016,
   "strecha_podil": 1.13,
   "celkem_px": 2464,
-  "poradi": 158,
-  "vybrano": false,
+  "poradi": 159,
+  "vybrano": true,
   "slug": "postovni-dvur"
  },
  {
-  "wikidata": "Q31514465",
-  "nazev": "kostel svatého Ondřeje s Mozartovými sady",
-  "popis": "kostel v Karlových Varech",
-  "uskp": "37382/4-871",
-  "lat": 50.227404,
-  "lon": 12.881767,
-  "foto": "Karlovy Vary kostel svatého Ondřeje (1).jpg",
-  "commons": "Church of Saint Andrew (Karlovy Vary)",
-  "cswiki": "Kostel svatého Ondřeje (Karlovy Vary)",
+  "wikidata": "Q31516980",
+  "nazev": "dům Olympie",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "27713/4-4560",
+  "lat": 50.2217160418,
+  "lon": 12.8831598271,
+  "foto": "Karlovy Vary Divadelní náměstí 43-5 Olympia.jpg",
+  "commons": "Olympia (Karlovy Vary)",
+  "cswiki": "Dům Olympie",
   "typ": [
-   "kostel",
-   "kaple"
+   "budova"
   ],
   "druh": "památka",
   "ctverec": [
    1,
-   1
-  ],
-  "oids": [
-   "d577c715"
-  ],
-  "adresa": "Ondřejská 2",
-  "plocha_m2": 151,
-  "vyska_m": 8.8,
-  "fasady_px": 1356,
-  "fasady_podil": 0.38,
-  "strecha_px": 1988,
-  "strecha_podil": 1.05,
-  "celkem_px": 3344,
-  "poradi": 159,
-  "vybrano": false,
-  "slug": "kostel-svateho-ondreje-s-mozarto"
- },
- {
-  "nazev": "vila Čapek",
-  "druh": "pojmenovaná budova",
-  "lat": 50.222547,
-  "lon": 12.870228,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
    0
   ],
   "oids": [
-   "0014ed62"
+   "1c0a76bd"
   ],
-  "adresa": "Křižíkova 1336",
-  "plocha_m2": 203,
-  "vyska_m": 9.2,
-  "fasady_px": 1328,
-  "fasady_podil": 0.44,
-  "strecha_px": 2584,
-  "strecha_podil": 1.02,
-  "celkem_px": 3912,
+  "adresa": "Divadelní náměstí 247",
+  "plocha_m2": 164,
+  "vyska_m": 8.4,
+  "fasady_px": 1412,
+  "fasady_podil": 0.37,
+  "strecha_px": 600,
+  "strecha_podil": 0.29,
+  "celkem_px": 2012,
   "poradi": 160,
-  "vybrano": false,
-  "slug": "vila-capek"
- },
- {
-  "wikidata": "Q31517338",
-  "nazev": "lázeňský dům Elefant",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "46198/4-4553",
-  "lat": 50.2217953842,
-  "lon": 12.88108197,
-  "foto": "Karlovy Vary 052.jpg",
-  "commons": "Elefant House (Karlovy Vary)",
-  "cswiki": "Dům Elefant",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "21ed75f7"
-  ],
-  "adresa": "Stará Louka 345",
-  "plocha_m2": 108,
-  "vyska_m": 22.7,
-  "fasady_px": 968,
-  "fasady_podil": 0.15,
-  "strecha_px": 1436,
-  "strecha_podil": 1.06,
-  "celkem_px": 2404,
-  "poradi": 161,
-  "vybrano": false,
-  "slug": "lazensky-dum-elefant"
- },
- {
-  "wikidata": "Q31518356",
-  "nazev": "lázeňský dům Tři jehňátka",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "13264/4-4549",
-  "lat": 50.2231226524,
-  "lon": 12.8825351868,
-  "foto": "Lázeňský dům Tři jehňátka.jpg",
-  "commons": "Orange Tree House (Karlovy Vary)",
-  "cswiki": "Dům Pomerančovník",
-  "typ": [
-   "budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "969b7046"
-  ],
-  "adresa": "Tržiště 382",
-  "plocha_m2": 151,
-  "vyska_m": 18.4,
-  "fasady_px": 928,
-  "fasady_podil": 0.15,
-  "strecha_px": 1336,
-  "strecha_podil": 0.71,
-  "celkem_px": 2264,
-  "poradi": 162,
-  "vybrano": false,
-  "slug": "lazensky-dum-tri-jehnatka"
- },
- {
-  "nazev": "Sadová kolonáda",
-  "druh": "pojmenovaná budova",
-  "lat": 50.227282,
-  "lon": 12.878983,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "718a4f76"
-  ],
-  "adresa": null,
-  "plocha_m2": 300,
-  "vyska_m": 7.3,
-  "fasady_px": 912,
-  "fasady_podil": 0.39,
-  "strecha_px": 3836,
-  "strecha_podil": 1.02,
-  "celkem_px": 4748,
-  "poradi": 163,
-  "vybrano": false,
-  "slug": "sadova-kolonada"
- },
- {
-  "nazev": "Hotel Adria",
-  "druh": "pojmenovaná budova",
-  "lat": 50.229588,
-  "lon": 12.865108,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "8abd8932"
-  ],
-  "adresa": "Západní 1128",
-  "plocha_m2": 418,
-  "vyska_m": 18.3,
-  "fasady_px": 896,
-  "fasady_podil": 0.1,
-  "strecha_px": 3852,
-  "strecha_podil": 0.74,
-  "celkem_px": 4748,
-  "poradi": 164,
-  "vybrano": false,
-  "slug": "hotel-adria"
- },
- {
-  "wikidata": "Q111036481",
-  "nazev": "Dům Zlatý jelen",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "106858",
-  "lat": 50.222430555555555,
-  "lon": 12.881536111111112,
-  "foto": "Karlovy Vary dům Zlatý jelen (02).jpg",
-  "commons": "Golden Deer (House, Karlovy Vary)",
-  "cswiki": "Dům Zlatý jelen",
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "4e286cfc"
-  ],
-  "adresa": "Luční vrch 358",
-  "plocha_m2": 56,
-  "vyska_m": 10.3,
-  "fasady_px": 880,
-  "fasady_podil": 0.47,
-  "strecha_px": 400,
-  "strecha_podil": 0.57,
-  "celkem_px": 1280,
-  "poradi": 165,
-  "vybrano": false,
-  "slug": "dum-zlaty-jelen"
- },
- {
-  "wikidata": "Q61918832",
-  "nazev": "lázeňský dům Bílý lev",
-  "popis": "zaniklá stavba v Karlových Varech",
-  "uskp": "53057/4-882",
-  "lat": 50.2227878,
-  "lon": 12.8828831,
-  "foto": "Karlovy Vary - stánek U Bílého lva v ul. Tržiště na místě zbořeného lázeňského domu Bílý lev (pův. čp. 36).jpg",
-  "commons": null,
-  "cswiki": null,
-  "typ": [
-   "lázeňský dům",
-   "zaniklá stavba"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   0
-  ],
-  "oids": [
-   "56c6d4f1"
-  ],
-  "adresa": null,
-  "plocha_m2": 194,
-  "vyska_m": 8.5,
-  "fasady_px": 808,
-  "fasady_podil": 0.38,
-  "strecha_px": 1208,
-  "strecha_podil": 0.5,
-  "celkem_px": 2016,
-  "poradi": 166,
-  "vybrano": false,
-  "slug": "lazensky-dum-bily-lev"
+  "vybrano": true,
+  "slug": "dum-olympie"
  },
  {
   "wikidata": "Q31518629",
@@ -5026,14 +4833,14 @@
   ],
   "adresa": "Nová louka 578",
   "plocha_m2": 514,
-  "vyska_m": 20.0,
-  "fasady_px": 688,
-  "fasady_podil": 0.08,
-  "strecha_px": 6080,
+  "vyska_m": 20.5,
+  "fasady_px": 1380,
+  "fasady_podil": 0.14,
+  "strecha_px": 6076,
   "strecha_podil": 0.95,
-  "celkem_px": 6768,
-  "poradi": 167,
-  "vybrano": false,
+  "celkem_px": 7456,
+  "poradi": 161,
+  "vybrano": true,
   "slug": "dum-cp-578-muzeum"
  },
  {
@@ -5060,15 +4867,82 @@
   ],
   "adresa": "Nová louka 578",
   "plocha_m2": 514,
-  "vyska_m": 20.0,
-  "fasady_px": 688,
-  "fasady_podil": 0.08,
-  "strecha_px": 6080,
+  "vyska_m": 20.5,
+  "fasady_px": 1380,
+  "fasady_podil": 0.14,
+  "strecha_px": 6076,
   "strecha_podil": 0.95,
-  "celkem_px": 6768,
-  "poradi": 168,
-  "vybrano": false,
+  "celkem_px": 7456,
+  "poradi": 162,
+  "vybrano": true,
   "slug": "dum-jiskra"
+ },
+ {
+  "wikidata": "Q111036481",
+  "nazev": "Dům Zlatý jelen",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "106858",
+  "lat": 50.222430555555555,
+  "lon": 12.881536111111112,
+  "foto": "Karlovy Vary dům Zlatý jelen (02).jpg",
+  "commons": "Golden Deer (House, Karlovy Vary)",
+  "cswiki": "Dům Zlatý jelen",
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "4e286cfc"
+  ],
+  "adresa": "Luční vrch 358",
+  "plocha_m2": 56,
+  "vyska_m": 15.3,
+  "fasady_px": 1320,
+  "fasady_podil": 0.47,
+  "strecha_px": 424,
+  "strecha_podil": 0.61,
+  "celkem_px": 1744,
+  "poradi": 163,
+  "vybrano": true,
+  "slug": "dum-zlaty-jelen"
+ },
+ {
+  "wikidata": "Q61918832",
+  "nazev": "lázeňský dům Bílý lev",
+  "popis": "zaniklá stavba v Karlových Varech",
+  "uskp": "53057/4-882",
+  "lat": 50.2227878,
+  "lon": 12.8828831,
+  "foto": "Karlovy Vary - stánek U Bílého lva v ul. Tržiště na místě zbořeného lázeňského domu Bílý lev (pův. čp. 36).jpg",
+  "commons": null,
+  "cswiki": null,
+  "typ": [
+   "lázeňský dům",
+   "zaniklá stavba"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "56c6d4f1"
+  ],
+  "adresa": null,
+  "plocha_m2": 194,
+  "vyska_m": 9.0,
+  "fasady_px": 688,
+  "fasady_podil": 0.22,
+  "strecha_px": 1268,
+  "strecha_podil": 0.52,
+  "celkem_px": 1956,
+  "poradi": 164,
+  "vybrano": true,
+  "slug": "lazensky-dum-bily-lev"
  },
  {
   "nazev": "Stop Cafe",
@@ -5093,20 +4967,20 @@
   "strecha_px": 4132,
   "strecha_podil": 0.97,
   "celkem_px": 4768,
-  "poradi": 169,
+  "poradi": 165,
   "vybrano": false,
   "slug": "stop-cafe"
  },
  {
-  "wikidata": "Q31517048",
-  "nazev": "lázeňský dům Horník",
-  "popis": "dům v Karlových Varech",
-  "uskp": "25932/4-4142",
-  "lat": 50.218926371,
-  "lon": 12.8825136423,
-  "foto": "LD Hornik.jpg",
-  "commons": null,
-  "cswiki": null,
+  "wikidata": "Q31516843",
+  "nazev": "lázeňský dům Quisisana",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "18222/4-4135",
+  "lat": 50.2199286,
+  "lon": 12.8795739,
+  "foto": "Karlovy Vary, Quissisana.jpg",
+  "commons": "Hotel Quisisana Palace",
+  "cswiki": "Quisisana Palace",
   "typ": [
    "budova"
   ],
@@ -5116,19 +4990,46 @@
    0
   ],
   "oids": [
-   "77259df0"
+   "b91b9543"
   ],
-  "adresa": null,
-  "plocha_m2": 49,
-  "vyska_m": 15.8,
-  "fasady_px": 412,
-  "fasady_podil": 0.14,
-  "strecha_px": 204,
-  "strecha_podil": 0.33,
-  "celkem_px": 616,
-  "poradi": 170,
+  "adresa": "Mariánskolázeňská 298",
+  "plocha_m2": 374,
+  "vyska_m": 31.7,
+  "fasady_px": 628,
+  "fasady_podil": 0.03,
+  "strecha_px": 4052,
+  "strecha_podil": 0.87,
+  "celkem_px": 4680,
+  "poradi": 166,
+  "vybrano": true,
+  "slug": "lazensky-dum-quisisana"
+ },
+ {
+  "nazev": "Apartments Victoria",
+  "druh": "pojmenovaná budova",
+  "lat": 50.230428,
+  "lon": 12.870665,
+  "typ": [
+   "obytný dům"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "8201778f"
+  ],
+  "adresa": "Jugoslávská 1272",
+  "plocha_m2": 211,
+  "vyska_m": 24.9,
+  "fasady_px": 576,
+  "fasady_podil": 0.06,
+  "strecha_px": 2592,
+  "strecha_podil": 0.98,
+  "celkem_px": 3168,
+  "poradi": 167,
   "vybrano": false,
-  "slug": "lazensky-dum-hornik"
+  "slug": "apartments-victoria"
  },
  {
   "wikidata": "Q31516307",
@@ -5154,14 +5055,47 @@
   "adresa": "Husovo náměstí 270",
   "plocha_m2": 695,
   "vyska_m": 10.6,
-  "fasady_px": 408,
-  "fasady_podil": 0.07,
-  "strecha_px": 5868,
-  "strecha_podil": 0.68,
-  "celkem_px": 6276,
-  "poradi": 171,
-  "vybrano": false,
+  "fasady_px": 364,
+  "fasady_podil": 0.06,
+  "strecha_px": 5992,
+  "strecha_podil": 0.69,
+  "celkem_px": 6356,
+  "poradi": 168,
+  "vybrano": true,
   "slug": "dum-mesto-olomouc"
+ },
+ {
+  "wikidata": "Q31517338",
+  "nazev": "lázeňský dům Elefant",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "46198/4-4553",
+  "lat": 50.2217953842,
+  "lon": 12.88108197,
+  "foto": "Karlovy Vary 052.jpg",
+  "commons": "Elefant House (Karlovy Vary)",
+  "cswiki": "Dům Elefant",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "21ed75f7"
+  ],
+  "adresa": "Stará Louka 345",
+  "plocha_m2": 108,
+  "vyska_m": 22.7,
+  "fasady_px": 180,
+  "fasady_podil": 0.03,
+  "strecha_px": 24,
+  "strecha_podil": 0.02,
+  "celkem_px": 204,
+  "poradi": 169,
+  "vybrano": true,
+  "slug": "lazensky-dum-elefant"
  },
  {
   "wikidata": "Q31515963",
@@ -5187,60 +5121,27 @@
   "adresa": "Tržiště 380",
   "plocha_m2": 363,
   "vyska_m": 23.6,
-  "fasady_px": 260,
+  "fasady_px": 128,
   "fasady_podil": 0.01,
-  "strecha_px": 2440,
-  "strecha_podil": 0.54,
-  "celkem_px": 2700,
-  "poradi": 172,
-  "vybrano": false,
+  "strecha_px": 1464,
+  "strecha_podil": 0.32,
+  "celkem_px": 1592,
+  "poradi": 170,
+  "vybrano": true,
   "slug": "lazensky-dum-continental"
  },
  {
-  "wikidata": "Q31515495",
-  "nazev": "Základní škola",
-  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
-  "uskp": "10848/4-5038",
-  "lat": 50.22813,
-  "lon": 12.86477,
-  "foto": "Moskevská street, elementary school, Karlovy Vary.jpg",
-  "commons": "Základní škola Karlovy Vary - Moskevská",
-  "cswiki": "Základní škola Dukelských hrdinů (Karlovy Vary)",
+  "wikidata": "Q31517568",
+  "nazev": "Kostel svatých Petra a Pavla",
+  "popis": "protestantský kostel v Karlových Varech",
+  "uskp": "89006/4-4989",
+  "lat": 50.2184449646,
+  "lon": 12.8830821558,
+  "foto": "Kirche (Karlsbad).JPG",
+  "commons": "Protestant church of Saints Peter and Paul in Karlovy Vary",
+  "cswiki": "Kostel svatého Petra a Pavla (Karlovy Vary)",
   "typ": [
-   "školní budova"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "3070e474"
-  ],
-  "adresa": "Moskevská 1117",
-  "plocha_m2": 309,
-  "vyska_m": 17.8,
-  "fasady_px": 0,
-  "fasady_podil": 0.0,
-  "strecha_px": 128,
-  "strecha_podil": 0.03,
-  "celkem_px": 128,
-  "poradi": 173,
-  "vybrano": false,
-  "slug": "zakladni-skola-2"
- },
- {
-  "wikidata": "Q10937617",
-  "nazev": "Zámecká věž",
-  "popis": "Přestavěný hrad v Karlových Varech",
-  "uskp": "15836/4-868",
-  "lat": 50.2237,
-  "lon": 12.8832,
-  "foto": "Tržní kolonáda a Zámecká věž.jpg",
-  "commons": "Zámecká věž (Karlovy Vary)",
-  "cswiki": "Zámecká věž",
-  "typ": [
-   "hrad"
+   "kostel"
   ],
   "druh": "památka",
   "ctverec": [
@@ -5248,19 +5149,52 @@
    0
   ],
   "oids": [
-   "cc0168cd"
+   "162ebfe3"
   ],
-  "adresa": "Zámecký vrch 431",
-  "plocha_m2": 100,
-  "vyska_m": 10.5,
-  "fasady_px": 0,
+  "adresa": "Mariánskolázeňská 698",
+  "plocha_m2": 485,
+  "vyska_m": 21.4,
+  "fasady_px": 112,
+  "fasady_podil": 0.01,
+  "strecha_px": 5140,
+  "strecha_podil": 0.85,
+  "celkem_px": 5252,
+  "poradi": 171,
+  "vybrano": true,
+  "slug": "kostel-svatych-petra-a-pavla"
+ },
+ {
+  "wikidata": "Q31516650",
+  "nazev": "lázeňský dům Kladno",
+  "popis": "dům v Karlových Varech",
+  "uskp": "19987/4-4555",
+  "lat": 50.2226977597,
+  "lon": 12.8821896028,
+  "foto": "LD Kladno.jpg",
+  "commons": "Börse House (Karlovy Vary)",
+  "cswiki": "Dům Bursa",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "d5cb96c6"
+  ],
+  "adresa": "Tržiště 377",
+  "plocha_m2": 347,
+  "vyska_m": 24.1,
+  "fasady_px": 52,
   "fasady_podil": 0.0,
-  "strecha_px": 48,
-  "strecha_podil": 0.04,
-  "celkem_px": 48,
-  "poradi": 174,
-  "vybrano": false,
-  "slug": "zamecka-vez"
+  "strecha_px": 1880,
+  "strecha_podil": 0.43,
+  "celkem_px": 1932,
+  "poradi": 172,
+  "vybrano": true,
+  "slug": "lazensky-dum-kladno"
  },
  {
   "wikidata": "Q121242363",
@@ -5285,15 +5219,114 @@
   ],
   "adresa": "Zámecký vrch 463",
   "plocha_m2": 261,
-  "vyska_m": 14.7,
+  "vyska_m": 16.8,
+  "fasady_px": 12,
+  "fasady_podil": 0.0,
+  "strecha_px": 1908,
+  "strecha_podil": 0.59,
+  "celkem_px": 1920,
+  "poradi": 173,
+  "vybrano": true,
+  "slug": "dum-kral-anglicky"
+ },
+ {
+  "wikidata": "Q31514860",
+  "nazev": "dům Mickiewicz",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "35026/4-4132",
+  "lat": 50.220845119,
+  "lon": 12.880813997,
+  "foto": "Lázeňský dům Mickiewicz.jpg",
+  "commons": "Mickiewicz House (Karlovy Vary)",
+  "cswiki": "Dům Mickiewicz",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "4bf74ae5"
+  ],
+  "adresa": "Nová louka 285",
+  "plocha_m2": 188,
+  "vyska_m": 18.8,
   "fasady_px": 0,
   "fasady_podil": 0.0,
-  "strecha_px": 560,
-  "strecha_podil": 0.17,
-  "celkem_px": 560,
+  "strecha_px": 156,
+  "strecha_podil": 0.07,
+  "celkem_px": 156,
+  "poradi": 174,
+  "vybrano": true,
+  "slug": "dum-mickiewicz"
+ },
+ {
+  "wikidata": "Q31517048",
+  "nazev": "lázeňský dům Horník",
+  "popis": "dům v Karlových Varech",
+  "uskp": "25932/4-4142",
+  "lat": 50.218926371,
+  "lon": 12.8825136423,
+  "foto": "LD Hornik.jpg",
+  "commons": null,
+  "cswiki": null,
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "77259df0"
+  ],
+  "adresa": null,
+  "plocha_m2": 49,
+  "vyska_m": 15.8,
+  "fasady_px": 0,
+  "fasady_podil": 0.0,
+  "strecha_px": 0,
+  "strecha_podil": 0.0,
+  "celkem_px": 0,
   "poradi": 175,
-  "vybrano": false,
-  "slug": "dum-kral-anglicky"
+  "vybrano": true,
+  "slug": "lazensky-dum-hornik"
+ },
+ {
+  "wikidata": "Q31518356",
+  "nazev": "lázeňský dům Tři jehňátka",
+  "popis": "kulturní památka České republiky na území obce Karlovy Vary",
+  "uskp": "13264/4-4549",
+  "lat": 50.2231226524,
+  "lon": 12.8825351868,
+  "foto": "Lázeňský dům Tři jehňátka.jpg",
+  "commons": "Orange Tree House (Karlovy Vary)",
+  "cswiki": "Dům Pomerančovník",
+  "typ": [
+   "budova"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   0
+  ],
+  "oids": [
+   "969b7046"
+  ],
+  "adresa": "Tržiště 382",
+  "plocha_m2": 151,
+  "vyska_m": 18.4,
+  "fasady_px": 0,
+  "fasady_podil": 0.0,
+  "strecha_px": 812,
+  "strecha_podil": 0.43,
+  "celkem_px": 812,
+  "poradi": 176,
+  "vybrano": true,
+  "slug": "lazensky-dum-tri-jehnatka"
  },
  {
   "wikidata": "Q31515796",
@@ -5322,7 +5355,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 176,
+  "poradi": 177,
   "vybrano": false,
   "slug": "alzbetiny-lazne"
  },
@@ -5353,8 +5386,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 177,
-  "vybrano": false,
+  "poradi": 178,
+  "vybrano": true,
   "slug": "busta-adama-mickiewicze"
  },
  {
@@ -5386,8 +5419,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 178,
-  "vybrano": false,
+  "poradi": 179,
+  "vybrano": true,
   "slug": "busta-j-w-goetha"
  },
  {
@@ -5417,8 +5450,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 179,
-  "vybrano": false,
+  "poradi": 180,
+  "vybrano": true,
   "slug": "busta-cara-petra-velikeho"
  },
  {
@@ -5448,7 +5481,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 180,
+  "poradi": 181,
   "vybrano": false,
   "slug": "chebsky-most"
  },
@@ -5479,8 +5512,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 181,
-  "vybrano": false,
+  "poradi": 182,
+  "vybrano": true,
   "slug": "chramek-knezny-kuronske-dorotein"
  },
  {
@@ -5511,7 +5544,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 182,
+  "poradi": 183,
   "vybrano": false,
   "slug": "doubi"
  },
@@ -5542,7 +5575,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 183,
+  "poradi": 184,
   "vybrano": false,
   "slug": "dum-cp-308"
  },
@@ -5573,8 +5606,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 184,
-  "vybrano": false,
+  "poradi": 185,
+  "vybrano": true,
   "slug": "findlateruv-altan"
  },
  {
@@ -5604,7 +5637,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 185,
+  "poradi": 186,
   "vybrano": false,
   "slug": "hradiste"
  },
@@ -5635,8 +5668,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 186,
-  "vybrano": false,
+  "poradi": 187,
+  "vybrano": true,
   "slug": "kaple-ecce-homo"
  },
  {
@@ -5666,7 +5699,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 187,
+  "poradi": 188,
   "vybrano": false,
   "slug": "labitzkeho-lavka"
  },
@@ -5697,7 +5730,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 188,
+  "poradi": 189,
   "vybrano": false,
   "slug": "mestska-pamatkova-zona-karlovy-v"
  },
@@ -5729,8 +5762,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 189,
-  "vybrano": false,
+  "poradi": 190,
+  "vybrano": true,
   "slug": "pamatnik-friedricha-schillera"
  },
  {
@@ -5760,8 +5793,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 190,
-  "vybrano": false,
+  "poradi": 191,
+  "vybrano": true,
   "slug": "pomnik-bedricha-smetany"
  },
  {
@@ -5792,8 +5825,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 191,
-  "vybrano": false,
+  "poradi": 192,
+  "vybrano": true,
   "slug": "pomnik-ludwiga-van-beethovena"
  },
  {
@@ -5823,9 +5856,9 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 192,
-  "vybrano": false,
-  "slug": "sadova-kolonada-2"
+  "poradi": 193,
+  "vybrano": true,
+  "slug": "sadova-kolonada"
  },
  {
   "wikidata": "Q37340614",
@@ -5856,8 +5889,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 193,
-  "vybrano": false,
+  "poradi": 194,
+  "vybrano": true,
   "slug": "sloup-se-sousosim-nejsvetejsi-tr"
  },
  {
@@ -5887,8 +5920,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 194,
-  "vybrano": false,
+  "poradi": 195,
+  "vybrano": true,
   "slug": "smirci-kriz"
  },
  {
@@ -5918,8 +5951,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 195,
-  "vybrano": false,
+  "poradi": 196,
+  "vybrano": true,
   "slug": "smirci-kriz-2"
  },
  {
@@ -5949,8 +5982,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 196,
-  "vybrano": false,
+  "poradi": 197,
+  "vybrano": true,
   "slug": "socha-hygie"
  },
  {
@@ -5980,8 +6013,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 197,
-  "vybrano": false,
+  "poradi": 198,
+  "vybrano": true,
   "slug": "socha-karla-iv"
  },
  {
@@ -6011,8 +6044,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 198,
-  "vybrano": false,
+  "poradi": 199,
+  "vybrano": true,
   "slug": "socha-karla-iv-2"
  },
  {
@@ -6042,8 +6075,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 199,
-  "vybrano": false,
+  "poradi": 200,
+  "vybrano": true,
   "slug": "socha-svateho-jana-nepomuckeho"
  },
  {
@@ -6073,8 +6106,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 200,
-  "vybrano": false,
+  "poradi": 201,
+  "vybrano": true,
   "slug": "socha-svateho-jana-nepomuckeho-2"
  },
  {
@@ -6104,8 +6137,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 201,
-  "vybrano": false,
+  "poradi": 202,
+  "vybrano": true,
   "slug": "vyhlidka-karla-iv-rozhledna"
  },
  {
@@ -6135,8 +6168,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 202,
-  "vybrano": false,
+  "poradi": 203,
+  "vybrano": true,
   "slug": "zamecka-kolonada"
  },
  {
@@ -6166,8 +6199,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 203,
-  "vybrano": false,
+  "poradi": 204,
+  "vybrano": true,
   "slug": "alegoricka-socha-mesice-ledna"
  },
  {
@@ -6197,8 +6230,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 204,
-  "vybrano": false,
+  "poradi": 205,
+  "vybrano": true,
   "slug": "alegoricka-socha-mesice-zari"
  },
  {
@@ -6228,7 +6261,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 205,
+  "poradi": 206,
   "vybrano": false,
   "slug": "dum-u-zlateho-klice-muzeum"
  },
@@ -6259,7 +6292,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 206,
+  "poradi": 207,
   "vybrano": false,
   "slug": "dum-cp-19"
  },
@@ -6290,8 +6323,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 207,
-  "vybrano": false,
+  "poradi": 208,
+  "vybrano": true,
   "slug": "kaple-ecce-homo-2"
  },
  {
@@ -6322,8 +6355,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 208,
-  "vybrano": false,
+  "poradi": 209,
+  "vybrano": true,
   "slug": "kaple-svate-anny"
  },
  {
@@ -6355,8 +6388,8 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 209,
-  "vybrano": false,
+  "poradi": 210,
+  "vybrano": true,
   "slug": "kostel-svateho-linharta"
  },
  {
@@ -6386,7 +6419,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 210,
+  "poradi": 211,
   "vybrano": false,
   "slug": "lazensky-dum-alser"
  },
@@ -6417,7 +6450,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 211,
+  "poradi": 212,
   "vybrano": false,
   "slug": "lazensky-dum-labitzky"
  },
@@ -6448,7 +6481,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 212,
+  "poradi": 213,
   "vybrano": false,
   "slug": "socha-panny-marie-neposkvrneneho"
  },
@@ -6479,7 +6512,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 213,
+  "poradi": 214,
   "vybrano": false,
   "slug": "socha-svateho-bernarda-z-clairva"
  }
