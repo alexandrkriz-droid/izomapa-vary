@@ -1,0 +1,114 @@
+{
+ "nazev": "kostel Panny Marie Těšitelky",
+ "skupina": "26. várka: sever (Sedlec, Dalovice)",
+ "druh": "památka",
+ "wikidata": "Q37171125",
+ "uskp": "51950/4-5272",
+ "lat": 50.245894166667,
+ "lon": 12.896725833333,
+ "foto": "Dalovice (okres Karlovy Vary) - kostel Panny Marie Utěšitelky, 2026-05, obr01.jpg",
+ "commons": "Virgin Mary Consoling church in Dalovice",
+ "wp": "Kostel Panny Marie Utěšitelky (Dalovice)",
+ "text": "kostel v Dalovicích",
+ "typ": [
+  "kostel"
+ ],
+ "oids": [
+  "1abb202f"
+ ],
+ "ctverec": [
+  1,
+  2
+ ],
+ "bod": [
+  2480.85,
+  3504.55
+ ],
+ "budovy": [
+  {
+   "oid": "1abb202f-7bed-4760-a89a-8845d2a917ca",
+   "ring": [
+    [
+     2488.79,
+     3495.86
+    ],
+    [
+     2488.99,
+     3497.83
+    ],
+    [
+     2485.92,
+     3501.52
+    ],
+    [
+     2487.98,
+     3503.23
+    ],
+    [
+     2477.4,
+     3515.93
+    ],
+    [
+     2474.73,
+     3513.73
+    ],
+    [
+     2470.15,
+     3519.17
+    ],
+    [
+     2464.99,
+     3514.86
+    ],
+    [
+     2470.09,
+     3508.8
+    ],
+    [
+     2467.66,
+     3506.79
+    ],
+    [
+     2469.55,
+     3504.38
+    ],
+    [
+     2469.97,
+     3504.72
+    ],
+    [
+     2478.0,
+     3495.22
+    ],
+    [
+     2476.65,
+     3494.08
+    ],
+    [
+     2480.0,
+     3490.12
+    ],
+    [
+     2484.78,
+     3494.22
+    ],
+    [
+     2487.28,
+     3494.58
+    ]
+   ],
+   "base": 29.16,
+   "top": 38.94,
+   "addr": null,
+   "name": "Kostel Panny Marie Utěšitelky"
+  }
+ ],
+ "ram": {
+  "x": 2476.8,
+  "y": 3505.28,
+  "a": -0.8762,
+  "L": 29.86,
+  "W": 14.56
+ },
+ "z": 29.76
+}
