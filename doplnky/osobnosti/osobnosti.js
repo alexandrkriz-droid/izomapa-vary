@@ -92,7 +92,7 @@
           chuze = { o, cil: 0, d: 0, stav: 'stoji', navstiveno: new Set([0]) };
           const [x, y] = o.zast[0].img; api.panTo(x, y, ZOOM, true);
           kartaZastaveni(o, 0);
-        } else if (co === 'dal' && chuze) {
+        } else if (co === 'dal' && chuze && chuze.stav === 'stoji' && chuze.cil < chuze.o.zast.length - 1) {   // dvojklik nepřeskočí zastavení
           chuze.cil++; chuze.stav = 'jde';
           $('card').hidden = true;
         } else if (co === 'konec') {

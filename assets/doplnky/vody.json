@@ -1,0 +1,8 @@
+{
+ "_pozn": "Názvy vod z dat mapy (Overture water, OSM – ODbL). min_m2 = nejmenší plocha s názvem, min_tok_m = nejkratší úsek toku s názvem.",
+ "enabled": true,
+ "min_m2": 300,
+ "min_tok_m": 250,
+ "reky": ["Ohře", "Teplá", "Rolava"],
+ "vynechat": ["Termální bazén"]
+}

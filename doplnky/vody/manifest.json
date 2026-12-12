@@ -1,0 +1,8 @@
+{
+  "id": "vody",
+  "name": "Názvy vod",
+  "version": "1.0.0",
+  "description": "Názvy rybníků, nádrží, řek a potoků modrou kurzívou podle mapových zvyklostí. Zapíná se s Popisky.",
+  "hook": "overlay_hook.py",
+  "scripts": ["vody.js"]
+}

@@ -36,11 +36,14 @@ def main():
                 if oid == o['id'] and z['nazev'].startswith(nazev):
                     text += ' ' + v
             zast.append({k: z[k] for k in ('nazev', 'adresa', 'lat', 'lon', 'rok', 'zdroj') if z.get(k)} | {'text': text})
-        cara, idx = [snapy[0]], [0]
-        for a, b in zip(snapy, snapy[1:]):
+        # každé zastavení má vlastní bod přímo u domu: z pěšiny odbočka k domu a zpět (sousední domy se tak nepřekryjí)
+        dum = [(z['lat'], z['lon']) for z in zast]
+        cara, idx = [dum[0], snapy[0]], [0]
+        for j, (a, b) in enumerate(zip(snapy, snapy[1:]), 1):
             c = cesta(G, a, b) or [a, b]
             cara.extend(c[1:])
-            idx.append(len(cara) - 1)
+            cara.append(dum[j]); idx.append(len(cara) - 1)
+            if j < len(snapy) - 1: cara.append(b)
         for z, i in zip(zast, idx):
             z['i'] = i                                   # index bodu čáry, kde postava zastaví
         delka = sum(m(a, b) for a, b in zip(cara, cara[1:]))
