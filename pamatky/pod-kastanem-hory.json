@@ -1,0 +1,88 @@
+{
+ "nazev": "Restaurace Pod Kaštanem (Hory)",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2152,
+ "lon": 12.7861,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "restaurace v Horách č. 37",
+ "typ": [
+  "restaurace"
+ ],
+ "oids": [
+  "8176e6c7",
+  "1b82d66a"
+ ],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -5399.67,
+  110.57
+ ],
+ "budovy": [
+  {
+   "oid": "8176e6c7-9007-4542-b836-910c57644286",
+   "ring": [
+    [
+     -5390.01,
+     113.49
+    ],
+    [
+     -5392.47,
+     122.73
+    ],
+    [
+     -5412.78,
+     117.24
+    ],
+    [
+     -5410.1,
+     107.99
+    ]
+   ],
+   "base": 92.7,
+   "top": 102.8,
+   "addr": "Hory 37",
+   "name": null
+  },
+  {
+   "oid": "1b82d66a-06f9-45b1-bc7b-fe1406a93f07",
+   "ring": [
+    [
+     -5389.2,
+     110.47
+    ],
+    [
+     -5390.01,
+     113.49
+    ],
+    [
+     -5396.4,
+     111.68
+    ],
+    [
+     -5395.59,
+     108.72
+    ]
+   ],
+   "base": 93.6,
+   "top": 100.28,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -5400.97,
+  "y": 113.85,
+  "a": 0.264,
+  "L": 21.04,
+  "W": 12.71
+ },
+ "z": 93.3
+}

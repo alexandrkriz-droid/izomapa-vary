@@ -1,0 +1,76 @@
+{
+ "zdroj": "ČHMÚ – otevřená data, hydrologie (opendata.chmi.cz), metadata stanic ověřena 12. 12. 2026",
+ "api": "/api/ohre",
+ "obnova_min": 10,
+ "stanice": [
+  {
+   "id": "0-203-1-214000",
+   "nazev": "Karlovy Vary – Drahovice",
+   "tok": "Ohře",
+   "reka_osm": "Ohře",
+   "lat": 50.2369357,
+   "lon": 12.8814087,
+   "typ": "H",
+   "sucho_cm": 38,
+   "spa_cm": [
+    190,
+    230,
+    270
+   ],
+   "extrem_cm": 428,
+   "sucho_q": 5.86,
+   "spa_q": [
+    150,
+    204,
+    264
+   ],
+   "extrem_q": 556
+  },
+  {
+   "id": "0-203-1-210100",
+   "nazev": "Stará Role",
+   "tok": "Rolava",
+   "reka_osm": "Rolava",
+   "lat": 50.2485588,
+   "lon": 12.819925,
+   "typ": "H",
+   "sucho_cm": 24,
+   "spa_cm": [
+    160,
+    195,
+    220
+   ],
+   "extrem_cm": 244,
+   "sucho_q": 0.36,
+   "spa_q": [
+    43,
+    59.2,
+    71
+   ],
+   "extrem_q": 82.6
+  },
+  {
+   "id": "0-203-1-208600",
+   "nazev": "Karlovy Vary – Dvory",
+   "tok": "Chodovský potok",
+   "reka_osm": "Chodovský potok",
+   "lat": 50.2271247,
+   "lon": 12.8249641,
+   "typ": "H",
+   "sucho_cm": 14,
+   "spa_cm": [
+    null,
+    null,
+    null
+   ],
+   "extrem_cm": 213,
+   "sucho_q": 0.317,
+   "spa_q": [
+    null,
+    null,
+    null
+   ],
+   "extrem_q": 60.8
+  }
+ ]
+}

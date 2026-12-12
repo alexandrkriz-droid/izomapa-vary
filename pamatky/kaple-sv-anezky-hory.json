@@ -1,0 +1,62 @@
+{
+ "nazev": "kaple sv. Anežky Přemyslovny v Horách",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": "Q104973926",
+ "uskp": null,
+ "lat": 50.212933,
+ "lon": 12.791062,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "návesní kaple v Horách; hned vedle stojí pomník padlým (Q104973925) – vymodelovat spolu s kaplí",
+ "typ": [
+  "kaple"
+ ],
+ "oids": [
+  "f665702d"
+ ],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -5046.2,
+  -140.1
+ ],
+ "budovy": [
+  {
+   "oid": "f665702d-89de-4164-ab4e-e5c11c88acdc",
+   "ring": [
+    [
+     -5048.52,
+     -138.67
+    ],
+    [
+     -5047.81,
+     -143.81
+    ],
+    [
+     -5043.34,
+     -143.08
+    ],
+    [
+     -5044.08,
+     -138.02
+    ]
+   ],
+   "base": 119.52,
+   "top": 129.41,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -5045.95,
+  "y": -140.92,
+  "a": -1.4256,
+  "L": 5.19,
+  "W": 4.53
+ },
+ "z": 120.12
+}

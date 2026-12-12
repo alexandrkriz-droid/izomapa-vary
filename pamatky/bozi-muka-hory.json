@@ -1,0 +1,34 @@
+{
+ "nazev": "Boží muka v Horách",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": "Q104973924",
+ "uskp": null,
+ "lat": 50.217363,
+ "lon": 12.788369,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "boží muka v Horách; zvětšit pro čitelnost",
+ "typ": [
+  "boží muka"
+ ],
+ "oids": [],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -5238.04,
+  349.75
+ ],
+ "budovy": [],
+ "ram": {
+  "x": -5238.04,
+  "y": 349.75,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 73.33
+}

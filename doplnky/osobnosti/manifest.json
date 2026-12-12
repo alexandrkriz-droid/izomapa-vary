@@ -1,0 +1,8 @@
+{
+  "id": "osobnosti",
+  "name": "Procházka s osobností",
+  "version": "1.0.0",
+  "description": "Goethe, Petr Veliký a Karel IV. jako malé postavičky, které projdou místa svých pobytů ve Varech a na každém zastavení ukážou krátký příběh se zdrojem. Vrstva jde zapnout v menu.",
+  "hook": "overlay_hook.py",
+  "scripts": ["osobnosti.js"]
+}

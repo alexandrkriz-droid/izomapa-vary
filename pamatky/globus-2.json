@@ -1,0 +1,62 @@
+{
+ "nazev": "Globus",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "pojmenovaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.218528,
+ "lon": 12.809441,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "stavba pro dopravu"
+ ],
+ "oids": [
+  "3122818a"
+ ],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -3736.96,
+  478.56
+ ],
+ "budovy": [
+  {
+   "oid": "3122818a-0141-469d-99d0-f49da85c1349",
+   "ring": [
+    [
+     -3733.95,
+     496.4
+    ],
+    [
+     -3742.79,
+     495.69
+    ],
+    [
+     -3739.92,
+     460.67
+    ],
+    [
+     -3731.09,
+     461.38
+    ]
+   ],
+   "base": 16.42,
+   "top": 21.89,
+   "addr": null,
+   "name": "Globus"
+  }
+ ],
+ "ram": {
+  "x": -3736.94,
+  "y": 478.53,
+  "a": -1.4893,
+  "L": 35.15,
+  "W": 8.87
+ },
+ "z": 17.02
+}

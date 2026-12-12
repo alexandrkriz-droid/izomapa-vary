@@ -1,0 +1,75 @@
+{
+ "nazev": "Farma Kozodoj",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.256951,
+ "lon": 12.809528,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "farma Rolavská 538/56 u Rolavy; poloha nejistá (nejbližší budova 14 m) – ověřit na ortu",
+ "typ": [
+  "statek",
+  "farma"
+ ],
+ "oids": [
+  "577b567e"
+ ],
+ "ctverec": [
+  -2,
+  2
+ ],
+ "bod": [
+  -3730.76,
+  4727.15
+ ],
+ "budovy": [
+  {
+   "oid": "577b567e-9733-4bbe-bc4e-3a157fb2c75f",
+   "ring": [
+    [
+     -3724.92,
+     4729.36
+    ],
+    [
+     -3726.27,
+     4730.91
+    ],
+    [
+     -3734.61,
+     4733.12
+    ],
+    [
+     -3737.03,
+     4724.05
+    ],
+    [
+     -3728.41,
+     4722.06
+    ],
+    [
+     -3727.49,
+     4725.82
+    ],
+    [
+     -3725.7,
+     4725.93
+    ]
+   ],
+   "base": 24.42,
+   "top": 33.7,
+   "addr": "Rolavská 538",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -3730.77,
+  "y": 4727.25,
+  "a": -0.259,
+  "L": 10.47,
+  "W": 9.39
+ },
+ "z": 25.02
+}

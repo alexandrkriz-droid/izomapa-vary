@@ -1,0 +1,86 @@
+{
+ "nazev": "Penzion Tašovice (Karlovarské bahenní lázně)",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2137,
+ "lon": 12.8099,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "Sopečná 58, Tašovice; penzion a bahenní lázně",
+ "typ": [
+  "penzion"
+ ],
+ "oids": [
+  "8bc00647"
+ ],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -3704.26,
+  -55.29
+ ],
+ "budovy": [
+  {
+   "oid": "8bc00647-03aa-45f7-9163-c75cf9aa748c",
+   "ring": [
+    [
+     -3728.56,
+     -50.93
+    ],
+    [
+     -3726.38,
+     -52.62
+    ],
+    [
+     -3725.45,
+     -51.43
+    ],
+    [
+     -3707.36,
+     -65.14
+    ],
+    [
+     -3701.06,
+     -56.58
+    ],
+    [
+     -3703.99,
+     -54.34
+    ],
+    [
+     -3702.74,
+     -52.64
+    ],
+    [
+     -3710.99,
+     -46.65
+    ],
+    [
+     -3715.2,
+     -52.45
+    ],
+    [
+     -3724.37,
+     -45.53
+    ]
+   ],
+   "base": 16.67,
+   "top": 25.61,
+   "addr": "Sopečná 58",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -3714.09,
+  "y": -52.66,
+  "a": 2.5594,
+  "L": 26.08,
+  "W": 13.45
+ },
+ "z": 17.27
+}

@@ -1,0 +1,59 @@
+{
+ "nazev": "dům Madrid",
+ "skupina": "28. várka: Goethovy domy na Staré louce",
+ "druh": "památka",
+ "lat": 50.2215691,
+ "lon": 12.8807748,
+ "wp": "Dům Madrid",
+ "text": "lázeňský dům na Staré louce (Stará louka 341/34), spjatý s pobyty J. W. Goetha",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "763f1f54"
+ ],
+ "wikidata": "Q119440751",
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1344.56,
+  814.83
+ ],
+ "budovy": [
+  {
+   "oid": "763f1f54-6e5b-4413-9252-1b6d01197ed3",
+   "ring": [
+    [
+     1352.64,
+     810.1
+    ],
+    [
+     1343.05,
+     819.78
+    ],
+    [
+     1338.55,
+     816.06
+    ],
+    [
+     1346.88,
+     805.31
+    ]
+   ],
+   "base": 8.55,
+   "top": 29.57,
+   "addr": "Stará Louka 341",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1345.41,
+  "y": 812.93,
+  "a": 2.2645,
+  "L": 13.59,
+  "W": 7.49
+ },
+ "z": 9.15
+}

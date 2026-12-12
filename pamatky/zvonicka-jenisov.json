@@ -1,0 +1,62 @@
+{
+ "nazev": "Zvonička u hřbitova v Jenišově",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": "Q138688736",
+ "uskp": null,
+ "lat": 50.221037,
+ "lon": 12.797625,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "zvonička u hřbitova v Jenišově",
+ "typ": [
+  "zvonička"
+ ],
+ "oids": [
+  "3de7a480"
+ ],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -4578.68,
+  755.99
+ ],
+ "budovy": [
+  {
+   "oid": "3de7a480-3640-4fe3-8d0e-b5d7803582b7",
+   "ring": [
+    [
+     -4586.91,
+     755.09
+    ],
+    [
+     -4587.14,
+     750.53
+    ],
+    [
+     -4577.93,
+     750.21
+    ],
+    [
+     -4577.68,
+     754.77
+    ]
+   ],
+   "base": 59.54,
+   "top": 64.95,
+   "addr": "Jenišov 2",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -4582.41,
+  "y": 752.65,
+  "a": 3.1069,
+  "L": 9.31,
+  "W": 4.57
+ },
+ "z": 60.14
+}

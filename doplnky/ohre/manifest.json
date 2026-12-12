@@ -1,0 +1,8 @@
+{
+  "id": "ohre",
+  "name": "Živá Ohře",
+  "version": "1.0.0",
+  "description": "Živý vodní stav, průtok a teplota vody z otevřených dat ČHMÚ na stanicích v mapě (Ohře Drahovice, Rolava Stará Role, Chodovský potok Dvory). Vodočetné latě podle stavu, karta s grafem 24 h a předpovědí, při povodňovém stupni se řeka rozsvítí.",
+  "hook": "overlay_hook.py",
+  "scripts": ["ohre.js"]
+}

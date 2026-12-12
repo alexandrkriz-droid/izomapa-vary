@@ -1,0 +1,34 @@
+{
+ "nazev": "Centrální kříž na hřbitově v Jenišově",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": "Q138690197",
+ "uskp": null,
+ "lat": 50.220679,
+ "lon": 12.797671,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "hřbitovní kříž v Jenišově; zvětšit pro čitelnost",
+ "typ": [
+  "kříž"
+ ],
+ "oids": [],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -4575.41,
+  716.41
+ ],
+ "budovy": [],
+ "ram": {
+  "x": -4575.41,
+  "y": 716.41,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 60.29
+}

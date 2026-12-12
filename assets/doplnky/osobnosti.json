@@ -1,0 +1,1361 @@
+{
+ "_pozn": "Procházka s osobností. Fakta z rešerše podklady-soukrome/obsah/osobnosti.json (zdroj u každého zastavení), trasa po pěšinách z OSM/Overture (ODbL), ilustrační. Vyrobeno nastroje/osobnosti.py.",
+ "enabled": true,
+ "overeno": "2026-12-13",
+ "osobnosti": [
+  {
+   "id": "goethe",
+   "jmeno": "Johann Wolfgang Goethe",
+   "roky": "1785, 1786, 1795, 1806, 1807, 1808, 1810, 1811, 1812, 1818, 1819, 1820, 1823",
+   "uvod": "Nejslavnější a nejčastější host Karlových Varů: přijel třináctkrát a během pobytů tu strávil dohromady asi tři roky. Kromě léčení se tu věnoval geologii, kreslení a psaní a vystřídal několik lázeňských domů na Staré louce a Tržišti.",
+   "zdroj": "https://cs.wikipedia.org/wiki/Busta_Johanna_Wolfganga_Goetha_(Karlovy_Vary)",
+   "postava": {
+    "kabat": [
+     54,
+     84,
+     140
+    ],
+    "klobouk": [
+     40,
+     40,
+     46
+    ]
+   },
+   "delka_km": 0.97,
+   "cara": [
+    [
+     50.222553,
+     12.882377
+    ],
+    [
+     50.222484,
+     12.882318
+    ],
+    [
+     50.222435,
+     12.882298
+    ],
+    [
+     50.222403,
+     12.882304
+    ],
+    [
+     50.222375,
+     12.88231
+    ],
+    [
+     50.222356,
+     12.882328
+    ],
+    [
+     50.22234,
+     12.882351
+    ],
+    [
+     50.222329,
+     12.882331
+    ],
+    [
+     50.222228,
+     12.882155
+    ],
+    [
+     50.222297,
+     12.882048
+    ],
+    [
+     50.222208,
+     12.881804
+    ],
+    [
+     50.222358,
+     12.881504
+    ],
+    [
+     50.222351,
+     12.881392
+    ],
+    [
+     50.222175,
+     12.881304
+    ],
+    [
+     50.22202,
+     12.881163
+    ],
+    [
+     50.221865,
+     12.88106
+    ],
+    [
+     50.221842,
+     12.881029
+    ],
+    [
+     50.221776,
+     12.880938
+    ],
+    [
+     50.221696,
+     12.880805
+    ],
+    [
+     50.221644,
+     12.880717
+    ],
+    [
+     50.221696,
+     12.880805
+    ],
+    [
+     50.221582,
+     12.880987
+    ],
+    [
+     50.22155,
+     12.881039
+    ],
+    [
+     50.221448,
+     12.880833
+    ],
+    [
+     50.221076,
+     12.880078
+    ],
+    [
+     50.220935,
+     12.87984
+    ],
+    [
+     50.220692,
+     12.87943
+    ],
+    [
+     50.220686,
+     12.879418
+    ],
+    [
+     50.22056,
+     12.87923
+    ],
+    [
+     50.22041,
+     12.879084
+    ],
+    [
+     50.220314,
+     12.878986
+    ],
+    [
+     50.220179,
+     12.878897
+    ],
+    [
+     50.220145,
+     12.878892
+    ],
+    [
+     50.220087,
+     12.878879
+    ],
+    [
+     50.220032,
+     12.878873
+    ],
+    [
+     50.219903,
+     12.878948
+    ],
+    [
+     50.219836,
+     12.879018
+    ],
+    [
+     50.219762,
+     12.879098
+    ],
+    [
+     50.219563,
+     12.879345
+    ],
+    [
+     50.219594,
+     12.879415
+    ],
+    [
+     50.219585,
+     12.879441
+    ],
+    [
+     50.219687,
+     12.879628
+    ],
+    [
+     50.219708,
+     12.879666
+    ],
+    [
+     50.219651,
+     12.879788
+    ],
+    [
+     50.219519,
+     12.87999
+    ],
+    [
+     50.21936,
+     12.880132
+    ],
+    [
+     50.219102,
+     12.880447
+    ],
+    [
+     50.219037,
+     12.880558
+    ],
+    [
+     50.218931,
+     12.880698
+    ],
+    [
+     50.218907,
+     12.880739
+    ],
+    [
+     50.218853,
+     12.880813
+    ],
+    [
+     50.218833,
+     12.880841
+    ],
+    [
+     50.218883,
+     12.880939
+    ],
+    [
+     50.218794,
+     12.881057
+    ],
+    [
+     50.218745,
+     12.881159
+    ],
+    [
+     50.2187,
+     12.88126
+    ],
+    [
+     50.218611,
+     12.881545
+    ],
+    [
+     50.218582,
+     12.881721
+    ],
+    [
+     50.218573,
+     12.8818
+    ],
+    [
+     50.218575,
+     12.881932
+    ],
+    [
+     50.218491,
+     12.881827
+    ],
+    [
+     50.218476,
+     12.881891
+    ],
+    [
+     50.218429,
+     12.882075
+    ],
+    [
+     50.21839,
+     12.882279
+    ],
+    [
+     50.218372,
+     12.88228
+    ],
+    [
+     50.218359,
+     12.882267
+    ],
+    [
+     50.218211,
+     12.882119
+    ],
+    [
+     50.218194,
+     12.882102
+    ],
+    [
+     50.218101,
+     12.882512
+    ],
+    [
+     50.218047,
+     12.882763
+    ],
+    [
+     50.217944,
+     12.883236
+    ],
+    [
+     50.21792,
+     12.883345
+    ],
+    [
+     50.217894,
+     12.883689
+    ]
+   ],
+   "zastaveni": [
+    {
+     "nazev": "Dům U Tří mouřenínů (Zu den drei Mohren, zvaný Goethův dům)",
+     "adresa": "Tržiště 377/25",
+     "lat": 50.2226653,
+     "lon": 12.882176,
+     "rok": "1806–1820 (devět pobytů)",
+     "zdroj": "https://cs.wikipedia.org/wiki/Dům_U_Tří_mouřenínů",
+     "text": "Goethovo nejoblíbenější ubytování: v letech 1806–1820 tu u rodiny cínaře Heilingöttera bydlel devětkrát. Dnešní secesní dům je z let 1909–1910, ale zachoval původní vyřezávané dveře s deskou „Těmito dveřmi vstupoval Goethe“. V roce 1812, kdy tu Goethe pobýval, se v Karlových Varech naposledy setkal s Beethovenem.",
+     "i": 0
+    },
+    {
+     "nazev": "Dům Mozart (dříve U Tří rudých růží / Drei rote Rosen)",
+     "adresa": "Stará louka 371/18",
+     "lat": 50.2221517,
+     "lon": 12.8817689,
+     "rok": "1786",
+     "zdroj": "https://cs.wikipedia.org/wiki/Dům_Mozart",
+     "text": "Při druhém pobytu v roce 1786 bydlel Goethe v domě U Tří rudých růží. Z Karlových Varů pak 3. září 1786 brzy ráno tajně odjel, aniž se s přáteli rozloučil – začala jeho slavná cesta do Itálie.",
+     "i": 10
+    },
+    {
+     "nazev": "Dům Bílý zajíc (U Bílého zajíce)",
+     "adresa": "Stará louka 370/20",
+     "lat": 50.2221072,
+     "lon": 12.8816508,
+     "rok": "1785",
+     "zdroj": "https://cs.wikipedia.org/wiki/Dům_Bílý_zajíc",
+     "text": "Sem se Goethe ubytoval při své úplně první návštěvě v roce 1785, kdy do lázní přijel za Charlottou von Stein. Dům patří k nejstarším na Staré louce a městská rada dlouho odmítala jeho přestavby.",
+     "i": 10
+    },
+    {
+     "nazev": "Dům Elefant (Zlatý elefant / Goldener Elephant)",
+     "adresa": "Stará louka 343/30",
+     "lat": 50.2216834,
+     "lon": 12.8810007,
+     "rok": "1786",
+     "zdroj": "https://cs.wikipedia.org/wiki/Busta_Johanna_Wolfganga_Goetha_(Karlovy_Vary)",
+     "text": "V roce 1786 oslavil Goethe „u Elefanta“ své 37. narozeniny. Dům s kavárnou patřil k společenským centrům Staré louky; dnešní secesní budova pochází z let 1913–1914.",
+     "i": 17
+    },
+    {
+     "nazev": "Dům Madrid (dříve Zelený kříž / Grünes Kreuz)",
+     "adresa": "Stará louka 341/34",
+     "lat": 50.2215691,
+     "lon": 12.8807748,
+     "rok": "1795",
+     "zdroj": "https://cs.wikipedia.org/wiki/Dům_Bílý_zajíc",
+     "text": "Na třetí návštěvu v roce 1795 přijel Goethe kvůli obnoveným bolestem ledvin. Podle článků o goethovských domech tehdy bydlel na místě dnešního domu Madrid, přestavěného v letech 1870–1871. Zdroje se tu ale rozcházejí: podle jiného pramene bydlel v domě U Zeleného papouška.",
+     "i": 19
+    },
+    {
+     "nazev": "Busta J. W. Goetha na Goethově stezce",
+     "adresa": "Goethova stezka (levý břeh Teplé u Galerie umění)",
+     "lat": 50.2178862,
+     "lon": 12.8838394,
+     "rok": "busta 1883, na tomto místě od 1952",
+     "zdroj": "https://cs.wikipedia.org/wiki/Busta_Johanna_Wolfganga_Goetha_(Karlovy_Vary)",
+     "text": "Mramorovou bustu od sochaře Adolfa Donndorfa odhalilo město v roce 1883 jako připomínku Goethových třinácti pobytů. Po válce ji úřady v roce 1946 odstranily jako „německou“ památku; na novém podstavci se vrátila v roce 1952. Části původního podstavce našel bagr v roce 2014 a od 2018 stojí poblíž.",
+     "i": 72
+    }
+   ]
+  },
+  {
+   "id": "petr-veliky",
+   "jmeno": "Petr I. Veliký",
+   "roky": "1711, 1712",
+   "uvod": "Ruský car přijel do Karlových Varů na léčení dvakrát – 24. září 1711 a 19. října 1712. Proslul manuální zručností a prostým chováním: pomáhal zedníkům, soustružil a střílel s místními ostrostřelci; v roce 1712 se tu setkal s filozofem Leibnizem.",
+   "zdroj": "https://cs.wikipedia.org/wiki/Busta_Petra_Velikého_(Karlovy_Vary)",
+   "postava": {
+    "kabat": [
+     40,
+     110,
+     70
+    ],
+    "klobouk": [
+     30,
+     30,
+     34
+    ]
+   },
+   "delka_km": 1.49,
+   "cara": [
+    [
+     50.225606,
+     12.882166
+    ],
+    [
+     50.225242,
+     12.882657
+    ],
+    [
+     50.225204,
+     12.882581
+    ],
+    [
+     50.22518,
+     12.882542
+    ],
+    [
+     50.2252,
+     12.882508
+    ],
+    [
+     50.225132,
+     12.882391
+    ],
+    [
+     50.225098,
+     12.882334
+    ],
+    [
+     50.225066,
+     12.882377
+    ],
+    [
+     50.224973,
+     12.882497
+    ],
+    [
+     50.224944,
+     12.882539
+    ],
+    [
+     50.224853,
+     12.882669
+    ],
+    [
+     50.224807,
+     12.882614
+    ],
+    [
+     50.224774,
+     12.882597
+    ],
+    [
+     50.224675,
+     12.882685
+    ],
+    [
+     50.224295,
+     12.88313
+    ],
+    [
+     50.224156,
+     12.883307
+    ],
+    [
+     50.224053,
+     12.883386
+    ],
+    [
+     50.223863,
+     12.883534
+    ],
+    [
+     50.223715,
+     12.883582
+    ],
+    [
+     50.223572,
+     12.883553
+    ],
+    [
+     50.223448,
+     12.883431
+    ],
+    [
+     50.223347,
+     12.883248
+    ],
+    [
+     50.223183,
+     12.882972
+    ],
+    [
+     50.22315,
+     12.882931
+    ],
+    [
+     50.222957,
+     12.882758
+    ],
+    [
+     50.222942,
+     12.882745
+    ],
+    [
+     50.222929,
+     12.882726
+    ],
+    [
+     50.222879,
+     12.88265
+    ],
+    [
+     50.222894,
+     12.882592
+    ],
+    [
+     50.222842,
+     12.882565
+    ],
+    [
+     50.22274,
+     12.882518
+    ],
+    [
+     50.222553,
+     12.882377
+    ],
+    [
+     50.222484,
+     12.882318
+    ],
+    [
+     50.222435,
+     12.882298
+    ],
+    [
+     50.222403,
+     12.882304
+    ],
+    [
+     50.222375,
+     12.88231
+    ],
+    [
+     50.222356,
+     12.882328
+    ],
+    [
+     50.22234,
+     12.882351
+    ],
+    [
+     50.222329,
+     12.882331
+    ],
+    [
+     50.222228,
+     12.882155
+    ],
+    [
+     50.22214,
+     12.882008
+    ],
+    [
+     50.221828,
+     12.881497
+    ],
+    [
+     50.22155,
+     12.881039
+    ],
+    [
+     50.221448,
+     12.880833
+    ],
+    [
+     50.221076,
+     12.880078
+    ],
+    [
+     50.221448,
+     12.880833
+    ],
+    [
+     50.22155,
+     12.881039
+    ],
+    [
+     50.221582,
+     12.880987
+    ],
+    [
+     50.221696,
+     12.880805
+    ],
+    [
+     50.221776,
+     12.880938
+    ],
+    [
+     50.221842,
+     12.881029
+    ],
+    [
+     50.221865,
+     12.88106
+    ],
+    [
+     50.22202,
+     12.881163
+    ],
+    [
+     50.222175,
+     12.881304
+    ],
+    [
+     50.222351,
+     12.881392
+    ],
+    [
+     50.222299,
+     12.881329
+    ],
+    [
+     50.22221,
+     12.881274
+    ],
+    [
+     50.222278,
+     12.881114
+    ],
+    [
+     50.222225,
+     12.881077
+    ],
+    [
+     50.222243,
+     12.88102
+    ],
+    [
+     50.222155,
+     12.880926
+    ],
+    [
+     50.222087,
+     12.880688
+    ],
+    [
+     50.221935,
+     12.880367
+    ],
+    [
+     50.22187,
+     12.880121
+    ],
+    [
+     50.221897,
+     12.880116
+    ],
+    [
+     50.221981,
+     12.880298
+    ],
+    [
+     50.222366,
+     12.880709
+    ],
+    [
+     50.222561,
+     12.880755
+    ],
+    [
+     50.222858,
+     12.880915
+    ],
+    [
+     50.222907,
+     12.880931
+    ],
+    [
+     50.222965,
+     12.88093
+    ],
+    [
+     50.223013,
+     12.880929
+    ],
+    [
+     50.223224,
+     12.881173
+    ],
+    [
+     50.223255,
+     12.881053
+    ],
+    [
+     50.223245,
+     12.880949
+    ],
+    [
+     50.223217,
+     12.88092
+    ],
+    [
+     50.223226,
+     12.880887
+    ],
+    [
+     50.223293,
+     12.880902
+    ],
+    [
+     50.223278,
+     12.880794
+    ],
+    [
+     50.223284,
+     12.880548
+    ],
+    [
+     50.223271,
+     12.88048
+    ],
+    [
+     50.223285,
+     12.880468
+    ],
+    [
+     50.223193,
+     12.880363
+    ],
+    [
+     50.223061,
+     12.880124
+    ],
+    [
+     50.223003,
+     12.880078
+    ],
+    [
+     50.222873,
+     12.880072
+    ],
+    [
+     50.2229,
+     12.880013
+    ],
+    [
+     50.223037,
+     12.880013
+    ],
+    [
+     50.223174,
+     12.880107
+    ],
+    [
+     50.223172,
+     12.880069
+    ],
+    [
+     50.222989,
+     12.879884
+    ],
+    [
+     50.222922,
+     12.87988
+    ],
+    [
+     50.222924,
+     12.879838
+    ],
+    [
+     50.223063,
+     12.879839
+    ],
+    [
+     50.223197,
+     12.879888
+    ],
+    [
+     50.223202,
+     12.879853
+    ],
+    [
+     50.223086,
+     12.879734
+    ],
+    [
+     50.222991,
+     12.879701
+    ],
+    [
+     50.222939,
+     12.879634
+    ],
+    [
+     50.222879,
+     12.879599
+    ],
+    [
+     50.222934,
+     12.879551
+    ],
+    [
+     50.223038,
+     12.879551
+    ],
+    [
+     50.223097,
+     12.879511
+    ],
+    [
+     50.223123,
+     12.879462
+    ],
+    [
+     50.223044,
+     12.879428
+    ],
+    [
+     50.222925,
+     12.879355
+    ],
+    [
+     50.222907,
+     12.879326
+    ],
+    [
+     50.222868,
+     12.879264
+    ]
+   ],
+   "zastaveni": [
+    {
+     "nazev": "Dům Petr (dříve hostinec U Zlatého vola, Petter)",
+     "adresa": "Vřídelní 86/15",
+     "lat": 50.2257039,
+     "lon": 12.8822754,
+     "rok": "1711 (připomínka)",
+     "zdroj": "https://www.karlovyvary.cz/en/peter-house",
+     "text": "Hrázděný dům naproti Mlýnské kolonádě patří k nejstarším v Karlových Varech. Bronzová deska s portrétem cara od Miroslava Zahrádky připomíná, co se v roce 1711 odehrálo na protější straně ulice. Jméno Petr ale dům dostal až po roce 1945 počeštěním jména nájemce Johanna Pettera.",
+     "i": 0
+    },
+    {
+     "nazev": "Místo zbořeného domu U Páva",
+     "adresa": "Vřídelní, protější strana ulice od domu Petr",
+     "lat": 50.2256772,
+     "lon": 12.8820701,
+     "rok": "1711",
+     "zdroj": "https://cs.wikipedia.org/wiki/Dům_Petr",
+     "text": "Car tu celý jeden den pomáhal zedníkům jako obyčejný pomocník při stavbě domu U Páva. Dům později musel být zbořen; připomíná ho jen deska na protějším domě Petr.",
+     "i": 0
+    },
+    {
+     "nazev": "Dům Petr Veliký (Červený orel / Roter Adler; dříve Heydemannův dům)",
+     "adresa": "Stará louka 338/42",
+     "lat": 50.221285,
+     "lon": 12.8801514,
+     "rok": "1711–1712",
+     "zdroj": "https://cs.wikipedia.org/wiki/Dům_Petr_Veliký",
+     "text": "Na místě dnešního domu z let 1893–1894 stával barokní dům soustružníka Heydemanna. Tady car podle tradice vlastnoručně vysoustružil tři nohy k trojbokému karetnímu stolku.",
+     "i": 44
+    },
+    {
+     "nazev": "Petrova výšina – busta cara a kříž",
+     "adresa": "Petrova výšina nad Starou loukou (lázeňské lesy)",
+     "lat": 50.222863,
+     "lon": 12.8792968,
+     "rok": "11. 11. 1712; busta 1877",
+     "zdroj": "https://cs.wikipedia.org/wiki/Busta_Petra_Velikého_(Karlovy_Vary)",
+     "text": "Podle vyprávění se car vsadil, že na neosedlaném selském koni vyjede skalnatým svahem bez cesty až ke kříži na vrcholu. Povedlo se mu to a do dřevěného kříže vyryl iniciály MSPI. Místo dostalo jméno Petrova výšina, v roce 1877 sem přibyla pískovcová busta od Tomáše Seidana.",
+     "i": 107
+    }
+   ]
+  },
+  {
+   "id": "karel-iv",
+   "jmeno": "Karel IV.",
+   "roky": "cca 1358 (hrad), pobyty 1370–1376; privilegia 1370",
+   "uvod": "Císař a český král, podle něhož se město jmenuje. Doloženo je založení hradu kolem roku 1358 a udělení práv královského města v roce 1370; slavný příběh o jelenovi, psovi a horkém prameni je pověst, kterou poprvé zapsal lékař Fabian Summer v roce 1571.",
+   "zdroj": "https://cs.wikipedia.org/wiki/Karlovy_Vary",
+   "postava": {
+    "kabat": [
+     150,
+     36,
+     44
+    ],
+    "klobouk": [
+     222,
+     180,
+     60
+    ]
+   },
+   "delka_km": 1.03,
+   "cara": [
+    [
+     50.223226,
+     12.880887
+    ],
+    [
+     50.223217,
+     12.88092
+    ],
+    [
+     50.223245,
+     12.880949
+    ],
+    [
+     50.223255,
+     12.881053
+    ],
+    [
+     50.223279,
+     12.881084
+    ],
+    [
+     50.223428,
+     12.881088
+    ],
+    [
+     50.223467,
+     12.881117
+    ],
+    [
+     50.223522,
+     12.881176
+    ],
+    [
+     50.223667,
+     12.881305
+    ],
+    [
+     50.22365,
+     12.881335
+    ],
+    [
+     50.223615,
+     12.881341
+    ],
+    [
+     50.223559,
+     12.881338
+    ],
+    [
+     50.223528,
+     12.881355
+    ],
+    [
+     50.22359,
+     12.881408
+    ],
+    [
+     50.223656,
+     12.88147
+    ],
+    [
+     50.223715,
+     12.881463
+    ],
+    [
+     50.223773,
+     12.881432
+    ],
+    [
+     50.223778,
+     12.881457
+    ],
+    [
+     50.223764,
+     12.881491
+    ],
+    [
+     50.22371,
+     12.881551
+    ],
+    [
+     50.223757,
+     12.881745
+    ],
+    [
+     50.223799,
+     12.88184
+    ],
+    [
+     50.223887,
+     12.881918
+    ],
+    [
+     50.223932,
+     12.881975
+    ],
+    [
+     50.223895,
+     12.8822
+    ],
+    [
+     50.223934,
+     12.882225
+    ],
+    [
+     50.224082,
+     12.882271
+    ],
+    [
+     50.22424,
+     12.882243
+    ],
+    [
+     50.224202,
+     12.88236
+    ],
+    [
+     50.224074,
+     12.882596
+    ],
+    [
+     50.223937,
+     12.882847
+    ],
+    [
+     50.223814,
+     12.883048
+    ],
+    [
+     50.223847,
+     12.883128
+    ],
+    [
+     50.223766,
+     12.883242
+    ],
+    [
+     50.223799,
+     12.883329
+    ],
+    [
+     50.223863,
+     12.883534
+    ],
+    [
+     50.223715,
+     12.883582
+    ],
+    [
+     50.223572,
+     12.883553
+    ],
+    [
+     50.223448,
+     12.883431
+    ],
+    [
+     50.223347,
+     12.883248
+    ],
+    [
+     50.223183,
+     12.882972
+    ],
+    [
+     50.223303,
+     12.882817
+    ],
+    [
+     50.223183,
+     12.882972
+    ],
+    [
+     50.223347,
+     12.883248
+    ],
+    [
+     50.223239,
+     12.883496
+    ],
+    [
+     50.223221,
+     12.883538
+    ],
+    [
+     50.223184,
+     12.883624
+    ],
+    [
+     50.223161,
+     12.883597
+    ],
+    [
+     50.223022,
+     12.883444
+    ],
+    [
+     50.22298,
+     12.883488
+    ],
+    [
+     50.222915,
+     12.883582
+    ],
+    [
+     50.22289,
+     12.883603
+    ],
+    [
+     50.222915,
+     12.883582
+    ],
+    [
+     50.22298,
+     12.883488
+    ],
+    [
+     50.223022,
+     12.883444
+    ],
+    [
+     50.223161,
+     12.883597
+    ],
+    [
+     50.223184,
+     12.883624
+    ],
+    [
+     50.22313,
+     12.88375
+    ],
+    [
+     50.223115,
+     12.883785
+    ],
+    [
+     50.223054,
+     12.884011
+    ],
+    [
+     50.223041,
+     12.884077
+    ],
+    [
+     50.223027,
+     12.884149
+    ],
+    [
+     50.223156,
+     12.884186
+    ],
+    [
+     50.223222,
+     12.884195
+    ],
+    [
+     50.223162,
+     12.884268
+    ],
+    [
+     50.223035,
+     12.88434
+    ],
+    [
+     50.222917,
+     12.884412
+    ],
+    [
+     50.222871,
+     12.884456
+    ],
+    [
+     50.222724,
+     12.884693
+    ],
+    [
+     50.222611,
+     12.884727
+    ],
+    [
+     50.222556,
+     12.884793
+    ],
+    [
+     50.222709,
+     12.884778
+    ],
+    [
+     50.222926,
+     12.884828
+    ],
+    [
+     50.222997,
+     12.884977
+    ],
+    [
+     50.223046,
+     12.885286
+    ],
+    [
+     50.223247,
+     12.885318
+    ],
+    [
+     50.223314,
+     12.885294
+    ],
+    [
+     50.223604,
+     12.885055
+    ],
+    [
+     50.223565,
+     12.885137
+    ],
+    [
+     50.223528,
+     12.885203
+    ],
+    [
+     50.223515,
+     12.885235
+    ],
+    [
+     50.223531,
+     12.885239
+    ],
+    [
+     50.223561,
+     12.885215
+    ],
+    [
+     50.223596,
+     12.885172
+    ],
+    [
+     50.223683,
+     12.885098
+    ],
+    [
+     50.223811,
+     12.885059
+    ],
+    [
+     50.223849,
+     12.88506
+    ],
+    [
+     50.223766,
+     12.885182
+    ],
+    [
+     50.22374,
+     12.885204
+    ],
+    [
+     50.223708,
+     12.885258
+    ],
+    [
+     50.223691,
+     12.885334
+    ],
+    [
+     50.223659,
+     12.885393
+    ],
+    [
+     50.223647,
+     12.885442
+    ],
+    [
+     50.22362,
+     12.885496
+    ],
+    [
+     50.223593,
+     12.885499
+    ],
+    [
+     50.223549,
+     12.885499
+    ],
+    [
+     50.223515,
+     12.885516
+    ],
+    [
+     50.223471,
+     12.885543
+    ],
+    [
+     50.22345,
+     12.885587
+    ],
+    [
+     50.223452,
+     12.885629
+    ],
+    [
+     50.223471,
+     12.885673
+    ],
+    [
+     50.223497,
+     12.885714
+    ]
+   ],
+   "zastaveni": [
+    {
+     "nazev": "Jelení skok – socha kamzíka",
+     "adresa": "skála nad Starou loukou (Pod Jelením skokem)",
+     "lat": 50.2232232,
+     "lon": 12.8808173,
+     "rok": "pověst; socha 1851, bronzová kopie 1986",
+     "zdroj": "https://cs.wikipedia.org/wiki/Jelení_skok_(Karlovy_Vary)",
+     "text": "Podle pověsti tu před loveckou družinou Karla IV. skočil štvaný jelen ze skály, zatímco pes spadl do tůně s horkou vodou. Na skálu baron Lützow v roce 1851 tajně postavil kamzíka místo jelena – jako myslivec tvrdil, že takový skok zvládne jen kamzík.",
+     "i": 0
+    },
+    {
+     "nazev": "Zámecká věž (místo královského hradu)",
+     "adresa": "Zámecký vrch 431/2 (věž nad Tržní kolonádou)",
+     "lat": 50.2237227,
+     "lon": 12.8831797,
+     "rok": "cca 1358; pobyty 1370–1376",
+     "zdroj": "https://cs.wikipedia.org/wiki/Zámecká_věž",
+     "text": "Kolem roku 1358 tu dal Karel IV. postavit gotický hrad, kde v letech 1370–1376 několikrát pobýval. Hrad vyhořel v roce 1604 a na jeho místě vznikla v roce 1608 městská hláska, dnešní Zámecká věž.",
+     "i": 33
+    },
+    {
+     "nazev": "Pramen Karla IV. na Tržní kolonádě",
+     "adresa": "Tržiště, Tržní kolonáda",
+     "lat": 50.2232988,
+     "lon": 12.8828972,
+     "rok": "reliéf (pramen zachycen 1769)",
+     "zdroj": "https://cs.wikipedia.org/wiki/Pramen_Karla_IV.",
+     "text": "Pramen nese Karlovo jméno a nad pramenní vázou visí bronzový reliéf „Objevení pramenů Karlem IV.“ od Adolfa Zörkela. Ukazuje celou legendu o založení města – lov, psa v horké tůni i císaře, který vodu sám vyzkoušel.",
+     "i": 41
+    },
+    {
+     "nazev": "Vřídlo ve Vřídelní kolonádě",
+     "adresa": "Vřídelní kolonáda",
+     "lat": 50.222816,
+     "lon": 12.8835884,
+     "rok": "pověst; privilegia 1370",
+     "zdroj": "https://cs.wikipedia.org/wiki/Karlovy_Vary",
+     "text": "Nejteplejší český pramen (73 °C) je ten, kolem kterého ve 14. století vzniklo stálé osídlení. Podle pověsti Karel IV. horkou vodu po poradě s lékaři vyzkoušel a nařídil místo osídlit. Doložené je, že roku 1370 městu udělil práva královského města.",
+     "i": 51
+    },
+    {
+     "nazev": "Socha Karla IV. v sadech Jeana de Carro",
+     "adresa": "sady Jeana de Carro (u vily Lützow)",
+     "lat": 50.2235495,
+     "lon": 12.8856418,
+     "rok": "1858",
+     "zdroj": "https://cs.wikipedia.org/wiki/Socha_Karla_IV._(Karlovy_Vary,_1858)",
+     "text": "Kovovou sochu od Josefa Maxe odhalilo město 13. září 1858 při oslavách 500 let od založení Karlových Varů. Nejdřív ji koupil baron Lützow – tentýž, který postavil kamzíka na Jelením skoku.",
+     "i": 101
+    }
+   ]
+  }
+ ]
+}

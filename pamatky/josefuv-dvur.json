@@ -1,0 +1,88 @@
+{
+ "nazev": "Josefův Dvůr (Jimlíkov)",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2536,
+ "lon": 12.7885,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "statek Jimlíkov 56, Nová Role; oids celého dvora doplnit z orta",
+ "typ": [
+  "statek"
+ ],
+ "oids": [
+  "4cf1f1f4",
+  "a93f808e"
+ ],
+ "ctverec": [
+  -2,
+  2
+ ],
+ "bod": [
+  -5228.71,
+  4356.62
+ ],
+ "budovy": [
+  {
+   "oid": "4cf1f1f4-2e0d-4b77-b79b-ebb3bbd9be68",
+   "ring": [
+    [
+     -5236.98,
+     4359.94
+    ],
+    [
+     -5233.72,
+     4350.51
+    ],
+    [
+     -5219.61,
+     4355.36
+    ],
+    [
+     -5222.87,
+     4364.78
+    ]
+   ],
+   "base": 29.21,
+   "top": 36.76,
+   "addr": "Jimlíkov 56",
+   "name": null
+  },
+  {
+   "oid": "a93f808e-adbe-4d9b-83ec-a88eae363e39",
+   "ring": [
+    [
+     -5216.8,
+     4387.45
+    ],
+    [
+     -5227.48,
+     4383.78
+    ],
+    [
+     -5223.09,
+     4371.18
+    ],
+    [
+     -5212.41,
+     4374.84
+    ]
+   ],
+   "base": 30.05,
+   "top": 41.73,
+   "addr": "Jimlíkov 64",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -5223.98,
+  "y": 4368.47,
+  "a": 1.1916,
+  "L": 40.58,
+  "W": 17.83
+ },
+ "z": 29.81
+}

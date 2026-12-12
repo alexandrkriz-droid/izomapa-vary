@@ -1,0 +1,94 @@
+{
+ "nazev": "MAKRO Cash & Carry Karlovy Vary",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.218751,
+ "lon": 12.802868,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "velkoobchod Makro, Obchodní 33, Jenišov; bez loga",
+ "typ": [
+  "obchod"
+ ],
+ "oids": [
+  "bc6cfbbc"
+ ],
+ "ctverec": [
+  -2,
+  0
+ ],
+ "bod": [
+  -4205.19,
+  503.22
+ ],
+ "budovy": [
+  {
+   "oid": "bc6cfbbc-194d-46c4-9237-701c1808395c",
+   "ring": [
+    [
+     -4151.2,
+     512.0
+    ],
+    [
+     -4140.76,
+     510.94
+    ],
+    [
+     -4137.11,
+     547.47
+    ],
+    [
+     -4154.1,
+     549.17
+    ],
+    [
+     -4154.93,
+     541.26
+    ],
+    [
+     -4263.98,
+     552.04
+    ],
+    [
+     -4273.28,
+     458.23
+    ],
+    [
+     -4157.79,
+     446.79
+    ],
+    [
+     -4155.54,
+     468.6
+    ],
+    [
+     -4150.18,
+     468.09
+    ],
+    [
+     -4149.16,
+     478.52
+    ],
+    [
+     -4154.36,
+     480.46
+    ]
+   ],
+   "base": 29.38,
+   "top": 41.68,
+   "addr": "Obchodní 33",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -4205.19,
+  "y": 502.86,
+  "a": 3.0429,
+  "L": 126.71,
+  "W": 102.25
+ },
+ "z": 29.98
+}

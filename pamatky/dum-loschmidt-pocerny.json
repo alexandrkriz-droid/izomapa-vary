@@ -1,0 +1,86 @@
+{
+ "nazev": "Dům s pamětní deskou Josefa Loschmidta (Počerny)",
+ "skupina": "27. várka: západ (Jenišov, Hory, Počerny)",
+ "druh": "ručně přidaná budova",
+ "wikidata": "Q124213626",
+ "uskp": null,
+ "lat": 50.2376614,
+ "lon": 12.8075947,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "dům v Počernech s pamětní deskou fyzika a chemika Josefa Loschmidta (rodák z Počeren); desku nekreslit jako nápis",
+ "typ": [
+  "dům"
+ ],
+ "oids": [
+  "bdbad087"
+ ],
+ "ctverec": [
+  -2,
+  1
+ ],
+ "bod": [
+  -3868.48,
+  2594.22
+ ],
+ "budovy": [
+  {
+   "oid": "bdbad087-abb7-4d5a-88e6-f3777721488f",
+   "ring": [
+    [
+     -3869.49,
+     2597.8
+    ],
+    [
+     -3870.88,
+     2597.1
+    ],
+    [
+     -3869.14,
+     2593.68
+    ],
+    [
+     -3867.73,
+     2594.41
+    ],
+    [
+     -3866.84,
+     2592.68
+    ],
+    [
+     -3851.27,
+     2600.82
+    ],
+    [
+     -3851.0,
+     2600.31
+    ],
+    [
+     -3847.36,
+     2601.82
+    ],
+    [
+     -3850.72,
+     2609.59
+    ],
+    [
+     -3870.35,
+     2599.48
+    ]
+   ],
+   "base": 24.21,
+   "top": 35.14,
+   "addr": "Počerny 10",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": -3859.59,
+  "y": 2600.76,
+  "a": -2.7029,
+  "L": 23.56,
+  "W": 8.46
+ },
+ "z": 24.81
+}
