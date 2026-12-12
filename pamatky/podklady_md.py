@@ -101,6 +101,13 @@ def run(slug):
         o.append(f'- `fotky/` – {len(Z)} fotek z Wikimedia Commons (`fotky/_arch.jpg` kontaktní arch, `fotky/zdroje.json` autoři a licence):')
         for z in Z:
             o.append(f"  - `{z['soubor']}` {z['nazev']} – {z['autor'][:60] or '?'}, {z['licence']}")
+    PX = ld(os.path.join(d, 'panoramax', 'zdroje.json'), [])
+    if PX:
+        o.append(f'- `panoramax/` – {len(PX)} fotek z ulice z Panoramaxu (otevřená obdoba Street View; `panoramax/_arch.jpg`, '
+                 '`panoramax/zdroje.json` autoři a licence). Stavba bývá dál nebo z boku, berte je jako doplněk k Commons:')
+        for z in PX:
+            o.append(f"  - `{z['soubor']}` {z['vzdalenost_m']} m od stavby{', výřez z 360°' if z.get('360') else ''}, "
+                     f"{z.get('datum', '')} – {(z.get('autor') or '?')[:60]}, {z.get('licence')}")
     vf, fs = vlastni_fotky(slug, P.get('nazev'))
     if fs: o.append(f"- **Vlastní fotky uživatele (nejlepší reference):** `{vf}`: " + ', '.join(fs[:20]) + (' …' if len(fs) > 20 else ''))
     else: o.append('- Vlastní fotky: zatím nejsou (uživatel je může dát do `fotky/' + slug + '/`)')
