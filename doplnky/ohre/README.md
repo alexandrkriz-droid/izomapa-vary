@@ -39,3 +39,4 @@ Stav: hotovo 13. 12. 2026, otestováno lokálně (data, lať, karta, simulace, z
 - `overlay_hook.py` z polygonů udělá buňky 3 × 3 m (řádky úseků) a vynechá buňky schované pod lesem (maska lesa z doplňku vody).
 - V prohlížeči se buňky počítají po blocích 80 × 80 m jen na obrazovce (limit 8 ms na snímek) a vynechají se zakryté domem nebo stromem (`api.isHidden`), takže voda obtéká domy. Zdálky se kreslí hotové obrázky bloků, zblízka buňky.
 - Ukazuje rozsah (kam voda dosáhne), ne hloubku.
+- Simulace stupně ukazuje odhad stavu a průtoku pro stupeň (střed pásma mezi hranicemi ČHMÚ, u 3. stupně kus nad hranicí; voda stoupá 4/8/12 cm/h); skutečné měření zůstává pod tím.

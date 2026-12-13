@@ -163,6 +163,13 @@
           ${F.length ? `<text x="${W - 2}" y="${Hh + 11}" font-size="9" fill="#666" text-anchor="end">předpověď</text>` : ''}</svg>`;
       }
 
+      // simulovaný stupeň: stav a průtok uprostřed pásma stupně podle hranic ČHMÚ (u 3. stupně kus nad hranicí), voda stoupá
+      const simHodnoty = (s) => {
+        const i = s.sim - 1, H = s.spa_cm || [], Q = s.spa_q || [];
+        if (!(s.sim >= 1) || H[i] == null) return null;
+        const mez = (A) => (A[i] == null ? null : A[i + 1] != null ? (A[i] + A[i + 1]) / 2 : A[i] + (A[i] - (A[i - 1] ?? A[i] * 0.85)) / 2);
+        return { h: Math.round(mez(H)), q: mez(Q), tr: 4 * s.sim };
+      };
       function karta(s) {
         if (!$('card')) return;
         otevrena = s;
@@ -170,12 +177,14 @@
         const trTxt = tr == null ? '' : Math.abs(tr) < 0.5 ? ', drží se' : tr > 0 ? `, stoupá ${cis(tr)} cm/h` : `, klesá ${cis(-tr)} cm/h`;
         $('cardTitle').textContent = `${s.tok} – ${s.nazev}`;
         $('cardText').textContent = zaplava ? `Rozliv: modrá plocha je oficiální záplavové území – ${ZAPL[zaplava]} na všech tocích v mapě. Ukazuje, kam by voda dosáhla; skutečná data jsou níž.`
-          : s.sim != null ? `Simulace: takhle by mapa vypadala při stavu „${STUPNE[st].txt}“. Skutečná data jsou níž.` : `Stav: ${STUPNE[st].txt}.`;
+          : s.sim != null ? `Simulace: takhle by mapa vypadala při stavu „${STUPNE[st].txt}“. Stav a průtok jsou odhad pro tento stupeň podle hranic ČHMÚ, skutečné měření je níž.` : `Stav: ${STUPNE[st].txt}.`;
         $('cardText').hidden = false;
         const spa = (s.spa_cm || []).filter((v) => v != null);
+        const sh = simHodnoty(s);
         const rows = [
-          ['Vodní stav', h ? `${cis(h[1])} cm${trTxt}` : null],
-          ['Průtok', q ? `${cis(q[1], 1)} m³/s` : null],
+          ...(sh ? [['Vodní stav (simulace)', `${cis(sh.h)} cm, stoupá ${cis(sh.tr)} cm/h`], ['Průtok (simulace)', sh.q != null ? `${cis(sh.q, 0)} m³/s` : 'stanice nemá hranice průtoku']] : []),
+          [sh ? 'Skutečný stav' : 'Vodní stav', h ? `${cis(h[1])} cm${trTxt}` : null],
+          [sh ? 'Skutečný průtok' : 'Průtok', q ? `${cis(q[1], 1)} m³/s` : null],
           ['Teplota vody', th ? `${cis(th[1], 1)} °C` : null],
           ['Povodňové stupně', spa.length ? spa.map((v) => `${v}`).join(' / ') + ' cm' : 'stanice je nemá'],
           ['Měřeno', h ? new Date(h[0]).toLocaleString('cs-CZ', { day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'data nejsou k dispozici'],
@@ -241,8 +250,8 @@
           ctx.fillStyle = `rgba(${rgb.join(',')},0.85)`; ctx.fillRect(x, y + LH - wh + wave, LW, wh - wave);
           ctx.fillStyle = 'rgba(255,255,255,0.7)'; ctx.fillRect(x, y + LH - wh + wave, LW, k);
           if (view.sx > 0.45) {
-            const tr = trend(s), sip = tr == null || Math.abs(tr) < 0.5 ? '' : tr > 0 ? ' ▲' : ' ▼';
-            const txt = h == null ? '–' : `${cis(h)} cm${sip}`;
+            const sh = simHodnoty(s), tr = sh ? sh.tr : trend(s), sip = tr == null || Math.abs(tr) < 0.5 ? '' : tr > 0 ? ' ▲' : ' ▼';
+            const txt = sh ? `${cis(sh.h)} cm${sip}` : h == null ? '–' : `${cis(h)} cm${sip}`;
             ctx.font = `bold ${8 + 2 * k}px monospace`; ctx.textAlign = 'center';
             ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(20,24,28,0.9)'; ctx.strokeText(txt, sx, y - 3);
             ctx.fillStyle = st === 0 || st === 'nic' ? '#fff' : `rgb(${rgb.join(',')})`; ctx.fillText(txt, sx, y - 3);
