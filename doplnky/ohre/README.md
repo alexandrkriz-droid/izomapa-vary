@@ -31,3 +31,11 @@ Doplněk ukazuje v mapě aktuální stav vody na třech stanicích ČHMÚ:
 ČHMÚ, otevřená data (https://opendata.chmi.cz/hydrology/now/). Odkaz je v kartě. Stupeň SPA4 z metadat ČHMÚ se nezobrazuje (význam nejasný).
 
 Stav: hotovo 13. 12. 2026, otestováno lokálně (data, lať, karta, simulace, záře toku).
+
+## Rozliv povodně podle záplavových území (od 13. 12. 2026)
+- V kartě stanice tlačítka **Rozliv povodně: 5letá / 20letá / 100letá**. Zaplaví se oficiální záplavové území na všech tocích v mapě (Ohře, Teplá, Rolava, Chodovský, Vitický a Vlčí potok).
+- Data: **VÚV TGM, ISVS Voda** (ags.vuv.cz, služba `isvs_voda/isvs_voda`, vrstvy ZaplavUzemi_Q5/Q20/Q100). Podmínka užití: uvést zdroj (metadata CZ-VUV-MD-ZaplavUzemi) – odkaz je v kartě.
+- Stažení a oříznutí na mapu: `nastroje/zaplavy.py` → `assets/doplnky/ohre_zaplavy.json` (lat/lon polygony).
+- `overlay_hook.py` z polygonů udělá buňky 3 × 3 m (řádky úseků) a vynechá buňky schované pod lesem (maska lesa z doplňku vody).
+- V prohlížeči se buňky počítají po blocích 80 × 80 m jen na obrazovce (limit 8 ms na snímek) a vynechají se zakryté domem nebo stromem (`api.isHidden`), takže voda obtéká domy. Zdálky se kreslí hotové obrázky bloků, zblízka buňky.
+- Ukazuje rozsah (kam voda dosáhne), ne hloubku.

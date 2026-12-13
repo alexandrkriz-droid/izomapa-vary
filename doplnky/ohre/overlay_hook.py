@@ -27,6 +27,63 @@ def _reky(names: set[str], xy) -> dict[str, list[list[list[float]]]]:
     return out
 
 
+CELL = 3.0   # m, buňka rozlivu
+
+
+def _vody_les():
+    """maska lesa z doplňku vody (les z dat mapy ∩ koruny z ortofota) – sdílená, ať se počítá stejně"""
+    import importlib.util
+    from pathlib import Path
+    p = Path(__file__).resolve().parent.parent / 'vody' / 'overlay_hook.py'
+    spec = importlib.util.spec_from_file_location('_vody_hook', p)
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    return m._les(), m._PAS
+
+
+def _rozliv(z: dict) -> dict:
+    """Záplavová území -> buňky 3 × 3 m v souřadnicích mapy, po řádcích jako úseky [y, i0, i1, i0, i1 …]
+    (x = (i + 0.5) * CELL). Vynechá buňky, které v mapě zakrývá les (na buňce nebo v pásu před ní k divákovi)."""
+    import numpy as np
+    import shapely
+    import geo
+    les, pas = _vody_les()
+    polys = {}
+    for k, P in z.get('urovne', {}).items():
+        gs = []
+        for p in P:
+            rings = [np.column_stack(geo.to_local([c[1] for c in r], [c[0] for c in r])) for r in p]
+            gs.append(shapely.Polygon(rings[0], rings[1:]).buffer(0))
+        polys[k] = shapely.union_all(gs) if gs else None
+    vse = polys.get('q100') or shapely.union_all([g for g in polys.values() if g is not None])
+    x0, y0, x1, y1 = vse.bounds
+    xs = (np.arange(np.floor(x0 / CELL), np.ceil(x1 / CELL)) + 0.5) * CELL
+    ys = (np.arange(np.floor(y0 / CELL), np.ceil(y1 / CELL)) + 0.5) * CELL
+    X, Y = np.meshgrid(xs, ys)
+    X, Y = X.ravel(), Y.ravel()
+    shapely.prepare(vse)
+    m = shapely.contains_xy(vse, X, Y)
+    X, Y = X[m], Y[m]
+    dx = np.array([d[0] for d in pas]); dy = np.array([d[1] for d in pas])
+    pred = les((X[:, None] + dx).ravel(), (Y[:, None] + dy).ravel()).reshape(len(X), len(pas)).sum(1) >= 2
+    ok = ~(les(X, Y) | pred)
+    print('ohře: rozliv buněk', int(m.sum()), 'z toho pod lesem', int((~ok).sum()))
+    out = {}
+    for k, g in polys.items():
+        if g is None: continue
+        shapely.prepare(g)
+        sel = ok & shapely.contains_xy(g, X, Y)
+        I = np.floor(X[sel] / CELL).astype(int); J = np.floor(Y[sel] / CELL).astype(int)
+        rows = []
+        for j in np.unique(J):
+            ii = np.sort(I[J == j])
+            br = np.where(np.diff(ii) > 1)[0]
+            st = np.concatenate([[ii[0]], ii[br + 1]]); en = np.concatenate([ii[br], [ii[-1]]])
+            rows.append([int(j)] + [int(v) for p in zip(st, en) for v in p])
+        out[k] = rows
+        print('ohře: rozliv', k, 'buněk', int(sel.sum()), 'řádků', len(rows))
+    return {'c': CELL, 'urovne': out}
+
+
 def build_overlay(ctx: dict[str, Any]) -> dict[str, Any] | bool:
     f = ctx['data_file']
     if not f.is_file():
@@ -41,4 +98,9 @@ def build_overlay(ctx: dict[str, Any]) -> dict[str, Any] | bool:
                    'img': xy(s['lat'], s['lon'])})
     reky = _reky({s['reka_osm'] for s in raw['stanice'] if s.get('reka_osm')}, xy)
     print('ohře: stanic', len(st), 'úseků řek', {k: len(v) for k, v in reky.items()})
-    return {'api': raw.get('api', '/api/ohre'), 'obnova_min': raw.get('obnova_min', 10), 'zdroj': raw.get('zdroj'), 'stanice': st, 'reky': reky}
+    out = {'api': raw.get('api', '/api/ohre'), 'obnova_min': raw.get('obnova_min', 10), 'zdroj': raw.get('zdroj'), 'stanice': st, 'reky': reky}
+    zf = f.with_name('ohre_zaplavy.json')                  # záplavová území Q5/Q20/Q100 (nastroje/zaplavy.py)
+    if zf.is_file():
+        z = json.loads(zf.read_text(encoding='utf-8'))
+        out['zaplavy'] = {'zdroj': z.get('zdroj'), 'odkaz': z.get('odkaz'), **_rozliv(z)}
+    return out

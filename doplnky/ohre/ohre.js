@@ -27,6 +27,85 @@
       const S = D.stanice.map((s) => ({ ...s, data: null, sim: null }));
       let on = true, drawn = [], otevrena = null;
 
+      // --- rozliv podle oficiálních záplavových území (Q5/Q20/Q100, VÚV TGM) ---
+      // Plocha se rozdělí na buňky 3 × 3 m; nakreslí se jen buňky, kde je zem v mapě vidět (ne pod domem,
+      // stromem ani za nimi), takže voda obtéká domy. Kontrola zakrytí je drahá, proto se počítá po blocích
+      // 80 × 80 m jen v tom, co je na obrazovce, s časovým limitem na snímek: voda se postupně „rozlévá“.
+      const ZAPL = { q5: 'pětiletá voda (Q5)', q20: 'dvacetiletá voda (Q20)', q100: 'stoletá voda (Q100)' };
+      const C = D.zaplavy?.c || 3, BL = 80, BSC = 4;                                           // buňka m, blok m, zmenšení obrázku bloku
+      const zaplCache = {};
+      let zaplava = null;
+      function pripravZaplavu(key) {                                            // jen rychlé: buňky do bloků
+        if (zaplCache[key]) return zaplCache[key];
+        const bloky = new Map();
+        for (const R of D.zaplavy?.urovne?.[key] || []) {                       // řádek: [j, i0, i1, i0, i1 …], buňky už bez lesa
+          const y = (R[0] + 0.5) * C;
+          for (let k = 1; k + 1 < R.length; k += 2) {
+            for (let i = R[k]; i <= R[k + 1]; i++) {
+              const x = (i + 0.5) * C;
+              const id = Math.floor(x / BL) + ',' + Math.floor(y / BL);
+              let b = bloky.get(id);
+              if (!b) bloky.set(id, (b = { xy: [], F: null, cv: null, ib: [1e9, 1e9, -1e9, -1e9] }));
+              b.xy.push(x, y);
+              const [u, v] = api.toImg(x, y, api.gz(x, y)), ib = b.ib;
+              if (u < ib[0]) ib[0] = u; if (v < ib[1]) ib[1] = v; if (u > ib[2]) ib[2] = u; if (v > ib[3]) ib[3] = v;
+            }
+          }
+        }
+        return (zaplCache[key] = { bloky: [...bloky.values()], hotovo: 0 });
+      }
+      function spocitejBlok(b) {                                                // drahé: zakrytí + obrázek bloku
+        const out = [], h = C / 2 + 0.15;
+        for (let i = 0; i < b.xy.length; i += 2) {
+          const x = b.xy[i], y = b.xy[i + 1], z = api.gz(x, y) + 0.2;
+          if (api.isHidden(x, y, z)) continue;
+          const a = api.toImg(x - h, y - h, z), c = api.toImg(x + h, y - h, z), d = api.toImg(x + h, y + h, z), e = api.toImg(x - h, y + h, z);
+          out.push(a[0], a[1], c[0], c[1], d[0], d[1], e[0], e[1]);
+        }
+        b.F = new Float32Array(out); b.xy = null;
+        if (!b.F.length) return;
+        const [ix0, iy0, ix1, iy1] = b.ib, p = 12;
+        const cv = document.createElement('canvas');
+        cv.width = Math.ceil((ix1 - ix0 + 2 * p) / BSC); cv.height = Math.ceil((iy1 - iy0 + 2 * p) / BSC);
+        const g = cv.getContext('2d'); g.fillStyle = 'rgb(56,124,204)'; g.beginPath();
+        const F = b.F;
+        for (let i = 0; i < F.length; i += 8) {
+          for (let k = 0; k < 8; k += 2) { const u = (F[i + k] - ix0 + p) / BSC, v = (F[i + k + 1] - iy0 + p) / BSC; k ? g.lineTo(u, v) : g.moveTo(u, v); }
+          g.closePath();
+        }
+        g.fill();
+        b.cv = cv; b.o = [ix0 - p, iy0 - p];
+      }
+      function kresliZaplavu(ctx, view, t) {
+        const Z = pripravZaplavu(zaplava), t0 = performance.now();
+        const vid = (b) => view.vis((b.ib[0] + b.ib[2]) / 2, (b.ib[1] + b.ib[3]) / 2, Math.max(b.ib[2] - b.ib[0], b.ib[3] - b.ib[1]) / 2 + 20);
+        for (const b of Z.bloky) {                                              // nejdřív bloky na obrazovce, do 8 ms
+          if (b.F || !vid(b)) continue;
+          spocitejBlok(b); Z.hotovo++;
+          if (performance.now() - t0 > 8) break;
+        }
+        ctx.save(); ctx.globalAlpha = 0.5 + 0.08 * Math.sin(t * 1.6);
+        const zblizka = view.sx * BSC > 2.5;
+        if (zblizka) { ctx.fillStyle = 'rgb(56,124,204)'; ctx.beginPath(); }
+        else ctx.imageSmoothingEnabled = true;
+        for (const b of Z.bloky) {
+          if (!b.F || !b.F.length || !vid(b)) continue;
+          if (zblizka) {
+            const F = b.F;
+            for (let i = 0; i < F.length; i += 8) {
+              for (let k = 0; k < 8; k += 2) { const [u, v] = view.toScreen(F[i + k], F[i + k + 1]); k ? ctx.lineTo(u, v) : ctx.moveTo(u, v); }
+              ctx.closePath();
+            }
+          } else {
+            const [sx, sy] = view.toScreen(b.o[0], b.o[1]);
+            ctx.drawImage(b.cv, sx, sy, b.cv.width * BSC * view.sx, b.cv.height * BSC * view.sx);
+          }
+        }
+        if (zblizka) ctx.fill();
+        ctx.restore();
+        if (Z.hotovo < Z.bloky.length) api.requestRedraw?.();
+      }
+
       const stupen = (s) => {
         if (s.sim != null) return s.sim;
         const h = posledni(s.data?.H)?.[1];
@@ -90,7 +169,8 @@
         const st = stupen(s), h = posledni(s.data?.H), q = posledni(s.data?.Q), th = posledni(s.data?.TH), tr = trend(s);
         const trTxt = tr == null ? '' : Math.abs(tr) < 0.5 ? ', drží se' : tr > 0 ? `, stoupá ${cis(tr)} cm/h` : `, klesá ${cis(-tr)} cm/h`;
         $('cardTitle').textContent = `${s.tok} – ${s.nazev}`;
-        $('cardText').textContent = s.sim != null ? `Simulace: takhle by mapa vypadala při stavu „${STUPNE[st].txt}“. Skutečná data jsou níž.` : `Stav: ${STUPNE[st].txt}.`;
+        $('cardText').textContent = zaplava ? `Rozliv: modrá plocha je oficiální záplavové území – ${ZAPL[zaplava]} na všech tocích v mapě. Ukazuje, kam by voda dosáhla; skutečná data jsou níž.`
+          : s.sim != null ? `Simulace: takhle by mapa vypadala při stavu „${STUPNE[st].txt}“. Skutečná data jsou níž.` : `Stav: ${STUPNE[st].txt}.`;
         $('cardText').hidden = false;
         const spa = (s.spa_cm || []).filter((v) => v != null);
         const rows = [
@@ -103,9 +183,15 @@
         $('cardDl').innerHTML = rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('') + (h ? `<dt>24 h</dt><dd>${graf(s)}</dd>` : '');
         const sim = spa.length ? `<span style="display:block;margin:6px 0 2px">Simulace povodně:</span>` +
           [['vyp', null], ['1.', 1], ['2.', 2], ['3.', 3]].map(([t, v]) => `<button type="button" data-ohre-sim="${v ?? ''}"${s.sim === v ? ' aria-pressed="true" style="font-weight:bold"' : ''}>${t}</button>`).join(' ') : '';
-        $('cardLinks').innerHTML = `${sim}<a href="https://opendata.chmi.cz/hydrology/now/" target="_blank" rel="noopener" style="display:block;margin-top:6px">Zdroj: ČHMÚ, otevřená data</a>`;
+        const zap = D.zaplavy?.urovne ? `<span style="display:block;margin:6px 0 2px">Rozliv povodně (záplavové území):</span>` +
+          [['vyp', ''], ['5letá', 'q5'], ['20letá', 'q20'], ['100letá', 'q100']].map(([t, v]) => `<button type="button" data-ohre-zapl="${v}"${(zaplava || '') === v ? ' aria-pressed="true" style="font-weight:bold"' : ''}>${t}</button>`).join(' ') : '';
+        $('cardLinks').innerHTML = `${sim}${zap}<a href="https://opendata.chmi.cz/hydrology/now/" target="_blank" rel="noopener" style="display:block;margin-top:6px">Zdroj: ČHMÚ, otevřená data</a>` +
+          (D.zaplavy ? `<a href="${esc(D.zaplavy.odkaz || 'https://heis.vuv.cz/')}" target="_blank" rel="noopener" style="display:block">Záplavová území: VÚV TGM, ISVS Voda</a>` : '');
         $('cardLinks').querySelectorAll('[data-ohre-sim]').forEach((b) => b.addEventListener('click', (e) => {
           e.stopPropagation(); const v = b.dataset.ohreSim; s.sim = v === '' ? null : Number(v); karta(s);
+        }));
+        $('cardLinks').querySelectorAll('[data-ohre-zapl]').forEach((b) => b.addEventListener('click', (e) => {
+          e.stopPropagation(); zaplava = b.dataset.ohreZapl || null; karta(s);
         }));
         $('card').hidden = false;
       }
@@ -121,6 +207,8 @@
       offs.push(api.onFrame((ctx, view, t) => {
         drawn = [];
         if (!on) return;
+        // 0) rozliv podle záplavového území
+        if (zaplava) kresliZaplavu(ctx, view, t);
         // 1) rozsvícený tok při povodňovém stupni
         for (const s of S) {
           const st = stupen(s); if (!(st >= 1)) continue;
