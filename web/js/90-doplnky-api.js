@@ -34,6 +34,7 @@
     toImg: (x, y, h = 0) => toImg(x, y, h),
     imgToWorld: (ix, iy) => imgToWorld(ix, iy),
     gz: (x, y) => gz(x, y),
+    isHidden: (x, y, z) => { const [ix, iy] = toImg(x, y, z); return occluded(ix, iy, depth(x, y, z)) || svetloSkryte(x, y, z); },   // bod světa zakrytý domem nebo stromem
     latLonToWorld: (lat, lon) => [(lon - cam.lon0) * cam.kx, (lat - cam.lat0) * cam.ky],
     worldToLatLon: (x, y) => { const [lon, lat] = lonlat(x, y); return [lat, lon]; },
     latLonToImg: (lat, lon, hOffset = 0) => { const x = (lon - cam.lon0) * cam.kx, y = (lat - cam.lat0) * cam.ky; return toImg(x, y, gz(x, y) + hOffset); },

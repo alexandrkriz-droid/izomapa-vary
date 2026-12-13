@@ -9,3 +9,8 @@
 - Popisky se navzájem nepřekrývají; u toku se popisek dá tam, kde je tok na obrazovce, nejvýš jednou za ~480 px.
 - Stav 13. 12. 2026: 10 ploch (Novorolský, Koupaliště Rolava, Božičanský, Krach, Kyselák, Březovský, Malé Versailles, Linhart, Ovčí, Luční)
   a 8 toků (Ohře, Teplá, Rolava, Chodovský, Vitický, Vlčí, Sadovský, Borský potok). Chybějící jméno se doplní v OpenStreetMap.
+
+## Úprava 13. 12. 2026 (podle Alexe)
+- Popisek toku má pevné místo na řece: kandidáti po násobcích kroku v metrech podél toku, krok se mění jen se zoomem → při posunu mapy se nehýbe.
+- Popisek jen tam, kde je řeka v celé délce popisku vidět: ne za lesem (lesní plochy z dat × koruny z ortofota `build/les_maska.png`, pás 2–14 m k divákovi, počítá overlay_hook), ne za stromem ani domem (`api.isHidden`, nová funkce jádra v `web/js/90-doplnky-api.js`), jen na rovném kusu.
+- Popisují se jen řeky, které mapa kreslí (Ohře, Teplá, Rolava); potoky mapa nekreslí (mesto.json `potoky`), zatrubněné úseky se vynechávají.

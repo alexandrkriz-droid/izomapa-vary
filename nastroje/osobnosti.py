@@ -18,6 +18,26 @@ POSTAVY = {'goethe': {'kabat': [54, 84, 140], 'klobouk': [40, 40, 46]},
            'karel-iv': {'kabat': [150, 36, 44], 'klobouk': [222, 180, 60]}}
 
 
+# zastavení, která mají v mapě vlastní model: bod zastavení = poloha modelu (pamatky/<slug>.json), ať číslo stojí na správném domě
+MODELY = {
+    ('goethe', 'Dům U Tří mouřenínů'): 'dum-u-tri-moureninu', ('goethe', 'Dům Mozart'): 'dum-mozart',
+    ('goethe', 'Dům Bílý zajíc'): 'dum-bily-zajic', ('goethe', 'Dům Elefant'): 'lazensky-dum-elefant',
+    ('goethe', 'Dům Madrid'): 'dum-madrid', ('goethe', 'Busta J. W. Goetha'): 'busta-j-w-goetha',
+    ('petr-veliky', 'Dům Petr ('): 'dum-petr', ('petr-veliky', 'Dům Petr Veliký'): 'dum-petr-veliky',
+    ('petr-veliky', 'Petrova výšina'): 'busta-cara-petra-velikeho',
+    ('karel-iv', 'Jelení skok'): 'socha-kamzika', ('karel-iv', 'Zámecká věž'): 'zamecka-vez',
+    ('karel-iv', 'Socha Karla IV.'): 'socha-karla-iv',
+}
+
+
+def poloha(oid, z):
+    for (o, nazev), slug in MODELY.items():
+        if o == oid and z['nazev'].startswith(nazev):
+            p = json.loads((ROOT / 'pamatky' / f'{slug}.json').read_text(encoding='utf-8'))
+            return p['lat'], p['lon']
+    return z['lat'], z['lon']
+
+
 def main():
     src = json.loads((ROOT / 'podklady-soukrome/obsah/osobnosti.json').read_text(encoding='utf-8'))
     G = graf()
@@ -27,6 +47,7 @@ def main():
             continue
         snapy, zast = [], []
         for z in o['zastaveni']:
+            z = {**z}; z['lat'], z['lon'] = poloha(o['id'], z)
             n, d = nejblizsi(G, (z['lat'], z['lon']))
             if d > 60:
                 print(f"  ! {o['id']}: {z['nazev']} je {d:.0f} m od cesty")

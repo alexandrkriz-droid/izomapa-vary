@@ -1,0 +1,29 @@
+{
+ "nazev": "Kříž na Petrově výšině",
+ "skupina": "29. várka: kříž na Petrově výšině",
+ "druh": "drobná památka (bez budovy)",
+ "lat": 50.222771,
+ "lon": 12.879423,
+ "typ": [
+  "kříž"
+ ],
+ "oids": [],
+ "text": "Kříž na vyhlídce Petrova výšina nad bustou cara Petra Velikého; podle pověsti do dřevěného kříže vyryl car iniciály.",
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1248.27,
+  947.73
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 1248.27,
+  "y": 947.73,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 76.11
+}

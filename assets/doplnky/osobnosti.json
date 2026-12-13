@@ -21,11 +21,11 @@
      46
     ]
    },
-   "delka_km": 1.09,
+   "delka_km": 1.11,
    "cara": [
     [
-     50.222665,
-     12.882176
+     50.222656,
+     12.882181
     ],
     [
      50.222553,
@@ -112,12 +112,20 @@
      12.881029
     ],
     [
-     50.221776,
-     12.880938
+     50.221827,
+     12.88105
     ],
     [
-     50.221683,
-     12.881001
+     50.221795,
+     12.881082
+    ],
+    [
+     50.221827,
+     12.88105
+    ],
+    [
+     50.221842,
+     12.881029
     ],
     [
      50.221776,
@@ -352,16 +360,20 @@
      12.883689
     ],
     [
-     50.217886,
-     12.883839
+     50.217908,
+     12.884193
+    ],
+    [
+     50.217882,
+     12.8843
     ]
    ],
    "zastaveni": [
     {
      "nazev": "Dům U Tří mouřenínů (Zu den drei Mohren, zvaný Goethův dům)",
      "adresa": "Tržiště 377/25",
-     "lat": 50.2226653,
-     "lon": 12.882176,
+     "lat": 50.2226558305,
+     "lon": 12.8821810535,
      "rok": "1806–1820 (devět pobytů)",
      "zdroj": "https://cs.wikipedia.org/wiki/Dům_U_Tří_mouřenínů",
      "text": "Goethovo nejoblíbenější ubytování: v letech 1806–1820 tu u rodiny cínaře Heilingöttera bydlel devětkrát. Dnešní secesní dům je z let 1909–1910, ale zachoval původní vyřezávané dveře s deskou „Těmito dveřmi vstupoval Goethe“. V roce 1812, kdy tu Goethe pobýval, se v Karlových Varech naposledy setkal s Beethovenem.",
@@ -390,8 +402,8 @@
     {
      "nazev": "Dům Elefant (Zlatý elefant / Goldener Elephant)",
      "adresa": "Stará louka 343/30",
-     "lat": 50.2216834,
-     "lon": 12.8810007,
+     "lat": 50.2217953842,
+     "lon": 12.88108197,
      "rok": "1786",
      "zdroj": "https://cs.wikipedia.org/wiki/Busta_Johanna_Wolfganga_Goetha_(Karlovy_Vary)",
      "text": "V roce 1786 oslavil Goethe „u Elefanta“ své 37. narozeniny. Dům s kavárnou patřil k společenským centrům Staré louky; dnešní secesní budova pochází z let 1913–1914.",
@@ -405,17 +417,17 @@
      "rok": "1795",
      "zdroj": "https://cs.wikipedia.org/wiki/Dům_Bílý_zajíc",
      "text": "Na třetí návštěvu v roce 1795 přijel Goethe kvůli obnoveným bolestem ledvin. Podle článků o goethovských domech tehdy bydlel na místě dnešního domu Madrid, přestavěného v letech 1870–1871. Zdroje se tu ale rozcházejí: podle jiného pramene bydlel v domě U Zeleného papouška.",
-     "i": 27
+     "i": 29
     },
     {
      "nazev": "Busta J. W. Goetha na Goethově stezce",
      "adresa": "Goethova stezka (levý břeh Teplé u Galerie umění)",
-     "lat": 50.2178862,
-     "lon": 12.8838394,
+     "lat": 50.2178818,
+     "lon": 12.8843,
      "rok": "busta 1883, na tomto místě od 1952",
      "zdroj": "https://cs.wikipedia.org/wiki/Busta_Johanna_Wolfganga_Goetha_(Karlovy_Vary)",
      "text": "Mramorovou bustu od sochaře Adolfa Donndorfa odhalilo město v roce 1883 jako připomínku Goethových třinácti pobytů. Po válce ji úřady v roce 1946 odstranily jako „německou“ památku; na novém podstavci se vrátila v roce 1952. Části původního podstavce našel bagr v roce 2014 a od 2018 stojí poblíž.",
-     "i": 82
+     "i": 85
     }
    ]
   },
@@ -437,11 +449,15 @@
      34
     ]
    },
-   "delka_km": 1.58,
+   "delka_km": 1.65,
    "cara": [
     [
-     50.225704,
-     12.882275
+     50.22582,
+     12.88227
+    ],
+    [
+     50.225752,
+     12.88197
     ],
     [
      50.225606,
@@ -632,8 +648,8 @@
      12.880078
     ],
     [
-     50.221285,
-     12.880151
+     50.221397,
+     12.880233
     ],
     [
      50.221076,
@@ -892,16 +908,20 @@
      12.879264
     ],
     [
-     50.222863,
-     12.879297
+     50.222782,
+     12.879323
+    ],
+    [
+     50.222822,
+     12.879351
     ]
    ],
    "zastaveni": [
     {
      "nazev": "Dům Petr (dříve hostinec U Zlatého vola, Petter)",
      "adresa": "Vřídelní 86/15",
-     "lat": 50.2257039,
-     "lon": 12.8822754,
+     "lat": 50.22582,
+     "lon": 12.88227,
      "rok": "1711 (připomínka)",
      "zdroj": "https://www.karlovyvary.cz/en/peter-house",
      "text": "Hrázděný dům naproti Mlýnské kolonádě patří k nejstarším v Karlových Varech. Bronzová deska s portrétem cara od Miroslava Zahrádky připomíná, co se v roce 1711 odehrálo na protější straně ulice. Jméno Petr ale dům dostal až po roce 1945 počeštěním jména nájemce Johanna Pettera.",
@@ -915,27 +935,27 @@
      "rok": "1711",
      "zdroj": "https://cs.wikipedia.org/wiki/Dům_Petr",
      "text": "Car tu celý jeden den pomáhal zedníkům jako obyčejný pomocník při stavbě domu U Páva. Dům později musel být zbořen; připomíná ho jen deska na protějším domě Petr.",
-     "i": 2
+     "i": 3
     },
     {
      "nazev": "Dům Petr Veliký (Červený orel / Roter Adler; dříve Heydemannův dům)",
      "adresa": "Stará louka 338/42",
-     "lat": 50.221285,
-     "lon": 12.8801514,
+     "lat": 50.2213970398,
+     "lon": 12.8802326811,
      "rok": "1711–1712",
      "zdroj": "https://cs.wikipedia.org/wiki/Dům_Petr_Veliký",
      "text": "Na místě dnešního domu z let 1893–1894 stával barokní dům soustružníka Heydemanna. Tady car podle tradice vlastnoručně vysoustružil tři nohy k trojbokému karetnímu stolku.",
-     "i": 48
+     "i": 49
     },
     {
      "nazev": "Petrova výšina – busta cara a kříž",
      "adresa": "Petrova výšina nad Starou loukou (lázeňské lesy)",
-     "lat": 50.222863,
-     "lon": 12.8792968,
+     "lat": 50.2228217,
+     "lon": 12.8793512,
      "rok": "11. 11. 1712; busta 1877",
      "zdroj": "https://cs.wikipedia.org/wiki/Busta_Petra_Velikého_(Karlovy_Vary)",
      "text": "Podle vyprávění se car vsadil, že na neosedlaném selském koni vyjede skalnatým svahem bez cesty až ke kříži na vrcholu. Povedlo se mu to a do dřevěného kříže vyryl iniciály MSPI. Místo dostalo jméno Petrova výšina, v roce 1877 sem přibyla pískovcová busta od Tomáše Seidana.",
-     "i": 113
+     "i": 115
     }
    ]
   },
@@ -957,11 +977,19 @@
      60
     ]
    },
-   "delka_km": 1.08,
+   "delka_km": 1.1,
    "cara": [
     [
-     50.223223,
-     12.880817
+     50.223264,
+     12.880835
+    ],
+    [
+     50.223278,
+     12.880794
+    ],
+    [
+     50.223293,
+     12.880902
     ],
     [
      50.223226,
@@ -1100,8 +1128,8 @@
      12.883242
     ],
     [
-     50.223723,
-     12.88318
+     50.2237,
+     12.8832
     ],
     [
      50.223766,
@@ -1396,16 +1424,16 @@
      12.885714
     ],
     [
-     50.223549,
-     12.885642
+     50.223546,
+     12.885645
     ]
    ],
    "zastaveni": [
     {
      "nazev": "Jelení skok – socha kamzíka",
      "adresa": "skála nad Starou loukou (Pod Jelením skokem)",
-     "lat": 50.2232232,
-     "lon": 12.8808173,
+     "lat": 50.223264,
+     "lon": 12.880835,
      "rok": "pověst; socha 1851, bronzová kopie 1986",
      "zdroj": "https://cs.wikipedia.org/wiki/Jelení_skok_(Karlovy_Vary)",
      "text": "Podle pověsti tu před loveckou družinou Karla IV. skočil štvaný jelen ze skály, zatímco pes spadl do tůně s horkou vodou. Na skálu baron Lützow v roce 1851 tajně postavil kamzíka místo jelena – jako myslivec tvrdil, že takový skok zvládne jen kamzík.",
@@ -1414,12 +1442,12 @@
     {
      "nazev": "Zámecká věž (místo královského hradu)",
      "adresa": "Zámecký vrch 431/2 (věž nad Tržní kolonádou)",
-     "lat": 50.2237227,
-     "lon": 12.8831797,
+     "lat": 50.2237,
+     "lon": 12.8832,
      "rok": "cca 1358; pobyty 1370–1376",
      "zdroj": "https://cs.wikipedia.org/wiki/Zámecká_věž",
      "text": "Kolem roku 1358 tu dal Karel IV. postavit gotický hrad, kde v letech 1370–1376 několikrát pobýval. Hrad vyhořel v roce 1604 a na jeho místě vznikla v roce 1608 městská hláska, dnešní Zámecká věž.",
-     "i": 35
+     "i": 37
     },
     {
      "nazev": "Pramen Karla IV. na Tržní kolonádě",
@@ -1429,7 +1457,7 @@
      "rok": "reliéf (pramen zachycen 1769)",
      "zdroj": "https://cs.wikipedia.org/wiki/Pramen_Karla_IV.",
      "text": "Pramen nese Karlovo jméno a nad pramenní vázou visí bronzový reliéf „Objevení pramenů Karlem IV.“ od Adolfa Zörkela. Ukazuje celou legendu o založení města – lov, psa v horké tůni i císaře, který vodu sám vyzkoušel.",
-     "i": 45
+     "i": 47
     },
     {
      "nazev": "Vřídlo ve Vřídelní kolonádě",
@@ -1439,17 +1467,17 @@
      "rok": "pověst; privilegia 1370",
      "zdroj": "https://cs.wikipedia.org/wiki/Karlovy_Vary",
      "text": "Nejteplejší český pramen (73 °C) je ten, kolem kterého ve 14. století vzniklo stálé osídlení. Podle pověsti Karel IV. horkou vodu po poradě s lékaři vyzkoušel a nařídil místo osídlit. Doložené je, že roku 1370 městu udělil práva královského města.",
-     "i": 57
+     "i": 59
     },
     {
      "nazev": "Socha Karla IV. v sadech Jeana de Carro",
      "adresa": "sady Jeana de Carro (u vily Lützow)",
-     "lat": 50.2235495,
-     "lon": 12.8856418,
+     "lat": 50.2235463,
+     "lon": 12.8856452,
      "rok": "1858",
      "zdroj": "https://cs.wikipedia.org/wiki/Socha_Karla_IV._(Karlovy_Vary,_1858)",
      "text": "Kovovou sochu od Josefa Maxe odhalilo město 13. září 1858 při oslavách 500 let od založení Karlových Varů. Nejdřív ji koupil baron Lützow – tentýž, který postavil kamzíka na Jelením skoku.",
-     "i": 109
+     "i": 111
     }
    ]
   }
