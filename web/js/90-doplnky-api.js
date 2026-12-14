@@ -1,5 +1,6 @@
   window.Izomapa = {
     libs: pluginLibs,
+    udalost: (jmeno) => udalost(jmeno),   // počítadlo akcí (01-udalosti.js)
     registerLib(id, api) { if (id) pluginLibs[id] = api; },
     getLib: (id) => pluginLibs[id] ?? null,
     getPluginData: (id) => OV.doplnky?.[id]?.data ?? null,

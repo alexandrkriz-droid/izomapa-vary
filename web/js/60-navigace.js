@@ -11,7 +11,7 @@
     for (const p of placesAbc) {
       if (!shown(p.k)) continue;
       const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button'; b.textContent = p.name;
-      b.addEventListener('click', () => { goTo(p.xy[0], p.xy[1], 1.4); showCard({ title: p.name, text: p.text, lon: p.lon, lat: p.lat, k: p.k, rows: [] }); });
+      b.addEventListener('click', () => { udalost('misto'); goTo(p.xy[0], p.xy[1], 1.4); showCard({ title: p.name, text: p.text, lon: p.lon, lat: p.lat, k: p.k, rows: [] }); });
       li.appendChild(b); placesUl.appendChild(li);
     }
   };
@@ -40,7 +40,7 @@
       b.append(s1, s2); b.addEventListener('click', () => pick(r)); li.appendChild(b); ul.appendChild(li);
     });
   }
-  function pick(r) { r.go(); $('q').value = r.label; res = []; cur = -1; renderResults(); }
+  function pick(r) { udalost('hledani'); r.go(); $('q').value = r.label; res = []; cur = -1; renderResults(); }
   $('qClear').addEventListener('click', () => { const q = $('q'); q.value = ''; q.dispatchEvent(new Event('input')); q.focus(); });   // křížek v poli
   $('q').addEventListener('input', (e) => {
     const q = norm(e.target.value.trim());
@@ -78,7 +78,7 @@
     const ds = [...document.querySelectorAll('dialog[open]')]; if (ds.length) ds[ds.length - 1].close();
     uiPop = false;
   });
-  $('help').addEventListener('click', (e) => { e.stopPropagation(); $('helpDlg').showModal(); });
+  $('help').addEventListener('click', (e) => { e.stopPropagation(); udalost('napoveda'); $('helpDlg').showModal(); });
   $('helpClose').addEventListener('click', () => $('helpDlg').close());
   $('helpDlg').addEventListener('click', (e) => { if (e.target === $('helpDlg')) $('helpDlg').close(); });
   // přidání na plochu: návod podle zařízení; Chrome na Androidu a počítači nabídne rovnou svoje okno instalace
@@ -89,6 +89,7 @@
     addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); prompt = e; });
     addEventListener('appinstalled', () => { prompt = null; $('plochaBtn').hidden = true; $('plochaDlg').close(); });
     $('plochaBtn').addEventListener('click', () => {
+      udalost('plocha');
       $('plInstall').hidden = !prompt;
       document.querySelectorAll('#plochaDlg [data-os]').forEach((el) => { el.hidden = el.dataset.os !== os; });
       $('plochaDlg').showModal();                       // nad nápovědou; po zavření se vrátí do ní
@@ -99,6 +100,7 @@
   }
   // sdílení: odkaz obsahuje polohu, přiblížení, roční období a denní dobu (#zima-noc@50.77,15.06,0.8)
   async function share() {
+    udalost('sdileni');
     const tok = [{ spring: 'jaro', summer: 'leto', autumn: 'podzim', winter: 'zima' }[state.season]];
     if (state.night > 0.7) tok.push('noc'); else if (state.night > 0.25) tok.push('soumrak');
     const url = `${location.origin}${location.pathname}#${tok.join('-')}@${(location.hash.split('@')[1] || '')}`;

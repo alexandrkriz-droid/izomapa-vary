@@ -1,0 +1,62 @@
+{
+ "nazev": "Hasičská zbrojnice Březová",
+ "skupina": "30. várka: jih (Březová, Kolová, Svatošské skály)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.19768,
+ "lon": 12.87114,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "hasičská zbrojnice v Březové",
+ "typ": [
+  "hasičská zbrojnice"
+ ],
+ "oids": [
+  "73b976c9"
+ ],
+ "ctverec": [
+  0,
+  -1
+ ],
+ "bod": [
+  658.22,
+  -1826.68
+ ],
+ "budovy": [
+  {
+   "oid": "73b976c9-2ba0-438f-9f94-4bb8b17d6848",
+   "ring": [
+    [
+     667.51,
+     -1819.46
+    ],
+    [
+     658.38,
+     -1813.4
+    ],
+    [
+     649.34,
+     -1827.97
+    ],
+    [
+     658.66,
+     -1833.74
+    ]
+   ],
+   "base": 23.62,
+   "top": 29.25,
+   "addr": "Hamerská 170",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 658.52,
+  "y": -1823.57,
+  "a": 1.0155,
+  "L": 17.15,
+  "W": 10.96
+ },
+ "z": 24.22
+}

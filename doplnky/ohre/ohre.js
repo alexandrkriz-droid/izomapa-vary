@@ -171,6 +171,7 @@
         return { h: Math.round(mez(H)), q: mez(Q), tr: 4 * s.sim };
       };
       function karta(s) {
+        window.Izomapa?.udalost?.('ohre_karta');
         if (!$('card')) return;
         otevrena = s;
         const st = stupen(s), h = posledni(s.data?.H), q = posledni(s.data?.Q), th = posledni(s.data?.TH), tr = trend(s);
@@ -197,7 +198,7 @@
         $('cardLinks').innerHTML = `${sim}${zap}<a href="https://opendata.chmi.cz/hydrology/now/" target="_blank" rel="noopener" style="display:block;margin-top:6px">Zdroj: ČHMÚ, otevřená data</a>` +
           (D.zaplavy ? `<a href="${esc(D.zaplavy.odkaz || 'https://heis.vuv.cz/')}" target="_blank" rel="noopener" style="display:block">Záplavová území: VÚV TGM, ISVS Voda</a>` : '');
         $('cardLinks').querySelectorAll('[data-ohre-sim]').forEach((b) => b.addEventListener('click', (e) => {
-          e.stopPropagation(); const v = b.dataset.ohreSim; s.sim = v === '' ? null : Number(v); karta(s);
+          e.stopPropagation(); const v = b.dataset.ohreSim; s.sim = v === '' ? null : Number(v); if (s.sim) window.Izomapa?.udalost?.('ohre_simulace'); karta(s);
         }));
         $('cardLinks').querySelectorAll('[data-ohre-zapl]').forEach((b) => b.addEventListener('click', (e) => {
           e.stopPropagation(); zaplava = b.dataset.ohreZapl || null; karta(s);

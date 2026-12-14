@@ -1,0 +1,34 @@
+{
+ "nazev": "Busta Theodora Körnera (Březová)",
+ "skupina": "30. várka: jih (Březová, Kolová, Svatošské skály)",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.19696,
+ "lon": 12.87083,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "pomník básníka Theodora Körnera; zvětšit pro čitelnost",
+ "typ": [
+  "busta"
+ ],
+ "oids": [],
+ "ctverec": [
+  0,
+  -1
+ ],
+ "bod": [
+  636.14,
+  -1906.3
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 636.14,
+  "y": -1906.3,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 24.45
+}

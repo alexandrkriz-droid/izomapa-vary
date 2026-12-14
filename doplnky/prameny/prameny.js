@@ -49,6 +49,7 @@
       }
 
       function karta(p) {
+        window.Izomapa?.udalost?.('pramen');
         if (!$('card')) return;
         $('cardTitle').textContent = p.cislo ? `${p.cislo}. ${p.nazev}` : p.nazev;
         $('cardText').textContent = p.text || ''; $('cardText').hidden = !p.text;

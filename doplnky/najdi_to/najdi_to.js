@@ -783,6 +783,7 @@
         orderedQuestions = res.order.map((i) => lvl.questions[i]).filter(Boolean);
         currentQIdx = 0;
         gameRunning = true;
+        window.Izomapa?.udalost?.('kamzik_start_' + lvl.lvl);
         startTime = Date.now();
 
         $('gamePreStart').style.display = 'none';
@@ -832,6 +833,7 @@
         stopTimer();
         const elapsedSec = Math.max(1, Math.round((elapsedMs || (Date.now() - startTime)) / 1000));
         const lvl = data.levels[currentLvlIdx];
+        window.Izomapa?.udalost?.('kamzik_hotovo_' + lvl.lvl);
         const lidKey = String(lvl.lvl);
         const nextLvl = Number(lvl.lvl) + 1;
         if (nextLvl > (progress.unlocked || 1)) progress.unlocked = nextLvl;
@@ -866,6 +868,7 @@
         const lidKey = String(lvl.lvl);
         const allDone = data.levels.every((l) => progress.bestTimes?.[l.lvl] && savedTickets[String(l.lvl)]);
         const needFinishSubmit = allDone && !(oneAttemptOnly && progress.finishedSubmitted);
+        if (allDone) window.Izomapa?.udalost?.('kamzik_vse');
         $('gameNickTitle').textContent = allDone ? '🎉 Všechny úrovně splněny!' : `🏆 Úroveň ${lvl.lvl} dokončena!`;
         $('gameNickPrompt').textContent = allDone
           ? `Zvládl(a) jsi všechny úrovně (úroveň ${lvl.lvl} za ${formatTime(elapsedSec)})! Zadej přezdívku pro zápis do TOP 10 žebříčku a vystavení certifikátu:`

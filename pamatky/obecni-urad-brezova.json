@@ -1,0 +1,70 @@
+{
+ "nazev": "Obecní úřad Březová",
+ "skupina": "30. várka: jih (Březová, Kolová, Svatošské skály)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.1978,
+ "lon": 12.87129,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "obecní úřad v Březové u Karlových Varů",
+ "typ": [
+  "úřad"
+ ],
+ "oids": [
+  "b47efabb"
+ ],
+ "ctverec": [
+  0,
+  -1
+ ],
+ "bod": [
+  668.9,
+  -1813.41
+ ],
+ "budovy": [
+  {
+   "oid": "b47efabb-b6a4-4ae7-b164-710a5431f3fd",
+   "ring": [
+    [
+     675.62,
+     -1808.76
+    ],
+    [
+     664.07,
+     -1801.42
+    ],
+    [
+     659.59,
+     -1808.75
+    ],
+    [
+     660.73,
+     -1809.44
+    ],
+    [
+     658.38,
+     -1813.4
+    ],
+    [
+     668.78,
+     -1820.3
+    ]
+   ],
+   "base": 23.59,
+   "top": 36.65,
+   "addr": "Hamerská 104",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 666.43,
+  "y": -1810.86,
+  "a": -0.5661,
+  "L": 14.1,
+  "W": 13.41
+ },
+ "z": 24.19
+}

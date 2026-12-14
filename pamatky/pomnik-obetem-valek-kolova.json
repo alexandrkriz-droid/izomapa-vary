@@ -1,0 +1,34 @@
+{
+ "nazev": "Pomník obětem válek a bezpráví (Kolová)",
+ "skupina": "30. várka: jih (Březová, Kolová, Svatošské skály)",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.18664,
+ "lon": 12.9013,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "u kaple sv. Anny; zvětšit pro čitelnost",
+ "typ": [
+  "pomník"
+ ],
+ "oids": [],
+ "ctverec": [
+  1,
+  -1
+ ],
+ "bod": [
+  2806.69,
+  -3047.42
+ ],
+ "budovy": [],
+ "ram": {
+  "x": 2806.69,
+  "y": -3047.42,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 178.19
+}

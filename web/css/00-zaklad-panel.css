@@ -100,3 +100,10 @@ details summary { cursor: pointer; font-family: var(--display); font-size: .78re
 .about .author { color: var(--ink); }
 .about a, .card a { color: var(--ink); }
 
+/* Návštěvnost – jen v prohlížeči autora (localStorage izoNepocitat) */
+#nvObsah { font-size: .8rem; color: var(--muted); margin-top: 6px; }
+#nvObsah table { width: 100%; border-collapse: collapse; }
+#nvObsah td { padding: 2px 0; vertical-align: top; }
+#nvObsah td.n { text-align: right; color: var(--ink); font-weight: 700; padding-left: 8px; white-space: nowrap; }
+#nvObsah .nv-souhrn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 8px; text-align: center; }
+#nvObsah .nv-souhrn b { display: block; font-size: 1.1rem; color: var(--ink); }

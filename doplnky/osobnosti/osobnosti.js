@@ -89,6 +89,7 @@
       function akce(co) {
         if (co === 'start' && kartaPro) {
           const o = kartaPro;
+          window.Izomapa?.udalost?.('osobnost_' + o.id);
           chuze = { o, cil: 0, d: 0, stav: 'stoji', navstiveno: new Set([0]) };
           const [x, y] = o.zast[0].img; api.panTo(x, y, ZOOM, true);
           kartaZastaveni(o, 0);

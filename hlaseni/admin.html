@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hlášení nepřesností – administrace</title>
+<title>Administrace mapy – hlášení a statistiky</title>
 <meta name="robots" content="noindex">
 <style>
   :root { --bg: #1b2333; --panel: #232d42; --ink: #e9e6dc; --muted: #9aa3b5; --edge: #3a4660; --acc: #f2c66d; --bad: #e27a5c; }
@@ -46,6 +46,20 @@
   <div id="empty" class="empty" hidden>Žádná hlášení.</div>
   </section>
 
+  <section id="secStat">
+  <h1>Co lidé v mapě dělají</h1>
+  <p class="sub">Kolik návštěv (otevření mapy) danou věc udělalo. Každá akce se počítá nejvýš jednou za otevření stránky. Server neukládá nic o návštěvníkovi, jen den, název akce a součet. Tvoje vlastní návštěvy z tohoto prohlížeče se nepočítají (vypnuto otevřením téhle stránky).</p>
+  <div class="bar">
+    <label>Za posledních <select id="dni"><option value="1">1 den</option><option value="7">7 dní</option><option value="30" selected>30 dní</option><option value="365">rok</option></select></label>
+    <button id="statReload" type="button">Načíst znovu</button>
+  </div>
+  <table>
+    <thead><tr><th>Akce</th><th>Celkem</th><th>Dnes</th><th class="when">Po dnech (nejnovější vlevo)</th></tr></thead>
+    <tbody id="statRows"></tbody>
+  </table>
+  <div id="statEmpty" class="empty" hidden>Zatím žádná data.</div>
+  </section>
+
 </main>
 <script>
 const $ = (id) => document.getElementById(id);
@@ -81,6 +95,30 @@ async function load() {
     tb.append(tr);
   }
 }
+try { localStorage.setItem('izoNepocitat', '1'); } catch {}
+const POPIS = { otevreni: 'Otevření mapy', karta_budovy: 'Klik na budovu', misto: 'Místo z příběhů', hledani: 'Hledání', sdileni: 'Sdílení pohledu',
+  plocha: 'Přidat na plochu', napoveda: 'Nápověda', hlaseni: 'Nahlášená nepřesnost', letadlo: 'Sledování letadla', pramen: 'Karta pramene',
+  ohre_karta: 'Živá Ohře – karta stanice', ohre_simulace: 'Živá Ohře – simulace povodně', kamzik_vse: 'Najdi kamzíka – všechny úrovně' };
+const popis = (u) => POPIS[u] || (u.startsWith('kamzik_start_') ? `Najdi kamzíka – start ${u.slice(-1)}. úrovně` : u.startsWith('kamzik_hotovo_') ? `Najdi kamzíka – dokončena ${u.slice(-1)}. úroveň`
+  : u.startsWith('trasa_') ? `Procházková trasa: ${u.slice(6)}` : u.startsWith('osobnost_') ? `Procházka s osobností: ${u.slice(9)}` : u);
+async function loadStat() {
+  const r = await fetch(`/api/admin/udalosti?dni=${$('dni').value}`).then((x) => x.json());
+  const dnes = new Date().toISOString().slice(0, 10), by = {};
+  for (const x of r.rows) (by[x.udalost] ||= []).push(x);
+  const tb = $('statRows'); tb.replaceChildren();
+  const keys = Object.keys(by).sort((a, b) => (a === 'otevreni' ? -1 : b === 'otevreni' ? 1 : by[b].reduce((s, x) => s + x.pocet, 0) - by[a].reduce((s, x) => s + x.pocet, 0)));
+  $('statEmpty').hidden = keys.length > 0;
+  for (const k of keys) {
+    const tr = document.createElement('tr'); tr.innerHTML = '<td></td><td class="n"></td><td></td><td class="when kinds"></td>';
+    tr.children[0].textContent = popis(k); tr.children[0].title = k;
+    tr.children[1].textContent = by[k].reduce((s, x) => s + x.pocet, 0);
+    tr.children[2].textContent = (by[k].find((x) => x.den === dnes) || {}).pocet || 0;
+    tr.children[3].textContent = by[k].slice(0, 14).map((x) => `${x.den.slice(8)}.${x.den.slice(5, 7)}. ${x.pocet}`).join(' · ');
+    tb.append(tr);
+  }
+}
+$('statReload').onclick = loadStat; $('dni').onchange = loadStat;
+loadStat();
 $('reload').onclick = load; $('min').onchange = load; $('status').onchange = load;
 $('ten').onclick = () => { $('min').value = 10; load(); };
 load();

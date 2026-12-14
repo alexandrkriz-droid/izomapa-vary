@@ -52,14 +52,41 @@
   "adresa": "Mírové náměstí 310",
   "plocha_m2": 6628,
   "vyska_m": 52.3,
-  "fasady_px": 137740,
+  "fasady_px": 137556,
   "fasady_podil": 0.56,
-  "strecha_px": 68860,
+  "strecha_px": 68996,
   "strecha_podil": 0.83,
-  "celkem_px": 206600,
+  "celkem_px": 206552,
   "poradi": 2,
   "vybrano": true,
   "slug": "grandhotel-pupp"
+ },
+ {
+  "nazev": "Globus",
+  "druh": "pojmenovaná budova",
+  "lat": 50.218852,
+  "lon": 12.805897,
+  "typ": [
+   "obchod"
+  ],
+  "ctverec": [
+   -2,
+   0
+  ],
+  "oids": [
+   "c1dcb6e8"
+  ],
+  "adresa": "Obchodní 30",
+  "plocha_m2": 23584,
+  "vyska_m": 15.2,
+  "fasady_px": 77700,
+  "fasady_podil": 0.91,
+  "strecha_px": 296104,
+  "strecha_podil": 1.0,
+  "celkem_px": 373804,
+  "poradi": 3,
+  "vybrano": true,
+  "slug": "globus"
  },
  {
   "nazev": "Spa Resort Sanssouci - Blue House",
@@ -84,7 +111,7 @@
   "strecha_px": 32124,
   "strecha_podil": 1.01,
   "celkem_px": 105936,
-  "poradi": 3,
+  "poradi": 4,
   "vybrano": true,
   "slug": "spa-resort-sanssouci-blue-house"
  },
@@ -111,7 +138,7 @@
   "strecha_px": 37932,
   "strecha_podil": 1.02,
   "celkem_px": 109284,
-  "poradi": 4,
+  "poradi": 5,
   "vybrano": true,
   "slug": "hotel-imperial"
  },
@@ -144,7 +171,7 @@
   "strecha_px": 25388,
   "strecha_podil": 1.02,
   "celkem_px": 94332,
-  "poradi": 5,
+  "poradi": 6,
   "vybrano": true,
   "slug": "stredni-prumyslova-skola-keramic"
  },
@@ -177,7 +204,7 @@
   "strecha_px": 34412,
   "strecha_podil": 1.02,
   "celkem_px": 98232,
-  "poradi": 6,
+  "poradi": 7,
   "vybrano": true,
   "slug": "cisarske-lazne"
  },
@@ -211,36 +238,9 @@
   "strecha_px": 39792,
   "strecha_podil": 1.01,
   "celkem_px": 102732,
-  "poradi": 7,
+  "poradi": 8,
   "vybrano": true,
   "slug": "parkhotel-richmond"
- },
- {
-  "nazev": "Wacker Chemie",
-  "druh": "pojmenovaná budova",
-  "lat": 50.248972,
-  "lon": 12.88573,
-  "typ": [
-   "průmyslová budova"
-  ],
-  "ctverec": [
-   1,
-   2
-  ],
-  "oids": [
-   "c221b941"
-  ],
-  "adresa": null,
-  "plocha_m2": 23487,
-  "vyska_m": 11.4,
-  "fasady_px": 62844,
-  "fasady_podil": 1.0,
-  "strecha_px": 294468,
-  "strecha_podil": 1.0,
-  "celkem_px": 357312,
-  "poradi": 8,
-  "vybrano": false,
-  "slug": "wacker-chemie"
  },
  {
   "nazev": "Rezidence Moser",
@@ -297,6 +297,39 @@
   "slug": "varyada"
  },
  {
+  "wikidata": "Q33244420",
+  "nazev": "Dalovice",
+  "popis": "zámek v Česku",
+  "uskp": "38621/4-779",
+  "lat": 50.2468619,
+  "lon": 12.8924453,
+  "foto": "New castle in Dalovice (Karlovy Vary district).JPG",
+  "commons": "New castle in Dalovice",
+  "cswiki": "Dalovice (zámek)",
+  "typ": [
+   "zámek"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   2
+  ],
+  "oids": [
+   "d98063df"
+  ],
+  "adresa": "Hlavní 114",
+  "plocha_m2": 735,
+  "vyska_m": 56.4,
+  "fasady_px": 55472,
+  "fasady_podil": 0.8,
+  "strecha_px": 9460,
+  "strecha_podil": 1.03,
+  "celkem_px": 64932,
+  "poradi": 11,
+  "vybrano": true,
+  "slug": "dalovice"
+ },
+ {
   "wikidata": "Q31517949",
   "nazev": "Hotel Carlsbad Plaza",
   "popis": "kulturní památka České republiky na území obce Karlovy Vary",
@@ -325,7 +358,7 @@
   "strecha_px": 48728,
   "strecha_podil": 1.01,
   "celkem_px": 103176,
-  "poradi": 11,
+  "poradi": 12,
   "vybrano": true,
   "slug": "hotel-carlsbad-plaza"
  },
@@ -352,9 +385,36 @@
   "strecha_px": 87012,
   "strecha_podil": 1.01,
   "celkem_px": 141396,
-  "poradi": 12,
+  "poradi": 13,
   "vybrano": true,
   "slug": "vietnamska-trznice"
+ },
+ {
+  "nazev": "Wacker Chemie",
+  "druh": "pojmenovaná budova",
+  "lat": 50.248972,
+  "lon": 12.88573,
+  "typ": [
+   "průmyslová budova"
+  ],
+  "ctverec": [
+   1,
+   2
+  ],
+  "oids": [
+   "c221b941"
+  ],
+  "adresa": null,
+  "plocha_m2": 23487,
+  "vyska_m": 9.3,
+  "fasady_px": 50380,
+  "fasady_podil": 0.98,
+  "strecha_px": 294432,
+  "strecha_podil": 1.0,
+  "celkem_px": 344812,
+  "poradi": 14,
+  "vybrano": false,
+  "slug": "wacker-chemie"
  },
  {
   "nazev": "Baumax",
@@ -379,7 +439,7 @@
   "strecha_px": 89464,
   "strecha_podil": 1.01,
   "celkem_px": 137832,
-  "poradi": 13,
+  "poradi": 15,
   "vybrano": true,
   "slug": "baumax"
  },
@@ -406,7 +466,7 @@
   "strecha_px": 102572,
   "strecha_podil": 1.01,
   "celkem_px": 150720,
-  "poradi": 14,
+  "poradi": 16,
   "vybrano": true,
   "slug": "mattoni-arena"
  },
@@ -433,9 +493,42 @@
   "strecha_px": 172532,
   "strecha_podil": 1.0,
   "celkem_px": 218956,
-  "poradi": 15,
+  "poradi": 17,
   "vybrano": false,
   "slug": "tesco"
+ },
+ {
+  "wikidata": "Q37171125",
+  "nazev": "kostel Panny Marie Těšitelky",
+  "popis": "kostel v Dalovicích",
+  "uskp": "51950/4-5272",
+  "lat": 50.245894166667,
+  "lon": 12.896725833333,
+  "foto": "Dalovice (okres Karlovy Vary) - kostel Panny Marie Utěšitelky, 2026-05, obr01.jpg",
+  "commons": "Virgin Mary Consoling church in Dalovice",
+  "cswiki": "Kostel Panny Marie Utěšitelky (Dalovice)",
+  "typ": [
+   "kostel"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   2
+  ],
+  "oids": [
+   "1abb202f"
+  ],
+  "adresa": null,
+  "plocha_m2": 323,
+  "vyska_m": 67.0,
+  "fasady_px": 44676,
+  "fasady_podil": 0.99,
+  "strecha_px": 4236,
+  "strecha_podil": 1.05,
+  "celkem_px": 48912,
+  "poradi": 18,
+  "vybrano": true,
+  "slug": "kostel-panny-marie-tesitelky"
  },
  {
   "nazev": "Rezidence Královská vyhlídka",
@@ -460,7 +553,7 @@
   "strecha_px": 16112,
   "strecha_podil": 1.02,
   "celkem_px": 58804,
-  "poradi": 16,
+  "poradi": 19,
   "vybrano": true,
   "slug": "rezidence-kralovska-vyhlidka"
  },
@@ -487,7 +580,7 @@
   "strecha_px": 30712,
   "strecha_podil": 1.03,
   "celkem_px": 71208,
-  "poradi": 17,
+  "poradi": 20,
   "vybrano": true,
   "slug": "lazne-v"
  },
@@ -521,7 +614,7 @@
   "strecha_px": 27536,
   "strecha_podil": 1.01,
   "celkem_px": 67964,
-  "poradi": 18,
+  "poradi": 21,
   "vybrano": true,
   "slug": "hotel-narodni-dum"
  },
@@ -554,7 +647,7 @@
   "strecha_px": 32096,
   "strecha_podil": 1.01,
   "celkem_px": 70104,
-  "poradi": 19,
+  "poradi": 22,
   "vybrano": true,
   "slug": "trznice"
  },
@@ -587,7 +680,7 @@
   "strecha_px": 15492,
   "strecha_podil": 1.02,
   "celkem_px": 52316,
-  "poradi": 20,
+  "poradi": 23,
   "vybrano": true,
   "slug": "lazensky-dum-bristol"
  },
@@ -614,7 +707,7 @@
   "strecha_px": 77176,
   "strecha_podil": 1.01,
   "celkem_px": 111136,
-  "poradi": 21,
+  "poradi": 24,
   "vybrano": true,
   "slug": "dopravni-podnik-karlovy-vary-a-s"
  },
@@ -647,7 +740,7 @@
   "strecha_px": 28128,
   "strecha_podil": 1.04,
   "celkem_px": 61684,
-  "poradi": 22,
+  "poradi": 25,
   "vybrano": true,
   "slug": "vojensky-lazensky-ustav"
  },
@@ -674,9 +767,36 @@
   "strecha_px": 21720,
   "strecha_podil": 1.02,
   "celkem_px": 55248,
-  "poradi": 23,
+  "poradi": 26,
   "vybrano": false,
   "slug": "budova-a"
+ },
+ {
+  "nazev": "bauMax nábytek",
+  "druh": "pojmenovaná budova",
+  "lat": 50.232189,
+  "lon": 12.860869,
+  "typ": [
+   "budova"
+  ],
+  "ctverec": [
+   0,
+   1
+  ],
+  "oids": [
+   "81e2f6c5"
+  ],
+  "adresa": "Dolní Kamenná 1016",
+  "plocha_m2": 5533,
+  "vyska_m": 15.6,
+  "fasady_px": 33416,
+  "fasady_podil": 0.95,
+  "strecha_px": 69772,
+  "strecha_podil": 1.01,
+  "celkem_px": 103188,
+  "poradi": 27,
+  "vybrano": true,
+  "slug": "baumax-nabytek"
  },
  {
   "wikidata": "Q31515278",
@@ -702,41 +822,14 @@
   "adresa": "Mlýnské nábřeží 507",
   "plocha_m2": 3962,
   "vyska_m": 25.0,
-  "fasady_px": 33528,
+  "fasady_px": 33344,
   "fasady_podil": 0.39,
   "strecha_px": 45192,
   "strecha_podil": 0.91,
-  "celkem_px": 78720,
-  "poradi": 24,
+  "celkem_px": 78536,
+  "poradi": 28,
   "vybrano": true,
   "slug": "lazne-iii"
- },
- {
-  "nazev": "bauMax nábytek",
-  "druh": "pojmenovaná budova",
-  "lat": 50.232189,
-  "lon": 12.860869,
-  "typ": [
-   "budova"
-  ],
-  "ctverec": [
-   0,
-   1
-  ],
-  "oids": [
-   "81e2f6c5"
-  ],
-  "adresa": "Dolní Kamenná 1016",
-  "plocha_m2": 5533,
-  "vyska_m": 15.6,
-  "fasady_px": 33416,
-  "fasady_podil": 0.95,
-  "strecha_px": 69772,
-  "strecha_podil": 1.01,
-  "celkem_px": 103188,
-  "poradi": 25,
-  "vybrano": true,
-  "slug": "baumax-nabytek"
  },
  {
   "nazev": "svatá Maří Magdaléna",
@@ -761,7 +854,7 @@
   "strecha_px": 9868,
   "strecha_podil": 1.03,
   "celkem_px": 42260,
-  "poradi": 26,
+  "poradi": 29,
   "vybrano": true,
   "slug": "svata-mari-magdalena"
  },
@@ -794,7 +887,7 @@
   "strecha_px": 13124,
   "strecha_podil": 1.02,
   "celkem_px": 44756,
-  "poradi": 27,
+  "poradi": 30,
   "vybrano": true,
   "slug": "posta"
  },
@@ -828,7 +921,7 @@
   "strecha_px": 16572,
   "strecha_podil": 1.02,
   "celkem_px": 47740,
-  "poradi": 28,
+  "poradi": 31,
   "vybrano": true,
   "slug": "okresni-soud-v-karlovych-varech"
  },
@@ -855,9 +948,36 @@
   "strecha_px": 27980,
   "strecha_podil": 1.01,
   "celkem_px": 58660,
-  "poradi": 29,
+  "poradi": 32,
   "vybrano": true,
   "slug": "vridelni-kolonada"
+ },
+ {
+  "nazev": "Möbelix",
+  "druh": "pojmenovaná budova",
+  "lat": 50.217281,
+  "lon": 12.80629,
+  "typ": [
+   "komerční budova"
+  ],
+  "ctverec": [
+   -2,
+   0
+  ],
+  "oids": [
+   "7a9c41d6"
+  ],
+  "adresa": "Obchodní 102",
+  "plocha_m2": 6553,
+  "vyska_m": 13.9,
+  "fasady_px": 29916,
+  "fasady_podil": 0.9,
+  "strecha_px": 82428,
+  "strecha_podil": 1.01,
+  "celkem_px": 112344,
+  "poradi": 33,
+  "vybrano": true,
+  "slug": "mobelix"
  },
  {
   "wikidata": "Q1054203",
@@ -882,13 +1002,13 @@
   ],
   "adresa": null,
   "plocha_m2": 1805,
-  "vyska_m": 13.3,
-  "fasady_px": 28436,
-  "fasady_podil": 0.9,
-  "strecha_px": 23204,
+  "vyska_m": 13.6,
+  "fasady_px": 29264,
+  "fasady_podil": 0.91,
+  "strecha_px": 23236,
   "strecha_podil": 1.03,
-  "celkem_px": 51640,
-  "poradi": 30,
+  "celkem_px": 52500,
+  "poradi": 34,
   "vybrano": true,
   "slug": "mlynska-kolonada"
  },
@@ -915,7 +1035,7 @@
   "strecha_px": 24676,
   "strecha_podil": 1.02,
   "celkem_px": 52704,
-  "poradi": 31,
+  "poradi": 35,
   "vybrano": true,
   "slug": "karlovy-vary-dolni-nadrazi"
  },
@@ -942,7 +1062,7 @@
   "strecha_px": 24840,
   "strecha_podil": 1.01,
   "celkem_px": 51392,
-  "poradi": 32,
+  "poradi": 36,
   "vybrano": true,
   "slug": "spa-resort-sanssouci-green-house"
  },
@@ -975,7 +1095,7 @@
   "strecha_px": 7680,
   "strecha_podil": 1.03,
   "celkem_px": 33796,
-  "poradi": 33,
+  "poradi": 37,
   "vybrano": true,
   "slug": "kostel-svateho-krize"
  },
@@ -1002,7 +1122,7 @@
   "strecha_px": 42832,
   "strecha_podil": 1.01,
   "celkem_px": 68804,
-  "poradi": 34,
+  "poradi": 38,
   "vybrano": true,
   "slug": "treninkova-hala"
  },
@@ -1029,7 +1149,7 @@
   "strecha_px": 6144,
   "strecha_podil": 1.01,
   "celkem_px": 30504,
-  "poradi": 35,
+  "poradi": 39,
   "vybrano": true,
   "slug": "kostel-svatych-petra-a-pavla"
  },
@@ -1062,7 +1182,7 @@
   "strecha_px": 15228,
   "strecha_podil": 1.02,
   "celkem_px": 38400,
-  "poradi": 36,
+  "poradi": 40,
   "vybrano": true,
   "slug": "zakladni-skola"
  },
@@ -1089,7 +1209,7 @@
   "strecha_px": 5996,
   "strecha_podil": 1.04,
   "celkem_px": 27424,
-  "poradi": 37,
+  "poradi": 41,
   "vybrano": true,
   "slug": "hotel-pavlov"
  },
@@ -1122,7 +1242,7 @@
   "strecha_px": 8200,
   "strecha_podil": 1.02,
   "celkem_px": 29124,
-  "poradi": 38,
+  "poradi": 42,
   "vybrano": true,
   "slug": "savoy-westend"
  },
@@ -1149,42 +1269,9 @@
   "strecha_px": 76496,
   "strecha_podil": 1.01,
   "celkem_px": 96504,
-  "poradi": 39,
+  "poradi": 43,
   "vybrano": true,
   "slug": "kaufland"
- },
- {
-  "wikidata": "Q12030588",
-  "nazev": "Kostel svaté Anny",
-  "popis": "kostel v Sedlci",
-  "uskp": "27957/4-1024",
-  "lat": 50.2457,
-  "lon": 12.8608,
-  "foto": "Sedlec kostel svaté Anny srpen 2025 (3).jpg",
-  "commons": "Church of Saint Anne (Sedlec)",
-  "cswiki": "Kostel svaté Anny (Sedlec)",
-  "typ": [
-   "kostel"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   0,
-   2
-  ],
-  "oids": [
-   "c3c1cd67"
-  ],
-  "adresa": "Merklínská 204",
-  "plocha_m2": 878,
-  "vyska_m": 20.8,
-  "fasady_px": 19364,
-  "fasady_podil": 0.94,
-  "strecha_px": 11160,
-  "strecha_podil": 1.02,
-  "celkem_px": 30524,
-  "poradi": 40,
-  "vybrano": false,
-  "slug": "kostel-svate-anny"
  },
  {
   "wikidata": "Q27865889",
@@ -1215,7 +1302,7 @@
   "strecha_px": 3484,
   "strecha_podil": 1.04,
   "celkem_px": 22808,
-  "poradi": 41,
+  "poradi": 44,
   "vybrano": true,
   "slug": "goethova-vyhlidka"
  },
@@ -1242,7 +1329,7 @@
   "strecha_px": 46048,
   "strecha_podil": 1.01,
   "celkem_px": 65056,
-  "poradi": 42,
+  "poradi": 45,
   "vybrano": false,
   "slug": "auto-eder-point-polaris-karlovy"
  },
@@ -1269,7 +1356,7 @@
   "strecha_px": 35860,
   "strecha_podil": 1.01,
   "celkem_px": 54868,
-  "poradi": 43,
+  "poradi": 46,
   "vybrano": true,
   "slug": "hala-pro-micove-sporty"
  },
@@ -1302,7 +1389,7 @@
   "strecha_px": 5964,
   "strecha_podil": 1.03,
   "celkem_px": 24068,
-  "poradi": 44,
+  "poradi": 47,
   "vybrano": true,
   "slug": "dum-am-lido"
  },
@@ -1329,7 +1416,7 @@
   "strecha_px": 5252,
   "strecha_podil": 1.03,
   "celkem_px": 22924,
-  "poradi": 45,
+  "poradi": 48,
   "vybrano": true,
   "slug": "vila-eliska"
  },
@@ -1356,7 +1443,7 @@
   "strecha_px": 25632,
   "strecha_podil": 1.01,
   "celkem_px": 43288,
-  "poradi": 46,
+  "poradi": 49,
   "vybrano": false,
   "slug": "budova-c"
  },
@@ -1383,7 +1470,7 @@
   "strecha_px": 7328,
   "strecha_podil": 1.03,
   "celkem_px": 24408,
-  "poradi": 47,
+  "poradi": 50,
   "vybrano": true,
   "slug": "myslivna"
  },
@@ -1417,7 +1504,7 @@
   "strecha_px": 5912,
   "strecha_podil": 1.04,
   "celkem_px": 22920,
-  "poradi": 48,
+  "poradi": 51,
   "vybrano": true,
   "slug": "chram-svateho-petra-a-pavla"
  },
@@ -1451,7 +1538,7 @@
   "strecha_px": 4076,
   "strecha_podil": 1.05,
   "celkem_px": 21080,
-  "poradi": 49,
+  "poradi": 52,
   "vybrano": true,
   "slug": "kostel-svateho-lukase"
  },
@@ -1484,7 +1571,7 @@
   "strecha_px": 4360,
   "strecha_podil": 1.04,
   "celkem_px": 21224,
-  "poradi": 50,
+  "poradi": 53,
   "vybrano": true,
   "slug": "vila-preciosa"
  },
@@ -1511,7 +1598,7 @@
   "strecha_px": 7936,
   "strecha_podil": 1.02,
   "celkem_px": 24544,
-  "poradi": 51,
+  "poradi": 54,
   "vybrano": true,
   "slug": "spa-hotel-marttel"
  },
@@ -1544,7 +1631,7 @@
   "strecha_px": 6424,
   "strecha_podil": 1.01,
   "celkem_px": 22556,
-  "poradi": 52,
+  "poradi": 55,
   "vybrano": true,
   "slug": "lazensky-dum-trocnov"
  },
@@ -1577,7 +1664,7 @@
   "strecha_px": 5824,
   "strecha_podil": 1.0,
   "celkem_px": 21308,
-  "poradi": 53,
+  "poradi": 56,
   "vybrano": true,
   "slug": "dum-olympic-palace"
  },
@@ -1604,7 +1691,7 @@
   "strecha_px": 4740,
   "strecha_podil": 1.02,
   "celkem_px": 20172,
-  "poradi": 54,
+  "poradi": 57,
   "vybrano": true,
   "slug": "vila-carlton"
  },
@@ -1637,42 +1724,9 @@
   "strecha_px": 4584,
   "strecha_podil": 1.03,
   "celkem_px": 19904,
-  "poradi": 55,
+  "poradi": 58,
   "vybrano": true,
   "slug": "dum-c-p-971"
- },
- {
-  "wikidata": "Q33244420",
-  "nazev": "Dalovice",
-  "popis": "zámek v Česku",
-  "uskp": "38621/4-779",
-  "lat": 50.2468619,
-  "lon": 12.8924453,
-  "foto": "New castle in Dalovice (Karlovy Vary district).JPG",
-  "commons": "New castle in Dalovice",
-  "cswiki": "Dalovice (zámek)",
-  "typ": [
-   "zámek"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   2
-  ],
-  "oids": [
-   "d98063df"
-  ],
-  "adresa": "Hlavní 114",
-  "plocha_m2": 735,
-  "vyska_m": 15.4,
-  "fasady_px": 15272,
-  "fasady_podil": 0.81,
-  "strecha_px": 9460,
-  "strecha_podil": 1.03,
-  "celkem_px": 24732,
-  "poradi": 56,
-  "vybrano": false,
-  "slug": "dalovice"
  },
  {
   "nazev": "Lidl",
@@ -1697,7 +1751,7 @@
   "strecha_px": 32912,
   "strecha_podil": 1.0,
   "celkem_px": 48112,
-  "poradi": 57,
+  "poradi": 59,
   "vybrano": true,
   "slug": "lidl"
  },
@@ -1730,9 +1784,42 @@
   "strecha_px": 5128,
   "strecha_podil": 1.03,
   "celkem_px": 20104,
-  "poradi": 58,
+  "poradi": 60,
   "vybrano": true,
   "slug": "vila-becher"
+ },
+ {
+  "wikidata": "Q12030588",
+  "nazev": "Kostel svaté Anny",
+  "popis": "kostel v Sedlci",
+  "uskp": "27957/4-1024",
+  "lat": 50.2457,
+  "lon": 12.8608,
+  "foto": "Sedlec kostel svaté Anny srpen 2025 (3).jpg",
+  "commons": "Church of Saint Anne (Sedlec)",
+  "cswiki": "Kostel svaté Anny (Sedlec)",
+  "typ": [
+   "kostel"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   2
+  ],
+  "oids": [
+   "c3c1cd67"
+  ],
+  "adresa": "Merklínská 204",
+  "plocha_m2": 878,
+  "vyska_m": 15.8,
+  "fasady_px": 14828,
+  "fasady_podil": 0.95,
+  "strecha_px": 11192,
+  "strecha_podil": 1.02,
+  "celkem_px": 26020,
+  "poradi": 61,
+  "vybrano": true,
+  "slug": "kostel-svate-anny"
  },
  {
   "nazev": "dům Čajkovskij",
@@ -1757,7 +1844,7 @@
   "strecha_px": 10536,
   "strecha_podil": 1.06,
   "celkem_px": 25108,
-  "poradi": 59,
+  "poradi": 62,
   "vybrano": true,
   "slug": "dum-cajkovskij"
  },
@@ -1784,7 +1871,7 @@
   "strecha_px": 5452,
   "strecha_podil": 1.03,
   "celkem_px": 19760,
-  "poradi": 60,
+  "poradi": 63,
   "vybrano": true,
   "slug": "hotel-lafonte"
  },
@@ -1817,7 +1904,7 @@
   "strecha_px": 6064,
   "strecha_podil": 1.02,
   "celkem_px": 20372,
-  "poradi": 61,
+  "poradi": 64,
   "vybrano": true,
   "slug": "dum-mona-lisa"
  },
@@ -1850,7 +1937,7 @@
   "strecha_px": 13232,
   "strecha_podil": 1.02,
   "celkem_px": 27156,
-  "poradi": 62,
+  "poradi": 65,
   "vybrano": true,
   "slug": "mestske-divadlo-karlovy-vary"
  },
@@ -1877,7 +1964,7 @@
   "strecha_px": 3760,
   "strecha_podil": 1.03,
   "celkem_px": 17676,
-  "poradi": 63,
+  "poradi": 66,
   "vybrano": true,
   "slug": "vila-mignon"
  },
@@ -1910,7 +1997,7 @@
   "strecha_px": 4716,
   "strecha_podil": 1.02,
   "celkem_px": 18460,
-  "poradi": 64,
+  "poradi": 67,
   "vybrano": true,
   "slug": "vila-marghareta"
  },
@@ -1943,7 +2030,7 @@
   "strecha_px": 7836,
   "strecha_podil": 1.04,
   "celkem_px": 21436,
-  "poradi": 65,
+  "poradi": 68,
   "vybrano": true,
   "slug": "sporitelna"
  },
@@ -1976,7 +2063,7 @@
   "strecha_px": 3648,
   "strecha_podil": 1.04,
   "celkem_px": 17176,
-  "poradi": 66,
+  "poradi": 69,
   "vybrano": true,
   "slug": "dum-beseda"
  },
@@ -2003,7 +2090,7 @@
   "strecha_px": 6632,
   "strecha_podil": 1.02,
   "celkem_px": 20092,
-  "poradi": 67,
+  "poradi": 70,
   "vybrano": true,
   "slug": "dum-bily-kriz"
  },
@@ -2030,7 +2117,7 @@
   "strecha_px": 5112,
   "strecha_podil": 1.03,
   "celkem_px": 18392,
-  "poradi": 68,
+  "poradi": 71,
   "vybrano": true,
   "slug": "vila-silva"
  },
@@ -2057,7 +2144,7 @@
   "strecha_px": 5556,
   "strecha_podil": 1.02,
   "celkem_px": 18648,
-  "poradi": 69,
+  "poradi": 72,
   "vybrano": true,
   "slug": "lazensky-dum-manes"
  },
@@ -2084,7 +2171,7 @@
   "strecha_px": 4120,
   "strecha_podil": 1.02,
   "celkem_px": 16764,
-  "poradi": 70,
+  "poradi": 73,
   "vybrano": true,
   "slug": "vila-kleopatra"
  },
@@ -2111,7 +2198,7 @@
   "strecha_px": 5048,
   "strecha_podil": 1.03,
   "celkem_px": 17512,
-  "poradi": 71,
+  "poradi": 74,
   "vybrano": true,
   "slug": "vila-eden"
  },
@@ -2138,7 +2225,7 @@
   "strecha_px": 5084,
   "strecha_podil": 1.02,
   "celkem_px": 17420,
-  "poradi": 72,
+  "poradi": 75,
   "vybrano": true,
   "slug": "vila-chopin"
  },
@@ -2165,7 +2252,7 @@
   "strecha_px": 11456,
   "strecha_podil": 1.02,
   "celkem_px": 23412,
-  "poradi": 73,
+  "poradi": 76,
   "vybrano": false,
   "slug": "budova-b"
  },
@@ -2198,7 +2285,7 @@
   "strecha_px": 4732,
   "strecha_podil": 1.02,
   "celkem_px": 16608,
-  "poradi": 74,
+  "poradi": 77,
   "vybrano": true,
   "slug": "vila-pupp"
  },
@@ -2231,7 +2318,7 @@
   "strecha_px": 8976,
   "strecha_podil": 1.04,
   "celkem_px": 20728,
-  "poradi": 75,
+  "poradi": 78,
   "vybrano": true,
   "slug": "vodojem-c-i"
  },
@@ -2258,7 +2345,7 @@
   "strecha_px": 6252,
   "strecha_podil": 1.03,
   "celkem_px": 17964,
-  "poradi": 76,
+  "poradi": 79,
   "vybrano": true,
   "slug": "policie-cr"
  },
@@ -2292,7 +2379,7 @@
   "strecha_px": 3548,
   "strecha_podil": 1.03,
   "celkem_px": 15112,
-  "poradi": 77,
+  "poradi": 80,
   "vybrano": true,
   "slug": "vila-ritter"
  },
@@ -2319,7 +2406,7 @@
   "strecha_px": 3860,
   "strecha_podil": 1.05,
   "celkem_px": 15344,
-  "poradi": 78,
+  "poradi": 81,
   "vybrano": true,
   "slug": "vila-bayer"
  },
@@ -2346,7 +2433,7 @@
   "strecha_px": 3836,
   "strecha_podil": 1.03,
   "celkem_px": 15304,
-  "poradi": 79,
+  "poradi": 82,
   "vybrano": true,
   "slug": "vila-pader"
  },
@@ -2373,7 +2460,7 @@
   "strecha_px": 9852,
   "strecha_podil": 1.03,
   "celkem_px": 21296,
-  "poradi": 80,
+  "poradi": 83,
   "vybrano": true,
   "slug": "financni-urad"
  },
@@ -2400,7 +2487,7 @@
   "strecha_px": 4872,
   "strecha_podil": 1.04,
   "celkem_px": 16144,
-  "poradi": 81,
+  "poradi": 84,
   "vybrano": true,
   "slug": "vila-schwarzer"
  },
@@ -2433,7 +2520,7 @@
   "strecha_px": 3228,
   "strecha_podil": 1.03,
   "celkem_px": 14496,
-  "poradi": 82,
+  "poradi": 85,
   "vybrano": true,
   "slug": "vila-vysehrad"
  },
@@ -2460,7 +2547,7 @@
   "strecha_px": 4812,
   "strecha_podil": 1.02,
   "celkem_px": 15896,
-  "poradi": 83,
+  "poradi": 86,
   "vybrano": true,
   "slug": "vila-titania"
  },
@@ -2493,7 +2580,7 @@
   "strecha_px": 7032,
   "strecha_podil": 1.01,
   "celkem_px": 18004,
-  "poradi": 84,
+  "poradi": 87,
   "vybrano": true,
   "slug": "budova-komercni-banky"
  },
@@ -2520,7 +2607,7 @@
   "strecha_px": 2528,
   "strecha_podil": 1.06,
   "celkem_px": 13460,
-  "poradi": 85,
+  "poradi": 88,
   "vybrano": true,
   "slug": "vila-rusalka"
  },
@@ -2553,7 +2640,7 @@
   "strecha_px": 3664,
   "strecha_podil": 1.06,
   "celkem_px": 14528,
-  "poradi": 86,
+  "poradi": 89,
   "vybrano": true,
   "slug": "dum-liberty"
  },
@@ -2580,7 +2667,7 @@
   "strecha_px": 10112,
   "strecha_podil": 1.04,
   "celkem_px": 20884,
-  "poradi": 87,
+  "poradi": 90,
   "vybrano": true,
   "slug": "katastralni-urad-pro-karlovarsky"
  },
@@ -2607,7 +2694,7 @@
   "strecha_px": 3500,
   "strecha_podil": 1.05,
   "celkem_px": 14240,
-  "poradi": 88,
+  "poradi": 91,
   "vybrano": true,
   "slug": "anglicky-dvur"
  },
@@ -2634,7 +2721,7 @@
   "strecha_px": 2864,
   "strecha_podil": 1.02,
   "celkem_px": 13544,
-  "poradi": 89,
+  "poradi": 92,
   "vybrano": true,
   "slug": "vila-charlotte"
  },
@@ -2661,9 +2748,36 @@
   "strecha_px": 23476,
   "strecha_podil": 1.02,
   "celkem_px": 34148,
-  "poradi": 90,
+  "poradi": 93,
   "vybrano": false,
   "slug": "algon-plus-auto-a-s"
+ },
+ {
+  "nazev": "Královská vila",
+  "druh": "pojmenovaná budova",
+  "lat": 50.225472,
+  "lon": 12.879762,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   1,
+   1
+  ],
+  "oids": [
+   "25455517"
+  ],
+  "adresa": null,
+  "plocha_m2": 561,
+  "vyska_m": 27.6,
+  "fasady_px": 10672,
+  "fasady_podil": 0.48,
+  "strecha_px": 7076,
+  "strecha_podil": 1.01,
+  "celkem_px": 17748,
+  "poradi": 94,
+  "vybrano": true,
+  "slug": "kralovska-vila"
  },
  {
   "wikidata": "Q31516230",
@@ -2688,42 +2802,15 @@
   ],
   "adresa": "Na Vyhlídce 93",
   "plocha_m2": 386,
-  "vyska_m": 21.1,
-  "fasady_px": 10312,
+  "vyska_m": 21.0,
+  "fasady_px": 10304,
   "fasady_podil": 0.82,
-  "strecha_px": 5036,
+  "strecha_px": 5016,
   "strecha_podil": 1.04,
-  "celkem_px": 15348,
-  "poradi": 91,
+  "celkem_px": 15320,
+  "poradi": 95,
   "vybrano": true,
   "slug": "materska-skola"
- },
- {
-  "nazev": "Královská vila",
-  "druh": "pojmenovaná budova",
-  "lat": 50.225472,
-  "lon": 12.879762,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   1,
-   1
-  ],
-  "oids": [
-   "25455517"
-  ],
-  "adresa": null,
-  "plocha_m2": 561,
-  "vyska_m": 26.4,
-  "fasady_px": 10148,
-  "fasady_podil": 0.48,
-  "strecha_px": 7188,
-  "strecha_podil": 1.03,
-  "celkem_px": 17336,
-  "poradi": 92,
-  "vybrano": true,
-  "slug": "kralovska-vila"
  },
  {
   "nazev": "vila Tereza",
@@ -2748,7 +2835,7 @@
   "strecha_px": 5776,
   "strecha_podil": 1.04,
   "celkem_px": 15868,
-  "poradi": 93,
+  "poradi": 96,
   "vybrano": true,
   "slug": "vila-tereza"
  },
@@ -2781,7 +2868,7 @@
   "strecha_px": 772,
   "strecha_podil": 1.05,
   "celkem_px": 10772,
-  "poradi": 94,
+  "poradi": 97,
   "vybrano": true,
   "slug": "rozhledna-diana"
  },
@@ -2808,7 +2895,7 @@
   "strecha_px": 3356,
   "strecha_podil": 1.03,
   "celkem_px": 13272,
-  "poradi": 95,
+  "poradi": 98,
   "vybrano": true,
   "slug": "vila-senta"
  },
@@ -2841,7 +2928,7 @@
   "strecha_px": 2908,
   "strecha_podil": 1.07,
   "celkem_px": 12816,
-  "poradi": 96,
+  "poradi": 99,
   "vybrano": true,
   "slug": "dum-monplaisir"
  },
@@ -2868,7 +2955,7 @@
   "strecha_px": 5080,
   "strecha_podil": 1.04,
   "celkem_px": 14724,
-  "poradi": 97,
+  "poradi": 100,
   "vybrano": true,
   "slug": "vila-fink"
  },
@@ -2895,7 +2982,7 @@
   "strecha_px": 13460,
   "strecha_podil": 1.01,
   "celkem_px": 23084,
-  "poradi": 98,
+  "poradi": 101,
   "vybrano": true,
   "slug": "penny"
  },
@@ -2928,7 +3015,7 @@
   "strecha_px": 4412,
   "strecha_podil": 1.06,
   "celkem_px": 14032,
-  "poradi": 99,
+  "poradi": 102,
   "vybrano": true,
   "slug": "lazensky-dum-wolker"
  },
@@ -2962,7 +3049,7 @@
   "strecha_px": 4080,
   "strecha_podil": 1.04,
   "celkem_px": 13652,
-  "poradi": 100,
+  "poradi": 103,
   "vybrano": true,
   "slug": "lazensky-dum-atlantic"
  },
@@ -2996,7 +3083,7 @@
   "strecha_px": 7392,
   "strecha_podil": 1.03,
   "celkem_px": 16888,
-  "poradi": 101,
+  "poradi": 104,
   "vybrano": false,
   "slug": "doubi"
  },
@@ -3023,7 +3110,7 @@
   "strecha_px": 4724,
   "strecha_podil": 1.05,
   "celkem_px": 14148,
-  "poradi": 102,
+  "poradi": 105,
   "vybrano": true,
   "slug": "stredisko-svaty-linhart"
  },
@@ -3056,7 +3143,7 @@
   "strecha_px": 4616,
   "strecha_podil": 1.02,
   "celkem_px": 13904,
-  "poradi": 103,
+  "poradi": 106,
   "vybrano": true,
   "slug": "lazensky-dum-paderewski"
  },
@@ -3089,7 +3176,7 @@
   "strecha_px": 6308,
   "strecha_podil": 1.02,
   "celkem_px": 15544,
-  "poradi": 104,
+  "poradi": 107,
   "vybrano": true,
   "slug": "kostel-nanebevstoupeni-pane"
  },
@@ -3122,7 +3209,7 @@
   "strecha_px": 5548,
   "strecha_podil": 1.04,
   "celkem_px": 14680,
-  "poradi": 105,
+  "poradi": 108,
   "vybrano": true,
   "slug": "porcelanka-karla-knolla-vzorkovn"
  },
@@ -3155,7 +3242,7 @@
   "strecha_px": 4800,
   "strecha_podil": 1.05,
   "celkem_px": 13804,
-  "poradi": 106,
+  "poradi": 109,
   "vybrano": true,
   "slug": "obchodni-dum-cp-82"
  },
@@ -3182,7 +3269,7 @@
   "strecha_px": 4676,
   "strecha_podil": 1.02,
   "celkem_px": 13492,
-  "poradi": 107,
+  "poradi": 110,
   "vybrano": true,
   "slug": "kino-cas"
  },
@@ -3209,7 +3296,7 @@
   "strecha_px": 19088,
   "strecha_podil": 1.02,
   "celkem_px": 27876,
-  "poradi": 108,
+  "poradi": 111,
   "vybrano": true,
   "slug": "lidl-2"
  },
@@ -3242,7 +3329,7 @@
   "strecha_px": 3688,
   "strecha_podil": 1.03,
   "celkem_px": 12444,
-  "poradi": 109,
+  "poradi": 112,
   "vybrano": true,
   "slug": "vila-ahlan"
  },
@@ -3269,7 +3356,7 @@
   "strecha_px": 3544,
   "strecha_podil": 1.05,
   "celkem_px": 12292,
-  "poradi": 110,
+  "poradi": 113,
   "vybrano": true,
   "slug": "villa-mercedes"
  },
@@ -3302,36 +3389,9 @@
   "strecha_px": 2972,
   "strecha_podil": 1.02,
   "celkem_px": 11660,
-  "poradi": 111,
+  "poradi": 114,
   "vybrano": true,
   "slug": "dum-metropole"
- },
- {
-  "nazev": "KV Stone s.r.o.",
-  "druh": "pojmenovaná budova",
-  "lat": 50.254901,
-  "lon": 12.874436,
-  "typ": [
-   "občanská stavba"
-  ],
-  "ctverec": [
-   0,
-   2
-  ],
-  "oids": [
-   "c8e901c2"
-  ],
-  "adresa": "Hroznětínská 182",
-  "plocha_m2": 756,
-  "vyska_m": 9.0,
-  "fasady_px": 8636,
-  "fasady_podil": 0.99,
-  "strecha_px": 9708,
-  "strecha_podil": 1.03,
-  "celkem_px": 18344,
-  "poradi": 112,
-  "vybrano": false,
-  "slug": "kv-stone-s-r-o"
  },
  {
   "wikidata": "Q140387307",
@@ -3362,7 +3422,7 @@
   "strecha_px": 2908,
   "strecha_podil": 1.02,
   "celkem_px": 11536,
-  "poradi": 113,
+  "poradi": 115,
   "vybrano": true,
   "slug": "q140387307"
  },
@@ -3389,7 +3449,7 @@
   "strecha_px": 3096,
   "strecha_podil": 1.03,
   "celkem_px": 11724,
-  "poradi": 114,
+  "poradi": 116,
   "vybrano": false,
   "slug": "schlosspark"
  },
@@ -3416,7 +3476,7 @@
   "strecha_px": 15008,
   "strecha_podil": 1.01,
   "celkem_px": 23516,
-  "poradi": 115,
+  "poradi": 117,
   "vybrano": false,
   "slug": "coop-nasiako"
  },
@@ -3449,7 +3509,7 @@
   "strecha_px": 3028,
   "strecha_podil": 1.02,
   "celkem_px": 11336,
-  "poradi": 116,
+  "poradi": 118,
   "vybrano": true,
   "slug": "dum-rubin"
  },
@@ -3476,9 +3536,36 @@
   "strecha_px": 33512,
   "strecha_podil": 1.01,
   "celkem_px": 41668,
-  "poradi": 117,
+  "poradi": 119,
   "vybrano": true,
   "slug": "bazenove-centrum"
+ },
+ {
+  "nazev": "KV Stone s.r.o.",
+  "druh": "pojmenovaná budova",
+  "lat": 50.254901,
+  "lon": 12.874436,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   2
+  ],
+  "oids": [
+   "c8e901c2"
+  ],
+  "adresa": "Hroznětínská 182",
+  "plocha_m2": 756,
+  "vyska_m": 8.3,
+  "fasady_px": 8136,
+  "fasady_podil": 1.01,
+  "strecha_px": 9708,
+  "strecha_podil": 1.03,
+  "celkem_px": 17844,
+  "poradi": 120,
+  "vybrano": false,
+  "slug": "kv-stone-s-r-o"
  },
  {
   "nazev": "Apartment Karlovy Vary",
@@ -3503,7 +3590,7 @@
   "strecha_px": 14660,
   "strecha_podil": 1.03,
   "celkem_px": 22760,
-  "poradi": 118,
+  "poradi": 121,
   "vybrano": false,
   "slug": "apartment-karlovy-vary"
  },
@@ -3536,7 +3623,7 @@
   "strecha_px": 2208,
   "strecha_podil": 1.03,
   "celkem_px": 10244,
-  "poradi": 119,
+  "poradi": 122,
   "vybrano": true,
   "slug": "vila-skt-georg"
  },
@@ -3563,7 +3650,7 @@
   "strecha_px": 5140,
   "strecha_podil": 1.03,
   "celkem_px": 13132,
-  "poradi": 120,
+  "poradi": 123,
   "vybrano": true,
   "slug": "rudolf-ii"
  },
@@ -3596,7 +3683,7 @@
   "strecha_px": 2968,
   "strecha_podil": 1.03,
   "celkem_px": 10924,
-  "poradi": 121,
+  "poradi": 124,
   "vybrano": true,
   "slug": "vila-artemis"
  },
@@ -3623,7 +3710,7 @@
   "strecha_px": 9064,
   "strecha_podil": 1.04,
   "celkem_px": 16912,
-  "poradi": 122,
+  "poradi": 125,
   "vybrano": false,
   "slug": "lexus-karlovy-vary"
  },
@@ -3656,7 +3743,7 @@
   "strecha_px": 3924,
   "strecha_podil": 1.05,
   "celkem_px": 11768,
-  "poradi": 123,
+  "poradi": 126,
   "vybrano": true,
   "slug": "dum-cerny-orel"
  },
@@ -3683,7 +3770,7 @@
   "strecha_px": 17228,
   "strecha_podil": 1.02,
   "celkem_px": 25012,
-  "poradi": 124,
+  "poradi": 127,
   "vybrano": true,
   "slug": "billa"
  },
@@ -3710,7 +3797,7 @@
   "strecha_px": 2632,
   "strecha_podil": 1.04,
   "celkem_px": 10304,
-  "poradi": 125,
+  "poradi": 128,
   "vybrano": true,
   "slug": "vila-capek"
  },
@@ -3737,7 +3824,7 @@
   "strecha_px": 2944,
   "strecha_podil": 1.06,
   "celkem_px": 10496,
-  "poradi": 126,
+  "poradi": 129,
   "vybrano": true,
   "slug": "vila-jeleni"
  },
@@ -3764,7 +3851,7 @@
   "strecha_px": 22780,
   "strecha_podil": 1.01,
   "celkem_px": 30244,
-  "poradi": 127,
+  "poradi": 130,
   "vybrano": false,
   "slug": "toyota-auto-eder"
  },
@@ -3797,7 +3884,7 @@
   "strecha_px": 6348,
   "strecha_podil": 1.0,
   "celkem_px": 13732,
-  "poradi": 128,
+  "poradi": 131,
   "vybrano": true,
   "slug": "dum-cp-382"
  },
@@ -3824,9 +3911,36 @@
   "strecha_px": 2948,
   "strecha_podil": 1.04,
   "celkem_px": 10220,
-  "poradi": 129,
+  "poradi": 132,
   "vybrano": true,
   "slug": "vila-schmidt"
+ },
+ {
+  "nazev": "Karlovy Vary-Březová",
+  "druh": "pojmenovaná budova",
+  "lat": 50.201998,
+  "lon": 12.837837,
+  "typ": [
+   "train_station"
+  ],
+  "ctverec": [
+   -1,
+   -1
+  ],
+  "oids": [
+   "1a914eff"
+  ],
+  "adresa": "Studentská 134",
+  "plocha_m2": 404,
+  "vyska_m": 9.8,
+  "fasady_px": 7124,
+  "fasady_podil": 0.94,
+  "strecha_px": 5192,
+  "strecha_podil": 1.03,
+  "celkem_px": 12316,
+  "poradi": 133,
+  "vybrano": false,
+  "slug": "karlovy-vary-brezova"
  },
  {
   "wikidata": "Q31516046",
@@ -3858,7 +3972,7 @@
   "strecha_px": 3576,
   "strecha_podil": 0.8,
   "celkem_px": 10364,
-  "poradi": 130,
+  "poradi": 134,
   "vybrano": true,
   "slug": "lazensky-dum-smetana"
  },
@@ -3891,7 +4005,7 @@
   "strecha_px": 3540,
   "strecha_podil": 1.04,
   "celkem_px": 10320,
-  "poradi": 131,
+  "poradi": 135,
   "vybrano": true,
   "slug": "dum-petr-veliky"
  },
@@ -3918,7 +4032,7 @@
   "strecha_px": 10380,
   "strecha_podil": 1.02,
   "celkem_px": 17076,
-  "poradi": 132,
+  "poradi": 136,
   "vybrano": false,
   "slug": "balneo-spa-resort-sanssouci"
  },
@@ -3951,42 +4065,9 @@
   "strecha_px": 6404,
   "strecha_podil": 1.04,
   "celkem_px": 12964,
-  "poradi": 133,
+  "poradi": 137,
   "vybrano": true,
   "slug": "male-versailles"
- },
- {
-  "wikidata": "Q37171125",
-  "nazev": "kostel Panny Marie Těšitelky",
-  "popis": "kostel v Dalovicích",
-  "uskp": "51950/4-5272",
-  "lat": 50.245894166667,
-  "lon": 12.896725833333,
-  "foto": "Dalovice (okres Karlovy Vary) - kostel Panny Marie Utěšitelky, 2026-05, obr01.jpg",
-  "commons": "Virgin Mary Consoling church in Dalovice",
-  "cswiki": "Kostel Panny Marie Utěšitelky (Dalovice)",
-  "typ": [
-   "kostel"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   2
-  ],
-  "oids": [
-   "1abb202f"
-  ],
-  "adresa": null,
-  "plocha_m2": 323,
-  "vyska_m": 9.8,
-  "fasady_px": 6528,
-  "fasady_podil": 1.0,
-  "strecha_px": 4164,
-  "strecha_podil": 1.03,
-  "celkem_px": 10692,
-  "poradi": 134,
-  "vybrano": false,
-  "slug": "kostel-panny-marie-tesitelky"
  },
  {
   "nazev": "Penny",
@@ -4011,7 +4092,7 @@
   "strecha_px": 13320,
   "strecha_podil": 0.82,
   "celkem_px": 19820,
-  "poradi": 135,
+  "poradi": 138,
   "vybrano": true,
   "slug": "penny-2"
  },
@@ -4038,7 +4119,7 @@
   "strecha_px": 2724,
   "strecha_podil": 1.08,
   "celkem_px": 9224,
-  "poradi": 136,
+  "poradi": 139,
   "vybrano": true,
   "slug": "villa-basileia"
  },
@@ -4065,7 +4146,7 @@
   "strecha_px": 3612,
   "strecha_podil": 1.05,
   "celkem_px": 9968,
-  "poradi": 137,
+  "poradi": 140,
   "vybrano": true,
   "slug": "restaurace-jeleni-skok"
  },
@@ -4092,7 +4173,7 @@
   "strecha_px": 6468,
   "strecha_podil": 1.02,
   "celkem_px": 12808,
-  "poradi": 138,
+  "poradi": 141,
   "vybrano": false,
   "slug": "asia-market"
  },
@@ -4125,7 +4206,7 @@
   "strecha_px": 6160,
   "strecha_podil": 1.03,
   "celkem_px": 12436,
-  "poradi": 139,
+  "poradi": 142,
   "vybrano": true,
   "slug": "dum-u-tri-moureninu"
  },
@@ -4152,7 +4233,7 @@
   "strecha_px": 3200,
   "strecha_podil": 1.04,
   "celkem_px": 9464,
-  "poradi": 140,
+  "poradi": 143,
   "vybrano": true,
   "slug": "vila-dieterle"
  },
@@ -4179,7 +4260,7 @@
   "strecha_px": 5312,
   "strecha_podil": 1.02,
   "celkem_px": 11488,
-  "poradi": 141,
+  "poradi": 144,
   "vybrano": true,
   "slug": "hotel-adria"
  },
@@ -4206,7 +4287,7 @@
   "strecha_px": 2884,
   "strecha_podil": 1.05,
   "celkem_px": 9052,
-  "poradi": 142,
+  "poradi": 145,
   "vybrano": true,
   "slug": "vila-mimosa"
  },
@@ -4233,7 +4314,7 @@
   "strecha_px": 2908,
   "strecha_podil": 1.03,
   "celkem_px": 8996,
-  "poradi": 143,
+  "poradi": 146,
   "vybrano": true,
   "slug": "vila-shakespeare"
  },
@@ -4266,9 +4347,36 @@
   "strecha_px": 3464,
   "strecha_podil": 1.04,
   "celkem_px": 9488,
-  "poradi": 144,
+  "poradi": 147,
   "vybrano": true,
   "slug": "lutzowova-vila"
+ },
+ {
+  "nazev": "kostel jména panny Marie",
+  "druh": "pojmenovaná budova",
+  "lat": 50.196049,
+  "lon": 12.870003,
+  "typ": [
+   "občanská stavba"
+  ],
+  "ctverec": [
+   0,
+   -1
+  ],
+  "oids": [
+   "668fba5d"
+  ],
+  "adresa": "Staromlýnská 1",
+  "plocha_m2": 174,
+  "vyska_m": 14.6,
+  "fasady_px": 5932,
+  "fasady_podil": 0.94,
+  "strecha_px": 2368,
+  "strecha_podil": 1.09,
+  "celkem_px": 8300,
+  "poradi": 148,
+  "vybrano": false,
+  "slug": "kostel-jmena-panny-marie"
  },
  {
   "nazev": "vila Hess",
@@ -4293,7 +4401,7 @@
   "strecha_px": 2292,
   "strecha_podil": 1.03,
   "celkem_px": 8100,
-  "poradi": 145,
+  "poradi": 149,
   "vybrano": true,
   "slug": "vila-hess"
  },
@@ -4320,7 +4428,7 @@
   "strecha_px": 2720,
   "strecha_podil": 1.05,
   "celkem_px": 8520,
-  "poradi": 146,
+  "poradi": 150,
   "vybrano": false,
   "slug": "festival"
  },
@@ -4353,7 +4461,7 @@
   "strecha_px": 3968,
   "strecha_podil": 1.06,
   "celkem_px": 9432,
-  "poradi": 147,
+  "poradi": 151,
   "vybrano": true,
   "slug": "soubor-domu-marianskolazenske-ul"
  },
@@ -4386,7 +4494,7 @@
   "strecha_px": 3772,
   "strecha_podil": 1.05,
   "celkem_px": 9188,
-  "poradi": 148,
+  "poradi": 152,
   "vybrano": true,
   "slug": "lazensky-dum-heluan"
  },
@@ -4419,7 +4527,7 @@
   "strecha_px": 2920,
   "strecha_podil": 1.02,
   "celkem_px": 8196,
-  "poradi": 149,
+  "poradi": 153,
   "vybrano": true,
   "slug": "dum-embassy"
  },
@@ -4452,7 +4560,7 @@
   "strecha_px": 1640,
   "strecha_podil": 1.09,
   "celkem_px": 6712,
-  "poradi": 150,
+  "poradi": 154,
   "vybrano": true,
   "slug": "kostel-svateho-urbana"
  },
@@ -4479,7 +4587,7 @@
   "strecha_px": 2632,
   "strecha_podil": 1.05,
   "celkem_px": 7620,
-  "poradi": 151,
+  "poradi": 155,
   "vybrano": true,
   "slug": "vila-koretz"
  },
@@ -4506,7 +4614,7 @@
   "strecha_px": 3936,
   "strecha_podil": 1.04,
   "celkem_px": 8912,
-  "poradi": 152,
+  "poradi": 156,
   "vybrano": true,
   "slug": "hotel-slovan"
  },
@@ -4533,7 +4641,7 @@
   "strecha_px": 2464,
   "strecha_podil": 1.06,
   "celkem_px": 7356,
-  "poradi": 153,
+  "poradi": 157,
   "vybrano": true,
   "slug": "lanovka-diana"
  },
@@ -4566,7 +4674,7 @@
   "strecha_px": 1912,
   "strecha_podil": 1.06,
   "celkem_px": 6800,
-  "poradi": 154,
+  "poradi": 158,
   "vybrano": true,
   "slug": "ustredni-hrbitov"
  },
@@ -4599,9 +4707,42 @@
   "strecha_px": 3200,
   "strecha_podil": 1.01,
   "celkem_px": 8068,
-  "poradi": 155,
+  "poradi": 159,
   "vybrano": true,
   "slug": "dum-perun"
+ },
+ {
+  "wikidata": "Q22693876",
+  "nazev": "Starý mlýn",
+  "popis": "kulturní památka České republiky v obci Březová",
+  "uskp": "101816",
+  "lat": 50.19569,
+  "lon": 12.86694,
+  "foto": "Březová, Starý mlýn Hotel 2.jpg",
+  "commons": "Old mill in Březová (Karlovy Vary District)",
+  "cswiki": "Starý mlýn",
+  "typ": [
+   "vodní mlýn"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   -1
+  ],
+  "oids": [
+   "69585c66"
+  ],
+  "adresa": "Staromlýnská 26",
+  "plocha_m2": 209,
+  "vyska_m": 13.0,
+  "fasady_px": 4808,
+  "fasady_podil": 0.92,
+  "strecha_px": 2640,
+  "strecha_podil": 1.01,
+  "celkem_px": 7448,
+  "poradi": 160,
+  "vybrano": false,
+  "slug": "stary-mlyn"
  },
  {
   "wikidata": "Q37340495",
@@ -4632,7 +4773,7 @@
   "strecha_px": 2588,
   "strecha_podil": 1.04,
   "celkem_px": 7360,
-  "poradi": 156,
+  "poradi": 161,
   "vybrano": true,
   "slug": "zajezdni-hostinec-helenin-dvur"
  },
@@ -4665,7 +4806,7 @@
   "strecha_px": 3708,
   "strecha_podil": 0.92,
   "celkem_px": 8464,
-  "poradi": 157,
+  "poradi": 162,
   "vybrano": true,
   "slug": "dum-petr"
  },
@@ -4698,9 +4839,63 @@
   "strecha_px": 1592,
   "strecha_podil": 1.08,
   "celkem_px": 5968,
-  "poradi": 158,
+  "poradi": 163,
   "vybrano": true,
   "slug": "dum-cp-580"
+ },
+ {
+  "nazev": "Globus",
+  "druh": "pojmenovaná budova",
+  "lat": 50.218528,
+  "lon": 12.809441,
+  "typ": [
+   "stavba pro dopravu"
+  ],
+  "ctverec": [
+   -2,
+   0
+  ],
+  "oids": [
+   "3122818a"
+  ],
+  "adresa": null,
+  "plocha_m2": 311,
+  "vyska_m": 5.9,
+  "fasady_px": 4316,
+  "fasady_podil": 1.04,
+  "strecha_px": 4136,
+  "strecha_podil": 1.06,
+  "celkem_px": 8452,
+  "poradi": 164,
+  "vybrano": true,
+  "slug": "globus-2"
+ },
+ {
+  "nazev": "BMW DyCom Group",
+  "druh": "pojmenovaná budova",
+  "lat": 50.222719,
+  "lon": 12.804691,
+  "typ": [
+   "budova"
+  ],
+  "ctverec": [
+   -2,
+   0
+  ],
+  "oids": [
+   "1b75ef93"
+  ],
+  "adresa": null,
+  "plocha_m2": 1049,
+  "vyska_m": 9.0,
+  "fasady_px": 4216,
+  "fasady_podil": 0.7,
+  "strecha_px": 13208,
+  "strecha_podil": 1.01,
+  "celkem_px": 17424,
+  "poradi": 165,
+  "vybrano": true,
+  "slug": "bmw-dycom-group"
  },
  {
   "nazev": "Zubař MDDr. Fomenko",
@@ -4719,13 +4914,13 @@
   ],
   "adresa": "Májová 196",
   "plocha_m2": 155,
-  "vyska_m": 13.2,
-  "fasady_px": 4136,
-  "fasady_podil": 0.87,
-  "strecha_px": 2004,
-  "strecha_podil": 1.04,
-  "celkem_px": 6140,
-  "poradi": 159,
+  "vyska_m": 13.1,
+  "fasady_px": 4096,
+  "fasady_podil": 0.86,
+  "strecha_px": 1972,
+  "strecha_podil": 1.02,
+  "celkem_px": 6068,
+  "poradi": 166,
   "vybrano": false,
   "slug": "zubar-mddr-fomenko"
  },
@@ -4752,7 +4947,7 @@
   "strecha_px": 18116,
   "strecha_podil": 1.02,
   "celkem_px": 22184,
-  "poradi": 160,
+  "poradi": 167,
   "vybrano": false,
   "slug": "zimni-stadion"
  },
@@ -4779,7 +4974,7 @@
   "strecha_px": 3840,
   "strecha_podil": 1.04,
   "celkem_px": 7164,
-  "poradi": 161,
+  "poradi": 168,
   "vybrano": true,
   "slug": "zamecke-lazne"
  },
@@ -4806,7 +5001,7 @@
   "strecha_px": 4068,
   "strecha_podil": 1.08,
   "celkem_px": 7308,
-  "poradi": 162,
+  "poradi": 169,
   "vybrano": true,
   "slug": "sadova-kolonada"
  },
@@ -4839,7 +5034,7 @@
   "strecha_px": 3096,
   "strecha_podil": 0.87,
   "celkem_px": 6152,
-  "poradi": 163,
+  "poradi": 170,
   "vybrano": false,
   "slug": "kostel-svate-mari-magdaleny"
  },
@@ -4866,7 +5061,7 @@
   "strecha_px": 2836,
   "strecha_podil": 1.08,
   "celkem_px": 5828,
-  "poradi": 164,
+  "poradi": 171,
   "vybrano": false,
   "slug": "ubytovna-vodaku-karlovy-vary"
  },
@@ -4893,7 +5088,7 @@
   "strecha_px": 3800,
   "strecha_podil": 1.05,
   "celkem_px": 6668,
-  "poradi": 165,
+  "poradi": 172,
   "vybrano": false,
   "slug": "museum-moser"
  },
@@ -4920,7 +5115,7 @@
   "strecha_px": 2436,
   "strecha_podil": 1.01,
   "celkem_px": 5268,
-  "poradi": 166,
+  "poradi": 173,
   "vybrano": false,
   "slug": "re-max-glorion"
  },
@@ -4953,7 +5148,7 @@
   "strecha_px": 6684,
   "strecha_podil": 1.04,
   "celkem_px": 9460,
-  "poradi": 167,
+  "poradi": 174,
   "vybrano": true,
   "slug": "trzni-kolonada"
  },
@@ -4986,7 +5181,7 @@
   "strecha_px": 1912,
   "strecha_podil": 1.05,
   "celkem_px": 4648,
-  "poradi": 168,
+  "poradi": 175,
   "vybrano": true,
   "slug": "dum-walter-scott"
  },
@@ -5019,7 +5214,7 @@
   "strecha_px": 1356,
   "strecha_podil": 1.09,
   "celkem_px": 3984,
-  "poradi": 169,
+  "poradi": 176,
   "vybrano": true,
   "slug": "zamecka-vez"
  },
@@ -5052,7 +5247,7 @@
   "strecha_px": 5224,
   "strecha_podil": 0.96,
   "celkem_px": 7824,
-  "poradi": 170,
+  "poradi": 177,
   "vybrano": true,
   "slug": "hotel-palacky"
  },
@@ -5079,7 +5274,7 @@
   "strecha_px": 13008,
   "strecha_podil": 1.04,
   "celkem_px": 15568,
-  "poradi": 171,
+  "poradi": 178,
   "vybrano": false,
   "slug": "inter-cars"
  },
@@ -5112,7 +5307,7 @@
   "strecha_px": 5072,
   "strecha_podil": 0.6,
   "celkem_px": 7316,
-  "poradi": 172,
+  "poradi": 179,
   "vybrano": true,
   "slug": "dum-romance"
  },
@@ -5145,9 +5340,42 @@
   "strecha_px": 1076,
   "strecha_podil": 0.67,
   "celkem_px": 3252,
-  "poradi": 173,
+  "poradi": 180,
   "vybrano": true,
   "slug": "dum-zawojski"
+ },
+ {
+  "wikidata": "Q30726298",
+  "nazev": "Usedlost čp. 5",
+  "popis": "kulturní památka České republiky v obci Březová",
+  "uskp": "10439/4-4833",
+  "lat": 50.1964028,
+  "lon": 12.8726953,
+  "foto": "Venkovská usedlost Keramická 5, Březová (okres Karlovy Vary)2.jpg",
+  "commons": "Keramická 5 (Březová)",
+  "cswiki": null,
+  "typ": [
+   "usedlost"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   0,
+   -1
+  ],
+  "oids": [
+   "403cb16a"
+  ],
+  "adresa": "Keramická 5",
+  "plocha_m2": 96,
+  "vyska_m": 9.0,
+  "fasady_px": 2044,
+  "fasady_podil": 1.0,
+  "strecha_px": 1312,
+  "strecha_podil": 1.1,
+  "celkem_px": 3356,
+  "poradi": 181,
+  "vybrano": false,
+  "slug": "usedlost-cp-5"
  },
  {
   "wikidata": "Q31515495",
@@ -5178,7 +5406,7 @@
   "strecha_px": 3972,
   "strecha_podil": 1.03,
   "celkem_px": 5860,
-  "poradi": 174,
+  "poradi": 182,
   "vybrano": true,
   "slug": "zakladni-skola-2"
  },
@@ -5211,7 +5439,7 @@
   "strecha_px": 2092,
   "strecha_podil": 0.51,
   "celkem_px": 3980,
-  "poradi": 175,
+  "poradi": 183,
   "vybrano": true,
   "slug": "lazensky-dum-split"
  },
@@ -5238,15 +5466,48 @@
   ],
   "adresa": "Borská 113",
   "plocha_m2": 99,
-  "vyska_m": 10.5,
-  "fasady_px": 1824,
-  "fasady_podil": 0.67,
-  "strecha_px": 1344,
-  "strecha_podil": 1.09,
-  "celkem_px": 3168,
-  "poradi": 176,
+  "vyska_m": 10.7,
+  "fasady_px": 1808,
+  "fasady_podil": 0.65,
+  "strecha_px": 1296,
+  "strecha_podil": 1.05,
+  "celkem_px": 3104,
+  "poradi": 184,
   "vybrano": false,
   "slug": "dum-cp-113"
+ },
+ {
+  "wikidata": "Q33246373",
+  "nazev": "Dům čp. 10",
+  "popis": "kulturní památka České republiky na území obce Dalovice",
+  "uskp": "35023/4-781",
+  "lat": 50.2559653,
+  "lon": 12.9035433,
+  "foto": "3-Dalovice-Vysoká-Letní ul.č.p.10.jpg",
+  "commons": "Homestead Nr.10 in Vysoká (Dalovice)",
+  "cswiki": null,
+  "typ": [
+   "dům"
+  ],
+  "druh": "památka",
+  "ctverec": [
+   1,
+   2
+  ],
+  "oids": [
+   "369ff6c0"
+  ],
+  "adresa": "Letní 10",
+  "plocha_m2": 94,
+  "vyska_m": 9.2,
+  "fasady_px": 1800,
+  "fasady_podil": 1.02,
+  "strecha_px": 1228,
+  "strecha_podil": 1.04,
+  "celkem_px": 3028,
+  "poradi": 185,
+  "vybrano": false,
+  "slug": "dum-cp-10"
  },
  {
   "wikidata": "Q31514465",
@@ -5278,7 +5539,7 @@
   "strecha_px": 1884,
   "strecha_podil": 1.0,
   "celkem_px": 3588,
-  "poradi": 177,
+  "poradi": 186,
   "vybrano": true,
   "slug": "kostel-svateho-ondreje-s-mozarto"
  },
@@ -5311,42 +5572,9 @@
   "strecha_px": 1428,
   "strecha_podil": 1.03,
   "celkem_px": 3088,
-  "poradi": 178,
+  "poradi": 187,
   "vybrano": true,
   "slug": "stara-prazska-silnice"
- },
- {
-  "wikidata": "Q33246373",
-  "nazev": "Dům čp. 10",
-  "popis": "kulturní památka České republiky na území obce Dalovice",
-  "uskp": "35023/4-781",
-  "lat": 50.2559653,
-  "lon": 12.9035433,
-  "foto": "3-Dalovice-Vysoká-Letní ul.č.p.10.jpg",
-  "commons": "Homestead Nr.10 in Vysoká (Dalovice)",
-  "cswiki": null,
-  "typ": [
-   "dům"
-  ],
-  "druh": "památka",
-  "ctverec": [
-   1,
-   2
-  ],
-  "oids": [
-   "369ff6c0"
-  ],
-  "adresa": "Letní 10",
-  "plocha_m2": 94,
-  "vyska_m": 8.5,
-  "fasady_px": 1548,
-  "fasady_podil": 0.98,
-  "strecha_px": 1228,
-  "strecha_podil": 1.04,
-  "celkem_px": 2776,
-  "poradi": 179,
-  "vybrano": false,
-  "slug": "dum-cp-10"
  },
  {
   "nazev": "F1rst Carwash",
@@ -5371,7 +5599,7 @@
   "strecha_px": 3352,
   "strecha_podil": 1.07,
   "celkem_px": 4872,
-  "poradi": 180,
+  "poradi": 188,
   "vybrano": false,
   "slug": "f1rst-carwash"
  },
@@ -5404,7 +5632,7 @@
   "strecha_px": 1016,
   "strecha_podil": 1.13,
   "celkem_px": 2464,
-  "poradi": 181,
+  "poradi": 189,
   "vybrano": true,
   "slug": "postovni-dvur"
  },
@@ -5437,7 +5665,7 @@
   "strecha_px": 600,
   "strecha_podil": 0.29,
   "celkem_px": 2012,
-  "poradi": 182,
+  "poradi": 190,
   "vybrano": true,
   "slug": "dum-olympie"
  },
@@ -5458,13 +5686,13 @@
   ],
   "adresa": "Sadov 7",
   "plocha_m2": 183,
-  "vyska_m": 7.5,
-  "fasady_px": 1384,
-  "fasady_podil": 1.08,
-  "strecha_px": 2452,
+  "vyska_m": 7.8,
+  "fasady_px": 1392,
+  "fasady_podil": 1.04,
+  "strecha_px": 2448,
   "strecha_podil": 1.07,
-  "celkem_px": 3836,
-  "poradi": 183,
+  "celkem_px": 3840,
+  "poradi": 191,
   "vybrano": false,
   "slug": "sasanka"
  },
@@ -5497,7 +5725,7 @@
   "strecha_px": 6076,
   "strecha_podil": 0.95,
   "celkem_px": 7456,
-  "poradi": 184,
+  "poradi": 192,
   "vybrano": true,
   "slug": "dum-cp-578-muzeum"
  },
@@ -5531,7 +5759,7 @@
   "strecha_px": 6076,
   "strecha_podil": 0.95,
   "celkem_px": 7456,
-  "poradi": 185,
+  "poradi": 193,
   "vybrano": true,
   "slug": "dum-jiskra"
  },
@@ -5564,7 +5792,7 @@
   "strecha_px": 424,
   "strecha_podil": 0.61,
   "celkem_px": 1744,
-  "poradi": 186,
+  "poradi": 194,
   "vybrano": true,
   "slug": "dum-zlaty-jelen"
  },
@@ -5591,7 +5819,7 @@
   "strecha_px": 13068,
   "strecha_podil": 0.97,
   "celkem_px": 14272,
-  "poradi": 187,
+  "poradi": 195,
   "vybrano": false,
   "slug": "autobond"
  },
@@ -5625,7 +5853,7 @@
   "strecha_px": 1268,
   "strecha_podil": 0.52,
   "celkem_px": 1956,
-  "poradi": 188,
+  "poradi": 196,
   "vybrano": true,
   "slug": "lazensky-dum-bily-lev"
  },
@@ -5652,7 +5880,7 @@
   "strecha_px": 4132,
   "strecha_podil": 0.97,
   "celkem_px": 4768,
-  "poradi": 189,
+  "poradi": 197,
   "vybrano": false,
   "slug": "stop-cafe"
  },
@@ -5685,7 +5913,7 @@
   "strecha_px": 4052,
   "strecha_podil": 0.87,
   "celkem_px": 4680,
-  "poradi": 190,
+  "poradi": 198,
   "vybrano": true,
   "slug": "lazensky-dum-quisisana"
  },
@@ -5712,7 +5940,7 @@
   "strecha_px": 2592,
   "strecha_podil": 0.98,
   "celkem_px": 3168,
-  "poradi": 191,
+  "poradi": 199,
   "vybrano": false,
   "slug": "apartments-victoria"
  },
@@ -5745,7 +5973,7 @@
   "strecha_px": 5992,
   "strecha_podil": 0.69,
   "celkem_px": 6356,
-  "poradi": 192,
+  "poradi": 200,
   "vybrano": true,
   "slug": "dum-mesto-olomouc"
  },
@@ -5778,7 +6006,7 @@
   "strecha_px": 24,
   "strecha_podil": 0.02,
   "celkem_px": 204,
-  "poradi": 193,
+  "poradi": 201,
   "vybrano": true,
   "slug": "lazensky-dum-elefant"
  },
@@ -5811,7 +6039,7 @@
   "strecha_px": 1464,
   "strecha_podil": 0.32,
   "celkem_px": 1592,
-  "poradi": 194,
+  "poradi": 202,
   "vybrano": true,
   "slug": "lazensky-dum-continental"
  },
@@ -5844,7 +6072,7 @@
   "strecha_px": 5140,
   "strecha_podil": 0.85,
   "celkem_px": 5252,
-  "poradi": 195,
+  "poradi": 203,
   "vybrano": true,
   "slug": "kostel-svatych-petra-a-pavla"
  },
@@ -5877,7 +6105,7 @@
   "strecha_px": 1880,
   "strecha_podil": 0.43,
   "celkem_px": 1932,
-  "poradi": 196,
+  "poradi": 204,
   "vybrano": true,
   "slug": "lazensky-dum-kladno"
  },
@@ -5910,7 +6138,7 @@
   "strecha_px": 1908,
   "strecha_podil": 0.59,
   "celkem_px": 1920,
-  "poradi": 197,
+  "poradi": 205,
   "vybrano": true,
   "slug": "dum-kral-anglicky"
  },
@@ -5943,7 +6171,7 @@
   "strecha_px": 156,
   "strecha_podil": 0.07,
   "celkem_px": 156,
-  "poradi": 198,
+  "poradi": 206,
   "vybrano": true,
   "slug": "dum-mickiewicz"
  },
@@ -5976,7 +6204,7 @@
   "strecha_px": 0,
   "strecha_podil": 0.0,
   "celkem_px": 0,
-  "poradi": 199,
+  "poradi": 207,
   "vybrano": true,
   "slug": "lazensky-dum-hornik"
  },
@@ -6009,7 +6237,7 @@
   "strecha_px": 812,
   "strecha_podil": 0.43,
   "celkem_px": 812,
-  "poradi": 200,
+  "poradi": 208,
   "vybrano": true,
   "slug": "lazensky-dum-tri-jehnatka"
  },
@@ -6040,7 +6268,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 201,
+  "poradi": 209,
   "vybrano": false,
   "slug": "alzbetiny-lazne"
  },
@@ -6071,7 +6299,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 202,
+  "poradi": 210,
   "vybrano": true,
   "slug": "busta-adama-mickiewicze"
  },
@@ -6104,7 +6332,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 203,
+  "poradi": 211,
   "vybrano": true,
   "slug": "busta-j-w-goetha"
  },
@@ -6135,7 +6363,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 204,
+  "poradi": 212,
   "vybrano": true,
   "slug": "busta-cara-petra-velikeho"
  },
@@ -6166,7 +6394,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 205,
+  "poradi": 213,
   "vybrano": false,
   "slug": "chebsky-most"
  },
@@ -6197,7 +6425,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 206,
+  "poradi": 214,
   "vybrano": true,
   "slug": "chramek-knezny-kuronske-dorotein"
  },
@@ -6228,9 +6456,40 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 207,
+  "poradi": 215,
   "vybrano": false,
   "slug": "dalovice-2"
+ },
+ {
+  "wikidata": "Q37287630",
+  "nazev": "Dvě hromady železné strusky",
+  "popis": "kulturní památka České republiky na území obce Hory",
+  "uskp": "15421/4-821",
+  "lat": 50.199798,
+  "lon": 12.8092264,
+  "foto": "Hory hromady železné strusky duben 2021 (2).jpg",
+  "commons": "Hromady železné strusky (Hory)",
+  "cswiki": null,
+  "typ": [
+   "archeologická lokalita"
+  ],
+  "druh": "drobná památka (bez budovy)",
+  "ctverec": [
+   -2,
+   -1
+  ],
+  "oids": [],
+  "adresa": null,
+  "fasady_px": 0,
+  "fasady_podil": 0,
+  "strecha_px": 0,
+  "strecha_podil": 0,
+  "celkem_px": 0,
+  "plocha_m2": 0,
+  "vyska_m": null,
+  "poradi": 216,
+  "vybrano": false,
+  "slug": "dve-hromady-zelezne-strusky"
  },
  {
   "wikidata": "Q37340540",
@@ -6259,7 +6518,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 208,
+  "poradi": 217,
   "vybrano": false,
   "slug": "dum-cp-308"
  },
@@ -6290,7 +6549,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 209,
+  "poradi": 218,
   "vybrano": true,
   "slug": "findlateruv-altan"
  },
@@ -6321,7 +6580,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 210,
+  "poradi": 219,
   "vybrano": false,
   "slug": "hradiste"
  },
@@ -6352,7 +6611,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 211,
+  "poradi": 220,
   "vybrano": true,
   "slug": "kaple-ecce-homo"
  },
@@ -6383,7 +6642,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 212,
+  "poradi": 221,
   "vybrano": false,
   "slug": "labitzkeho-lavka"
  },
@@ -6414,7 +6673,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 213,
+  "poradi": 222,
   "vybrano": false,
   "slug": "mestska-pamatkova-zona-karlovy-v"
  },
@@ -6446,7 +6705,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 214,
+  "poradi": 223,
   "vybrano": true,
   "slug": "pamatnik-friedricha-schillera"
  },
@@ -6477,7 +6736,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 215,
+  "poradi": 224,
   "vybrano": true,
   "slug": "pomnik-bedricha-smetany"
  },
@@ -6509,7 +6768,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 216,
+  "poradi": 225,
   "vybrano": true,
   "slug": "pomnik-ludwiga-van-beethovena"
  },
@@ -6541,7 +6800,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 217,
+  "poradi": 226,
   "vybrano": false,
   "slug": "premilovice"
  },
@@ -6572,7 +6831,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 218,
+  "poradi": 227,
   "vybrano": true,
   "slug": "sadova-kolonada"
  },
@@ -6605,9 +6864,40 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 219,
+  "poradi": 228,
   "vybrano": true,
   "slug": "sloup-se-sousosim-nejsvetejsi-tr"
+ },
+ {
+  "wikidata": "Q37287613",
+  "nazev": "Smírčí kříž",
+  "popis": "kulturní památka České republiky na území obce Hory",
+  "uskp": "10183/4-4976",
+  "lat": 50.196005,
+  "lon": 12.783374,
+  "foto": "Vildenava (Hory) smírčí kříž.jpg",
+  "commons": "Penitence cross in Vildenava",
+  "cswiki": "Smírčí kříž u Vildenavy",
+  "typ": [
+   "smírčí kříž"
+  ],
+  "druh": "drobná památka (bez budovy)",
+  "ctverec": [
+   -2,
+   -1
+  ],
+  "oids": [],
+  "adresa": null,
+  "fasady_px": 0,
+  "fasady_podil": 0,
+  "strecha_px": 0,
+  "strecha_podil": 0,
+  "celkem_px": 0,
+  "plocha_m2": 0,
+  "vyska_m": null,
+  "poradi": 229,
+  "vybrano": true,
+  "slug": "smirci-kriz-2"
  },
  {
   "wikidata": "Q37340601",
@@ -6636,7 +6926,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 220,
+  "poradi": 230,
   "vybrano": true,
   "slug": "smirci-kriz"
  },
@@ -6667,7 +6957,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 221,
+  "poradi": 231,
   "vybrano": true,
   "slug": "smirci-kriz-2"
  },
@@ -6698,7 +6988,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 222,
+  "poradi": 232,
   "vybrano": true,
   "slug": "socha-hygie"
  },
@@ -6729,7 +7019,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 223,
+  "poradi": 233,
   "vybrano": true,
   "slug": "socha-karla-iv"
  },
@@ -6760,7 +7050,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 224,
+  "poradi": 234,
   "vybrano": true,
   "slug": "socha-karla-iv-2"
  },
@@ -6791,7 +7081,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 225,
+  "poradi": 235,
   "vybrano": true,
   "slug": "socha-svateho-jana-nepomuckeho"
  },
@@ -6822,9 +7112,40 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 226,
+  "poradi": 236,
   "vybrano": true,
   "slug": "socha-svateho-jana-nepomuckeho-2"
+ },
+ {
+  "wikidata": "Q26430309",
+  "nazev": "Tašovice",
+  "popis": "archeologická lokalita",
+  "uskp": "36560/4-1055",
+  "lat": 50.2112956,
+  "lon": 12.8081436,
+  "foto": "Tašovice 2016-08-14 Starý Loket od Ohře.jpg",
+  "commons": "Starý Loket",
+  "cswiki": "Tašovice (hradiště)",
+  "typ": [
+   "hradiště"
+  ],
+  "druh": "drobná památka (bez budovy)",
+  "ctverec": [
+   -2,
+   0
+  ],
+  "oids": [],
+  "adresa": null,
+  "fasady_px": 0,
+  "fasady_podil": 0,
+  "strecha_px": 0,
+  "strecha_podil": 0,
+  "celkem_px": 0,
+  "plocha_m2": 0,
+  "vyska_m": null,
+  "poradi": 237,
+  "vybrano": false,
+  "slug": "tasovice"
  },
  {
   "wikidata": "Q11087180",
@@ -6853,7 +7174,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 227,
+  "poradi": 238,
   "vybrano": true,
   "slug": "vyhlidka-karla-iv-rozhledna"
  },
@@ -6884,7 +7205,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 228,
+  "poradi": 239,
   "vybrano": true,
   "slug": "zamecka-kolonada"
  },
@@ -6915,7 +7236,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 229,
+  "poradi": 240,
   "vybrano": true,
   "slug": "alegoricka-socha-mesice-ledna"
  },
@@ -6946,7 +7267,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 230,
+  "poradi": 241,
   "vybrano": true,
   "slug": "alegoricka-socha-mesice-zari"
  },
@@ -6977,7 +7298,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 231,
+  "poradi": 242,
   "vybrano": false,
   "slug": "dum-u-zlateho-klice-muzeum"
  },
@@ -7008,7 +7329,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 232,
+  "poradi": 243,
   "vybrano": false,
   "slug": "dum-cp-19"
  },
@@ -7039,7 +7360,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 233,
+  "poradi": 244,
   "vybrano": true,
   "slug": "kaple-ecce-homo-2"
  },
@@ -7071,7 +7392,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 234,
+  "poradi": 245,
   "vybrano": true,
   "slug": "kaple-svate-anny"
  },
@@ -7104,7 +7425,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 235,
+  "poradi": 246,
   "vybrano": true,
   "slug": "kostel-svateho-linharta"
  },
@@ -7135,7 +7456,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 236,
+  "poradi": 247,
   "vybrano": false,
   "slug": "lazensky-dum-alser"
  },
@@ -7166,7 +7487,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 237,
+  "poradi": 248,
   "vybrano": false,
   "slug": "lazensky-dum-labitzky"
  },
@@ -7197,7 +7518,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 238,
+  "poradi": 249,
   "vybrano": false,
   "slug": "socha-panny-marie-neposkvrneneho"
  },
@@ -7228,7 +7549,7 @@
   "celkem_px": 0,
   "plocha_m2": 0,
   "vyska_m": null,
-  "poradi": 239,
+  "poradi": 250,
   "vybrano": false,
   "slug": "socha-svateho-bernarda-z-clairva"
  }

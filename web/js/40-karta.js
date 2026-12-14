@@ -42,7 +42,7 @@
       const r = await fetch('api/report', { method: 'POST', headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ ...repTarget, note: $('repNote').value.trim() }) });
       const d = await r.json().catch(() => ({}));
-      if (d.ok) { $('repNote').value = ''; repMsg('Díky! Hlášení je odeslané.', 'ok'); }
+      if (d.ok) { udalost('hlaseni'); $('repNote').value = ''; repMsg('Díky! Hlášení je odeslané.', 'ok'); }
       else repMsg(d.msg || 'Hlášení se nepovedlo odeslat. Zkuste to prosím za chvíli.', 'err');
     } catch { repMsg('Hlášení teď nejde odeslat (bez připojení?). Zkuste to prosím později.', 'err'); }
     $('reportForm').querySelector('button').disabled = false;
@@ -60,6 +60,7 @@
     const nm = pl ? pl.name : b.name;
     const story = (pl && pl.text) || b.text || (nm && placeByName[nm] ? placeByName[nm].text : null);
     const title = nm || b.cls[0].toUpperCase() + b.cls.slice(1);
+    udalost('karta_budovy');
     showCard({ title, text: story, lon: b.lon, lat: b.lat, k: b.k, rows: [
       ['Adresa', (b.addr || []).join(', ')], ['Typ', nm ? b.cls : null],
     ] });

@@ -1,0 +1,34 @@
+{
+ "nazev": "Jeskynní vyhlídka",
+ "skupina": "30. várka: jih (Březová, Kolová, Svatošské skály)",
+ "druh": "ručně přidaná drobná památka",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.19415,
+ "lon": 12.78929,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "vyhlídka nad Ohří; model jen pokud je na fotkách stavba (altán, zábradlí, kříž)",
+ "typ": [
+  "vyhlídka"
+ ],
+ "oids": [],
+ "ctverec": [
+  -2,
+  -1
+ ],
+ "bod": [
+  -5172.43,
+  -2217.01
+ ],
+ "budovy": [],
+ "ram": {
+  "x": -5172.43,
+  "y": -2217.01,
+  "a": 0.0,
+  "L": 0.0,
+  "W": 0.0
+ },
+ "z": 82.0
+}

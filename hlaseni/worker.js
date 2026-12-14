@@ -2,6 +2,7 @@
 // POST /api/report uloží hlášení z mapy, /admin je přehled hlášení. Návod je v README (Hlášení nepřesností).
 // /admin a /api/admin/* chrání heslo (HTTP Basic, secret ADMIN_PASSWORD: `npx wrangler secret put ADMIN_PASSWORD`).
 // Uživatelské jméno se nekontroluje. Ukládá se jen text hlášení a hash IP adresy (kvůli limitu), ne IP samotná.
+// POST /api/u je počítadlo akcí v mapě (tabulka udalosti: den, název, součet; nic o návštěvníkovi), přehled v /admin.
 import { onRequest as flights } from '../functions/api/flights.js';
 import { onRequest as pluhy } from '../functions/api/pluhy.js';
 import { onRequest as ohre } from '../functions/api/ohre.js';
@@ -50,6 +51,53 @@ async function report(req, env) {
   return json({ ok: true });
 }
 
+// počítadlo akcí: POST /api/u {u: "nazev"} přičte 1 k (dnešek, název). Jen povolené názvy a jen z vlastního webu.
+const UDALOSTI = /^(otevreni|karta_budovy|misto|hledani|sdileni|plocha|napoveda|hlaseni|letadlo|pramen|ohre_karta|ohre_simulace|kamzik_(start|hotovo)_[1-9]|kamzik_vse|trasa_[a-z0-9_]{1,30}|osobnost_[a-z0-9_]{1,30})$/;
+async function udalost(req, env) {
+  const o = req.headers.get('origin');
+  if (o && new URL(o).host !== new URL(req.url).host) return new Response(null, { status: 403 });
+  let d; try { d = await req.json(); } catch { return new Response(null, { status: 400 }); }
+  const u = String(d?.u || '');
+  if (!UDALOSTI.test(u)) return new Response(null, { status: 400 });
+  const den = new Date().toISOString().slice(0, 10);
+  await env.DB.prepare('INSERT INTO udalosti (den, udalost, pocet) VALUES (?, ?, 1) ON CONFLICT(den, udalost) DO UPDATE SET pocet = pocet + 1').bind(den, u).run();
+  return new Response(null, { status: 204 });
+}
+
+async function adminUdalosti(req, env) {
+  const dni = Math.min(400, Math.max(1, +new URL(req.url).searchParams.get('dni') || 30));
+  const r = await env.DB.prepare(`SELECT den, udalost, pocet FROM udalosti WHERE den >= date('now', ?) ORDER BY den DESC, udalost`).bind(`-${dni - 1} days`).all();
+  return json({ dni, rows: r.results });
+}
+
+// Cloudflare Web Analytics (sekce Návštěvnost): návštěvy po dnech, odkud lidé přišli, zařízení, země za posledních 30 dní.
+// Potřebuje CF_ACCOUNT_ID + CF_SITE_TAG (wrangler.toml) a tajný CF_ANALYTICS_TOKEN (jen čtení Account Analytics).
+async function adminCf(req, env) { return json(await cfData(env, 30)); }
+async function cfData(env, dni) {
+  if (!env.CF_ANALYTICS_TOKEN || !env.CF_ACCOUNT_ID || !env.CF_SITE_TAG) return { ok: false, err: 'bez klice' };
+  const od = new Date(Date.now() - (dni - 1) * 864e5).toISOString().slice(0, 10);
+  const g = (lim, dim, ord) => `rumPageloadEventsAdaptiveGroups(limit:${lim}, filter:{siteTag:$s, date_geq:$d}, orderBy:[${ord}]){ count sum{visits} dimensions{${dim}} }`;
+  const query = `query($a:String!,$s:String!,$d:Date!){viewer{accounts(filter:{accountTag:$a}){ dny: ${g(31, 'date', 'date_ASC')} odkud: ${g(8, 'refererHost', 'sum_visits_DESC')} zarizeni: ${g(4, 'deviceType', 'sum_visits_DESC')} zeme: ${g(6, 'countryName', 'sum_visits_DESC')} }}}`;
+  const r = await fetch('https://api.cloudflare.com/client/v4/graphql', { method: 'POST', headers: { authorization: `Bearer ${env.CF_ANALYTICS_TOKEN}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ query, variables: { a: env.CF_ACCOUNT_ID, s: env.CF_SITE_TAG, d: od } }) });
+  const d = await r.json().catch(() => null);
+  const a = d?.data?.viewer?.accounts?.[0];
+  if (!a) return { ok: false, err: 'cloudflare', msg: d?.errors?.[0]?.message || `HTTP ${r.status}` };
+  const m = (L, k) => L.map((x) => ({ k: x.dimensions[k], visits: x.sum.visits, views: x.count }));
+  return { ok: true, dny: m(a.dny, 'date'), odkud: m(a.odkud, 'refererHost'), zarizeni: m(a.zarizeni, 'deviceType'), zeme: m(a.zeme, 'countryName') };
+}
+
+// GET /api/souhrn: týdenní souhrn pro pondělní briefing (posledních 7 dní). Chrání ho samostatný klíč REPORT_KEY
+// (hlavička x-klic), který umí jen tohle čtení – ne administraci ani hlášení.
+async function souhrn(req, env) {
+  const k = req.headers.get('x-klic') || '';
+  if (!env.REPORT_KEY || k.length !== env.REPORT_KEY.length) return json({ ok: false }, 401);
+  let x = 0; for (let i = 0; i < k.length; i++) x |= k.charCodeAt(i) ^ env.REPORT_KEY.charCodeAt(i);
+  if (x) return json({ ok: false }, 401);
+  const r = await env.DB.prepare(`SELECT udalost, SUM(pocet) n FROM udalosti WHERE den >= date('now', '-6 days') GROUP BY udalost ORDER BY n DESC`).all();
+  return json({ ok: true, obdobi: '7 dní', akce: r.results, cloudflare: await cfData(env, 7) });
+}
+
 async function adminList(req, env) {
   const u = new URL(req.url), min = Math.max(1, +u.searchParams.get('min') || 1), st = u.searchParams.get('status') || 'nove';
   const groups = await env.DB.prepare(
@@ -78,10 +126,14 @@ export default {
     if (p === '/api/pluhy') return pluhy({ request: req });
     if (p === '/api/ohre') return ohre({ request: req });
     if (p === '/api/report' && req.method === 'POST') return report(req, env);
+    if (p === '/api/u' && req.method === 'POST') return udalost(req, env);
+    if (p === '/api/souhrn') return souhrn(req, env);
     if (p.startsWith('/api/admin/') || p === '/admin' || p === '/admin.html') {
       if (!isAdmin(req, env)) return new Response('Přihlášení do administrace', { status: 401, headers: { 'www-authenticate': 'Basic realm="izomapa admin", charset="UTF-8"' } });
       if (p === '/api/admin/list') return adminList(req, env);
       if (p === '/api/admin/detail') return adminDetail(req, env);
+      if (p === '/api/admin/udalosti') return adminUdalosti(req, env);
+      if (p === '/api/admin/cf') return adminCf(req, env);
       if (p === '/api/admin/status' && req.method === 'POST') return adminSet(req, env);
       if (p === '/admin' || p === '/admin.html') return env.ASSETS.fetch(req);   // assets podávají admin.html na /admin
     }

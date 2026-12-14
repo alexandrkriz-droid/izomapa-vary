@@ -1,0 +1,78 @@
+{
+ "nazev": "Kaple sv. Anny (Kolová)",
+ "skupina": "30. várka: jih (Březová, Kolová, Svatošské skály)",
+ "druh": "ručně přidaná budova",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.18645,
+ "lon": 12.90116,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": "kaple sv. Anny v Kolové",
+ "typ": [
+  "kaple"
+ ],
+ "oids": [
+  "bc178819"
+ ],
+ "ctverec": [
+  1,
+  -1
+ ],
+ "bod": [
+  2796.72,
+  -3068.43
+ ],
+ "budovy": [
+  {
+   "oid": "bc178819-9d10-4c56-8d24-ea368abda591",
+   "ring": [
+    [
+     2800.42,
+     -3067.06
+    ],
+    [
+     2796.16,
+     -3066.19
+    ],
+    [
+     2795.98,
+     -3067.07
+    ],
+    [
+     2793.74,
+     -3066.6
+    ],
+    [
+     2793.22,
+     -3069.11
+    ],
+    [
+     2795.46,
+     -3069.57
+    ],
+    [
+     2795.29,
+     -3070.43
+    ],
+    [
+     2799.55,
+     -3071.3
+    ]
+   ],
+   "base": 177.59,
+   "top": 181.1,
+   "addr": null,
+   "name": "sv. Anna"
+  }
+ ],
+ "ram": {
+  "x": 2796.73,
+  "y": -3068.52,
+  "a": 2.9401,
+  "L": 6.64,
+  "W": 4.33
+ },
+ "z": 178.19
+}

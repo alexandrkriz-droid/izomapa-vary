@@ -39,6 +39,7 @@
       function karta(t) {
         if (!$('card')) return;
         vybrana = t;
+        window.Izomapa?.udalost?.('trasa_' + t.id);
         $('cardTitle').textContent = `${t.cislo ? t.cislo + '. ' : ''}${t.nazev}`;
         $('cardText').textContent = t.popis || ''; $('cardText').hidden = !t.popis;
         const km = (v) => String(v).replace('.', ',');

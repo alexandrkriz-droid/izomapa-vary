@@ -162,6 +162,7 @@
   function planeFollow(p) {
     PLANES.follow = (PLANES.follow === p.id ? null : p.id);
     if (PLANES.follow) {
+      udalost('letadlo');
       if (MHD.follow !== null) MHD.follow = null;
       $('follow').hidden = false;
       const b = document.createElement('b'); b.textContent = `✈️ Let ${p.callsign}`;

@@ -1,0 +1,34 @@
+{
+ "nazev": "Svatošské skály",
+ "skupina": "30. várka: jih (Březová, Kolová, Svatošské skály)",
+ "druh": "ručně přidaný přírodní útvar",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.19358,
+ "lon": 12.8139,
+ "foto": null,
+ "commons": "Svatošské skály",
+ "wp": null,
+ "text": "národní přírodní památka, žulové skalní věže nad Ohří (pověst o zkamenělé svatbě); dominanta – výraznější než okolní les",
+ "typ": [
+  "skalní útvar"
+ ],
+ "oids": [],
+ "ctverec": [
+  -1,
+  -1
+ ],
+ "bod": [
+  -3419.32,
+  -2280.04
+ ],
+ "budovy": [],
+ "ram": {
+  "x": -3370.6,
+  "y": -2327.2,
+  "a": -0.4997,
+  "L": 210.0,
+  "W": 40.0
+ },
+ "z": 23.9
+}
