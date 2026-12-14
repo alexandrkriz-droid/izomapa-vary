@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "api": "/api/uzavirky",
+  "obnova_min": 5,
+  "zdroj": "Zdrojem digitalizovaných informací o silničním provozu je NDIC."
+}

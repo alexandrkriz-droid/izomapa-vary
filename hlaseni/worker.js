@@ -2,10 +2,13 @@
 // POST /api/report uloží hlášení z mapy, /admin je přehled hlášení. Návod je v README (Hlášení nepřesností).
 // /admin a /api/admin/* chrání heslo (HTTP Basic, secret ADMIN_PASSWORD: `npx wrangler secret put ADMIN_PASSWORD`).
 // Uživatelské jméno se nekontroluje. Ukládá se jen text hlášení a hash IP adresy (kvůli limitu), ne IP samotná.
+// POST /api/ndic přijímá uzavírky z NDIC, GET /api/uzavirky je dává mapě (functions/api/ndic.js, tabulka uzavirky).
 // POST /api/u je počítadlo akcí v mapě (tabulka udalosti: den, název, součet; nic o návštěvníkovi), přehled v /admin.
 import { onRequest as flights } from '../functions/api/flights.js';
 import { onRequest as pluhy } from '../functions/api/pluhy.js';
 import { onRequest as ohre } from '../functions/api/ohre.js';
+import { onRequest as vystrahy } from '../functions/api/vystrahy.js';
+import { prijem as ndicPrijem, seznam as uzavirky } from '../functions/api/ndic.js';
 const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 
 async function sha(s) {
@@ -52,7 +55,7 @@ async function report(req, env) {
 }
 
 // počítadlo akcí: POST /api/u {u: "nazev"} přičte 1 k (dnešek, název). Jen povolené názvy a jen z vlastního webu.
-const UDALOSTI = /^(otevreni|karta_budovy|misto|hledani|sdileni|plocha|napoveda|hlaseni|letadlo|pramen|ohre_karta|ohre_simulace|kamzik_(start|hotovo)_[1-9]|kamzik_vse|trasa_[a-z0-9_]{1,30}|osobnost_[a-z0-9_]{1,30})$/;
+const UDALOSTI = /^(otevreni|karta_budovy|misto|hledani|sdileni|plocha|napoveda|hlaseni|letadlo|pramen|ohre_karta|ohre_simulace|kamzik_(start|hotovo)_[1-9]|kamzik_vse|trasa_[a-z0-9_]{1,30}|osobnost_[a-z0-9_]{1,30}|uzavirky|uzavirka_karta|pocasi)$/;
 async function udalost(req, env) {
   const o = req.headers.get('origin');
   if (o && new URL(o).host !== new URL(req.url).host) return new Response(null, { status: 403 });
@@ -125,6 +128,9 @@ export default {
     if (p === '/api/flights') return flights({ request: req });
     if (p === '/api/pluhy') return pluhy({ request: req });
     if (p === '/api/ohre') return ohre({ request: req });
+    if (p === '/api/vystrahy') return vystrahy();
+    if (p === '/api/ndic' && req.method === 'POST') return ndicPrijem(req, env);   // NDIC HTTP PUSH (DATEX II), Basic Auth NDIC_USER/NDIC_PASS
+    if (p === '/api/uzavirky') return uzavirky(req, env);
     if (p === '/api/report' && req.method === 'POST') return report(req, env);
     if (p === '/api/u' && req.method === 'POST') return udalost(req, env);
     if (p === '/api/souhrn') return souhrn(req, env);

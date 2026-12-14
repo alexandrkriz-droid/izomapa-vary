@@ -19,6 +19,7 @@
       <p class="sub" id="sub">{{PODTITUL}}</p>
     </div>
     <div class="head-btns">
+      <button class="px-btn wx-btn" id="wxTile" type="button" hidden aria-expanded="false" aria-controls="wxPop" aria-label="Počasí a předpověď pro Karlovy Vary" title="Počasí a předpověď pro Karlovy Vary"><span class="wx-r1"><span id="wxIco" aria-hidden="true">☀️</span><span id="wxT">–</span></span><span class="wx-r2">Počasí</span></button>
       <button class="px-btn help-btn" id="help" type="button" aria-label="Nápověda a o projektu" title="Nápověda a o projektu">?</button>
       <button class="px-btn menu-btn" id="menu" type="button" aria-expanded="true">Menu</button>
     </div>
@@ -117,6 +118,13 @@
       <span id="repMsg" role="status"></span>
     </form>
   </details>
+</section>
+
+<section class="card wx-pop" id="wxPop" hidden aria-label="Počasí a předpověď">
+  <button class="px-btn close" id="wxClose" type="button" aria-label="Zavřít">×</button>
+  <h2>Počasí v Karlových Varech</h2>
+  <div id="wxBody"></div>
+  <p class="wx-zdroj">Předpověď: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0). Výstrahy: <a href="https://vystrahy-cr.chmi.cz/" target="_blank" rel="noopener">ČHMÚ</a>.</p>
 </section>
 
 <div class="minimap" id="minimap">

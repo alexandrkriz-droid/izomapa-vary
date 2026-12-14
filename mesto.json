@@ -89,5 +89,7 @@
  },
  "vanocni_strom": null,
  "hlaseni": true,
- "letadla": true
+ "letadla": true,
+ "pocasi": true,
+ "vitr": true
 }

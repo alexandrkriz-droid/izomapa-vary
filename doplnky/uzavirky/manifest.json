@@ -1,0 +1,8 @@
+{
+  "id": "uzavirky",
+  "name": "Uzavírky a dopravní události",
+  "version": "1.0.0",
+  "description": "Živé uzavírky, omezení a nehody z NDIC (Jednotný systém dopravních informací, ŘSD) přes /api/uzavirky. Úseky přichycené na silnice mapy, karta s popisem doslova z NDIC, obnova po 5 min. Vrstva jde zapnout v menu.",
+  "hook": "overlay_hook.py",
+  "scripts": ["uzavirky.js"]
+}

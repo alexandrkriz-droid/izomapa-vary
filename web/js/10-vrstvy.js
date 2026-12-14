@@ -315,7 +315,7 @@
     sb.disabled = !snowAllowed(); sb.title = snowAllowed() ? '' : 'Sníh jen na podzim a v zimě';
     document.querySelectorAll('[data-w]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.w === w)));
   }
-  document.querySelectorAll('[data-s]').forEach((b) => b.addEventListener('click', () => { if (b.dataset.s !== state.season) $('realWeather').checked = false; setSeason(b.dataset.s); }));
+  document.querySelectorAll('[data-s]').forEach((b) => b.addEventListener('click', () => { saveSeason(b.dataset.s); setSeason(b.dataset.s); if (b.dataset.s === nowSeason()) applyRealWeather(); }));   // ruční období se pamatuje; skutečné počasí zůstává (sníh se v létě sám nepustí)
   const saveRW = (v) => { try { localStorage.setItem('izo-realweather', v ? '1' : '0'); } catch {} };
   document.querySelectorAll('[data-w]').forEach((b) => b.addEventListener('click', () => { $('realWeather').checked = false; saveRW(false); setWeather(b.dataset.w); }));
   applyRealWeather = () => { if ($('realWeather').checked && realWeather) setWeather(realWeather); };
@@ -346,8 +346,9 @@
     state.night = Math.round(nightFromSun(sunAlt(new Date())) * 100) / 100; $('night').value = Math.round(state.night * 100); applyTime();
   }
   $('realTime').addEventListener('change', (e) => { saveRT(e.target.checked); tickReal(); });
-  // výchozí stav: léto, den, skutečný čas vypnutý (zapne si ho každý sám, volba se pak pamatuje)
-  try { if (localStorage.getItem('izo-realtime') === '1' && !hashTokens.includes('noc') && !hashTokens.includes('soumrak')) { $('realTime').checked = true; } } catch {}
+  // výchozí stav: denní doba podle skutečného času (kdo posune posuvník nebo odškrtne, tomu se to pamatuje); sdílený odkaz s nocí/soumrakem si drží svůj vzhled
+  { let rtOff = false; try { rtOff = localStorage.getItem('izo-realtime') === '0'; } catch {}
+    if (!rtOff && !hashTokens.includes('noc') && !hashTokens.includes('soumrak')) $('realTime').checked = true; }
   setInterval(tickReal, 60000);
   $('mTime').addEventListener('click', () => { state.night = state.night < 0.25 ? 0.42 : state.night < 0.7 ? 1 : 0; $('realTime').checked = false; saveRT(false); $('night').value = Math.round(state.night * 100); applyTime(); });
 

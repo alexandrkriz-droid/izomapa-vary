@@ -8,7 +8,8 @@
     box.hidden = false;
     const POPIS = { otevreni: 'Otevření mapy', karta_budovy: 'Klik na budovu', misto: 'Místo z příběhů', hledani: 'Hledání', sdileni: 'Sdílení pohledu',
       plocha: 'Přidat na plochu', napoveda: 'Nápověda', hlaseni: 'Nahlášená nepřesnost', letadlo: 'Sledování letadla', pramen: 'Karta pramene',
-      ohre_karta: 'Ohře – karta stanice', ohre_simulace: 'Ohře – simulace povodně', kamzik_vse: 'Kamzík – dohrané vše' };
+      ohre_karta: 'Ohře – karta stanice', ohre_simulace: 'Ohře – simulace povodně', kamzik_vse: 'Kamzík – dohrané vše',
+      uzavirky: 'Uzavírky – zapnutá vrstva', uzavirka_karta: 'Uzavírky – karta', pocasi: 'Počasí – předpověď' };
     const popis = (u) => POPIS[u] || (u.startsWith('kamzik_start_') ? `Kamzík – start ${u.slice(-1)}. úrovně` : u.startsWith('kamzik_hotovo_') ? `Kamzík – dohraná ${u.slice(-1)}. úroveň`
       : u.startsWith('trasa_') ? `Trasa: ${jmeno('trasy', 'trasy', u.slice(6), 'nazev')}` : u.startsWith('osobnost_') ? `Po stopách: ${jmeno('osobnosti', 'osobnosti', u.slice(9), 'jmeno')}` : u);
     function jmeno(doplnek, klic, id, pole) {   // id trasy / osobnosti → název z dat doplňku (data jsou buď pole, nebo {klic: pole})

@@ -98,7 +98,8 @@ async function load() {
 try { localStorage.setItem('izoNepocitat', '1'); } catch {}
 const POPIS = { otevreni: 'Otevření mapy', karta_budovy: 'Klik na budovu', misto: 'Místo z příběhů', hledani: 'Hledání', sdileni: 'Sdílení pohledu',
   plocha: 'Přidat na plochu', napoveda: 'Nápověda', hlaseni: 'Nahlášená nepřesnost', letadlo: 'Sledování letadla', pramen: 'Karta pramene',
-  ohre_karta: 'Živá Ohře – karta stanice', ohre_simulace: 'Živá Ohře – simulace povodně', kamzik_vse: 'Najdi kamzíka – všechny úrovně' };
+  ohre_karta: 'Živá Ohře – karta stanice', ohre_simulace: 'Živá Ohře – simulace povodně', kamzik_vse: 'Najdi kamzíka – všechny úrovně',
+  uzavirky: 'Uzavírky – zapnutá vrstva', uzavirka_karta: 'Uzavírky – karta události', pocasi: 'Počasí – předpověď' };
 const popis = (u) => POPIS[u] || (u.startsWith('kamzik_start_') ? `Najdi kamzíka – start ${u.slice(-1)}. úrovně` : u.startsWith('kamzik_hotovo_') ? `Najdi kamzíka – dokončena ${u.slice(-1)}. úroveň`
   : u.startsWith('trasa_') ? `Procházková trasa: ${u.slice(6)}` : u.startsWith('osobnost_') ? `Procházka s osobností: ${u.slice(9)}` : u);
 async function loadStat() {

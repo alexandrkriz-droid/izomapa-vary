@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VZOR: smyšlená data ve tvaru DATEX II v2.3 SituationPublication pro lokální test doplňku Uzavírky (žádná skutečná událost) -->
+<d2LogicalModel xmlns="http://datex2.eu/schema/2/2_0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" modelBaseVersion="2">
+  <exchange><supplierIdentification><country>cz</country><nationalIdentifier>NDIC</nationalIdentifier></supplierIdentification></exchange>
+  <payloadPublication xsi:type="SituationPublication" lang="cs">
+    <publicationTime>2026-12-14T19:00:00+01:00</publicationTime>
+    <situation id="VZOR-1" version="2">
+      <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="VZOR-1-r1" version="2">
+        <validity><validityStatus>active</validityStatus><validityTimeSpecification>
+          <overallStartTime>2026-12-01T07:00:00+01:00</overallStartTime><overallEndTime>2027-01-31T23:59:00+01:00</overallEndTime>
+        </validityTimeSpecification></validity>
+        <generalPublicComment><comment><values><value lang="cs">ulice Moskevská, Karlovy Vary, okr. Karlovy Vary, uzavřeno, stavební práce, VZOR – úplná uzavírka provozu, Objížďka přes ulici Bělehradská, Vydal: Magistrát města Karlovy Vary</value></values></comment></generalPublicComment>
+        <groupOfLocations xsi:type="Linear">
+          <locationForDisplay><latitude>50.2283</latitude><longitude>12.8665</longitude></locationForDisplay>
+          <linearExtension><linearByCoordinatesExtension>
+            <linearCoordinatesStartPoint><pointCoordinates><latitude>50.22795</latitude><longitude>12.86520</longitude></pointCoordinates></linearCoordinatesStartPoint>
+            <linearCoordinatesEndPoint><pointCoordinates><latitude>50.22860</latitude><longitude>12.86790</longitude></pointCoordinates></linearCoordinatesEndPoint>
+          </linearByCoordinatesExtension></linearExtension>
+        </groupOfLocations>
+        <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+      </situationRecord>
+    </situation>
+    <situation id="VZOR-2" version="1">
+      <situationRecord xsi:type="MaintenanceWorks" id="VZOR-2-r1" version="1">
+        <validity><validityStatus>active</validityStatus><validityTimeSpecification>
+          <overallStartTime>2026-12-10T08:00:00+01:00</overallStartTime><overallEndTime>2026-12-31T16:00:00+01:00</overallEndTime>
+        </validityTimeSpecification></validity>
+        <generalPublicComment><comment><values><value lang="cs">silnice I/6, Karlovy Vary, VZOR – pravý jízdní pruh uzavřen, oprava mostu, Vydal: ŘSD ČR</value></values></comment></generalPublicComment>
+        <groupOfLocations xsi:type="Linear">
+          <tpegLinearLocation><from><pointCoordinates><latitude>50.23105</latitude><longitude>12.85330</longitude></pointCoordinates></from>
+            <to><pointCoordinates><latitude>50.22960</latitude><longitude>12.86050</longitude></pointCoordinates></to></tpegLinearLocation>
+        </groupOfLocations>
+        <roadMaintenanceType>roadworks</roadMaintenanceType>
+        <roadOrCarriagewayOrLaneManagementType>laneClosures</roadOrCarriagewayOrLaneManagementType>
+      </situationRecord>
+    </situation>
+    <situation id="VZOR-3" version="1">
+      <situationRecord xsi:type="Accident" id="VZOR-3-r1" version="1">
+        <validity><validityStatus>active</validityStatus><validityTimeSpecification><overallStartTime>2026-12-14T18:40:00+01:00</overallStartTime></validityTimeSpecification></validity>
+        <generalPublicComment><comment><values><value lang="cs">ulice Sokolovská, Karlovy Vary, VZOR – nehoda, omezení provozu</value></values></comment></generalPublicComment>
+        <groupOfLocations xsi:type="Point"><pointByCoordinates><pointCoordinates><latitude>50.23580</latitude><longitude>12.84100</longitude></pointCoordinates></pointByCoordinates></groupOfLocations>
+        <accidentType>accident</accidentType>
+      </situationRecord>
+    </situation>
+    <situation id="VZOR-MIMO" version="1">
+      <situationRecord xsi:type="MaintenanceWorks" id="VZOR-MIMO-r1" version="1">
+        <generalPublicComment><comment><values><value lang="cs">VZOR – Praha, mimo mapu</value></values></comment></generalPublicComment>
+        <groupOfLocations xsi:type="Point"><pointByCoordinates><pointCoordinates><latitude>50.08</latitude><longitude>14.42</longitude></pointCoordinates></pointByCoordinates></groupOfLocations>
+      </situationRecord>
+    </situation>
+  </payloadPublication>
+</d2LogicalModel>

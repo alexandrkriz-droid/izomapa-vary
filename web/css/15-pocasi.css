@@ -1,0 +1,37 @@
+/* dlaždice s teplotou v hlavičce panelu a okno s výstrahami a předpovědí (js/15-pocasi.js), podle liberecké mapy */
+.wx-btn { display: inline-grid; justify-items: center; align-content: center; gap: 0; min-width: 52px; height: 40px; padding: 2px 6px; line-height: 1.05; }
+.wx-btn .wx-r1 { display: inline-flex; align-items: center; gap: 3px; font-size: .86rem; font-weight: 700; white-space: nowrap; }
+.wx-btn #wxIco { font-size: .95rem; }
+.wx-btn .wx-r2 { font-family: var(--display); font-size: .68rem; color: var(--muted); }
+.wx-btn.vystraha { box-shadow: inset 0 0 0 2px var(--lamp); }
+.card.wx-pop { z-index: 5; top: calc(env(safe-area-inset-top, 0px) + 16px); bottom: auto; left: calc(max(16px, env(safe-area-inset-left, 0px)) + var(--pw, 356px) + 64px); right: auto;
+  width: min(380px, calc(100vw - 32px)); max-height: calc(100% - 32px); gap: 12px; }
+.wx-alert { display: grid; gap: 4px; padding: 8px 10px; background: var(--panel-2, #1b2333); border-left: 5px solid var(--lamp); font-size: .86rem; line-height: 1.4; }
+.wx-alert.oranzova { border-left-color: #ff9a3c; } .wx-alert.cervena { border-left-color: #ff5c4a; }
+.wx-alert .wa-head { all: unset; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.wx-alert .wa-head:focus-visible { outline: 2px solid var(--lamp); }
+.wx-alert .wa-x { color: var(--muted); font-size: .76rem; white-space: nowrap; }
+.wx-alert small { color: var(--muted); font-size: .76rem; }
+.wx-alert.sbaleno small, .wx-alert.sbaleno > span { display: none; }
+.wx-now { display: grid; grid-template-columns: auto auto 1fr; gap: 12px; align-items: center; }
+.wx-now .ico { font-size: 2.6rem; line-height: 1; }
+.wx-now .t { font-family: var(--display); font-size: 2rem; line-height: 1; white-space: nowrap; }
+.wx-now > div { display: grid; gap: 1px; }
+.wx-now b { font-size: 1rem; }
+.wx-now small { color: var(--muted); font-size: .8rem; }
+.wx-h { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; text-align: center; font-size: .78rem; }
+.wx-h > div { display: grid; gap: 1px; padding: 5px 0; border: 2px solid var(--edge); }
+.wx-h .ico { font-size: 1.1rem; line-height: 1.25; }
+.wx-h .p, .wx-d .p { color: #7fb8e8; }
+.wx-d { width: 100%; border-collapse: collapse; font-size: .86rem; }
+.wx-d th { color: var(--muted); font-weight: 400; text-align: left; padding: 3px 4px; }
+.wx-d td { padding: 6px 4px; border-top: 1px solid var(--edge); font-variant-numeric: tabular-nums; }
+.wx-d .r { text-align: right; }
+.wx-d .ico { text-align: center; }
+.wx-vice { width: 100%; min-height: 40px; }
+.wx-zdroj { color: var(--muted); font-size: .76rem !important; }
+@media (max-width: 640px) {
+  .wx-btn { height: 44px; }
+  .card.wx-pop { top: auto; left: 8px; right: 8px; bottom: calc(env(safe-area-inset-bottom, 0px) + 70px); width: auto; max-height: calc(100% - 140px); }
+  .wx-h { grid-template-columns: repeat(3, 1fr); }
+}
