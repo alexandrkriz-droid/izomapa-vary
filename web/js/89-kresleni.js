@@ -1,4 +1,13 @@
   // vrstva s vozidly se kreslí ve stejné chvíli jako dlaždice (událost update-viewport), jinak by při posouvání mapy
+  const ODST = Object.assign({ vlaky: [], busy: [] }, {{ODSTAVENE}});
+  function odstBod(v, s) {                            // bod soupravy ve vzdálenosti s od začátku odstavné koleje (svět + obrázek)
+    const p = v.p; let i = 1, d = 0;
+    for (; i < p.length - 1; i++) { const l = Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); if (d + l >= s) break; d += l; }
+    const a = p[i - 1], b = p[i], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, t = Math.max(0, Math.min(1, (s - d) / l));
+    const x = a[0] + (b[0] - a[0]) * t, y = a[1] + (b[1] - a[1]) * t, dx = b[0] - a[0], dy = b[1] - a[1];
+    const z = deckZ(x, y, dx, dy) ?? gz(x, y), [ix, iy] = toImg(x, y, z);
+    return { x, y, z, ix, iy, dx, dy, lane: 0, noLights: true };
+  }
   const VYJEZDY = {{VYJEZDY}}, VYJT = new Map();
   function vyjTabule(v, dpr) {                        // modrá (dálnice zelená) tabule „Plzeň [20]“ jako hotový obrázek
     const key = v.ref + v.cil + dpr; let T = VYJT.get(key); if (T) return T;
@@ -103,6 +112,21 @@
         if (q.d > o.d) nav();
         drawVehicle(o, c.T.len, c.T.wid, c.col, sx, ox, oy, night, 7, 1);
         if (q.d <= o.d) nav();
+      }
+      // odstavené vlaky na nádražích a autobusy na stáních autobusového nádraží (stojí, nesvítí; assets/odstavene.json)
+      if (sx > 0.12 && $('l-traffic').checked) {
+        for (const v of ODST.vlaky) {
+          const cars = TRAINS[v.model]?.cars; if (!cars) continue;
+          let at = 0;
+          for (let i = 0; i < cars.length; i++) {
+            const o = odstBod(v, at + cars[i].len / 2); at += cars[i].len + 0.4;
+            if (vis(o.ix, o.iy, 120)) drawVehicle(o, cars[i].len, 2.82, `train|${v.model}|${i}`, sx, ox, oy, night, 4);
+          }
+        }
+        for (const b of ODST.busy) {
+          const z = gz(b.x, b.y), [ix, iy] = toImg(b.x, b.y, z);
+          if (vis(ix, iy, 80)) drawVehicle({ x: b.x, y: b.y, z, ix, iy, dx: b.dx, dy: b.dy, lane: 0, noLights: true }, 12, 2.5, b.col, sx, ox, oy, night, true);
+        }
       }
       if (MHD.on) {
         const ns = Math.floor(now / 1000);

@@ -88,6 +88,7 @@ def postav_stranku(M, html_out='site/index.html', og_cesta='og.jpg', je_obec=Fal
         'STROM': json.dumps(strom if isinstance(strom, list) and len(strom) == 2 else None),
         'XMAS_LL': json.dumps((lambda v: v if v and isinstance(v[0], list) else [v] if v else [])(M.get('vanocni_strom'))),   # vánoční stromy [[lat, lon], ...]
         'KLUZISTE': json.dumps(M.get('kluziste') or []),
+        'ODSTAVENE': json.dumps(json.load(open('assets/odstavene.json', encoding='utf-8')) if os.path.exists('assets/odstavene.json') else {}, ensure_ascii=False),   # odstavené vlaky a autobusy (nastroje/odstavene.py)
         'VYJEZDY': json.dumps(json.load(open('assets/vyjezdy.json', encoding='utf-8')) if os.path.exists('assets/vyjezdy.json') else [], ensure_ascii=False),   # šipky „→ Plzeň“ (nastroje/vyjezdy.py)
         'STANKY': json.dumps(M.get('vanocni_stanky') or []),
         'VANOCE': json.dumps(M.get('vanoce') or None),                 # termín vánoční vrstvy {"od": "11-11", "do": "01-06"} (assets/vanoce.json)

@@ -17,6 +17,8 @@
     vuz810: { h: 3.7, ...CDW, nose: 0.7, cars: [{ len: 13.97, f: 1, r: 1 }] },                                    // řada 810, 13,97 m
     cityelefant: { h: 4.6, ...CDW, nose: 1.6, deck: 2, top: 'panto', cars: [{ len: 26.2, f: 1 }, { len: 26.2 }, { len: 26.2, r: 1 }] },   // řada 471, 79,2 m
     rychlik: { h: 4.1, ...CD, nose: 1.4, cars: [{ len: 18, f: 1, loco: 1, top: 'panto' }, { len: 26.4 }, { len: 26.4 }, { len: 26.4 }] },   // lokomotiva 380 (18 m) a vozy
+    vozy: { h: 4.1, ...CD, nose: 0, cars: [{ len: 26.4 }, { len: 26.4 }, { len: 26.4 }] },                       // odstavené osobní vozy (assets/odstavene.json)
+    lokomotiva: { h: 4.1, ...CD, nose: 1.4, cars: [{ len: 18, f: 1, r: 1, loco: 1, top: 'panto' }] },           // odstavená lokomotiva
   };
   const VLAK = {{VLAK}};
   const trainOf = (line) => { const k = VLAK.linky[line] || VLAK.linky[String(line).split(' ')[0]];   // linka, nebo druh vlaku ("R 1234" -> "R")
