@@ -6,6 +6,7 @@
 // - oblouková rampa / galerie kolem kruhového objezdu na východě (podle půdorysu z dat) a přístřešek nad jižní větví;
 // - bílá administrativní budova podél kolejí (s 0..50, t −22..−9): pásová okna s tmavými parapety a svislými žebry, nástavba
 //   schodiště s červeným rámem, přístřešek nástupiště 1 na severní straně.
+// Přístřešky autobusových nástupišť a jižní galerie podél ulice (aeac76cf) jsou od 31. várky samostatná stavba autobusove-nadrazi.
 export default function (M, K) {
   // pevný rámec ve světových souřadnicích (rám v json se mění s počtem napárovaných budov), převod na místní souřadnice čtverce
   const ox = M.ram.x - M.data.ram.x, oy = M.ram.y - M.data.ram.y;
@@ -83,15 +84,7 @@ export default function (M, K) {
   // přístřešek nad jižní větví rampy
   K.box(G, -40.4, -18.7, 24.8, 28.4, 8.2, 8.6, BETON, { top: '#cfccc5' });
   for (const s of [-38, -32, -26]) for (const t of [25.2, 28]) K.box(G, s - 0.15, s + 0.15, t - 0.15, t + 0.15, HD, 8.2, ZABR);
-  // jižní lávka / galerie podél ulice (s −18,5..26,6, t 25,4..31,2; budova aeac76cf z dat): ochoz na úrovni galerie se
-  // zábradlím, nad ním dlouhá stříška na sloupcích (fotka 04 vlevo)
-  K.box(G, -18.5, 26.6, 25.6, 31.0, HD - 0.9, HD, BETON, { top: '#8e8f8f' });
-  zed2([-18.5, 31.0], [26.6, 31.0], HD, HD + 1.05, ZABR);
-  K.box(G, -18.5, 26.6, 25.4, 31.2, 8.0, 8.4, '#c9c7c0', { top: '#bdbcb7' });
-  for (let s = -15; s < 26; s += 6) {
-    K.box(G, s - 0.18, s + 0.18, 30.4, 30.76, HD, 8.0, ZABR);
-    K.box(G, s - 0.3, s + 0.3, 27.9, 28.5, DNO, HD - 0.9, BETON);
-  }
+  // jižní lávka / galerie podél ulice (budova aeac76cf) je od 31. várky v samostatném modelu autobusove-nadrazi.js
 
   // ===================== 3) administrativní budova podél kolejí =====================
   const a0 = 0, a1 = 50, aN = -22.2, aJ = -8.9, HAD = 15.2;
@@ -121,18 +114,5 @@ export default function (M, K) {
   for (let s = 4; s < 37; s += 6) K.box(G, s - 0.12, s + 0.12, aN - 3.6, aN - 3.36, DNO, 3.6, '#3d4043');
   K.profil(G, [10, aN - 4.65], [16, aN - 4.65], [[0, 4.0], [6, 4.0], [6, 4.8], [0, 4.8]], 0.08, '#2f5f8a', { od: 0 });   // tabule „Karlovy Vary“
 
-  // ===================== 4) přístřešky autobusových nástupišť (budovy „shelter“ z dat) =====================
-  for (const b of M.budovy) {
-    if (b === hlavni || b.p.length !== 4) continue;
-    const P = b.p.map(([x, y]) => G.st(x, y));
-    const ss = P.map((q) => q[0]), tt = P.map((q) => q[1]);
-    const a0 = Math.min(...ss), a1 = Math.max(...ss), b0 = Math.min(...tt), b1 = Math.max(...tt);
-    if (a1 - a0 > 40) continue;                                  // jižní galerie (aeac76cf) je výše
-    const h = K.vyskaF(G, (a0 + a1) / 2, (b0 + b1) / 2) + 3.1;
-    K.box(G, a0, a1, b0, b1, h, h + 0.3, '#d9d4c4', { top: '#d3cdbb' });
-    const tm = b1 - b0 > 3 ? (b0 + b1) / 2 : b0 + 0.4;
-    for (let s = a0 + 0.8; s < a1; s += 3.2) K.box(G, s - 0.1, s + 0.1, tm - 0.1, tm + 0.1, h - 3.6, h, '#55595c');
-    K.quad('X', G, [a0 + 0.5, tm, h - 2.6], [a1 - 0.5, tm, h - 2.6], [a1 - 0.5, tm, h - 0.2], [a0 + 0.5, tm, h - 0.2], '#8fa3b0');   // zadní prosklená stěna
-    K.quad('X', G, [a1 - 0.5, tm, h - 2.6], [a0 + 0.5, tm, h - 2.6], [a0 + 0.5, tm, h - 0.2], [a1 - 0.5, tm, h - 0.2], '#8fa3b0');
-  }
+  // přístřešky autobusových nástupišť (budovy „shelter“) jsou od 31. várky v samostatném modelu autobusove-nadrazi.js
 }

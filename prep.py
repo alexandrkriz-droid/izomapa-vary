@@ -453,9 +453,13 @@ RCLS = {'track': 'dirt', 'path': 'dirt', 'bridleway': 'dirt', 'footway': 'footwa
         'steps': 'paved', 'pedestrian': 'cobble'}
 DRIVE = {'motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'residential', 'unclassified', 'living_street', 'service'}
 roads = []
+RAIL_OLD = set()   # opuštěné a nepoužívané tratě (rail_flags is_abandoned / is_disused): kreslí se zarostlé, bez kolejnic
 for _, r in seg.iterrows():
     c = r['class']
-    if r.subtype == 'rail': roads.append((0, r.geom, 'rail', 3, sname(r))); continue
+    if r.subtype == 'rail':
+        roads.append((0, r.geom, 'rail', 3, sname(r)))
+        if any(v in ('is_abandoned', 'is_disused') for f in seg_flags(r) for v in list(f.get('values'))): RAIL_OLD.add(id(r.geom))
+        continue
     if c in RW: w_ = rwidth(r); roads.append((w_, r.geom, c, w_, sname(r)))
 # ---------------- mosty a lávky: výška mostovky a nájezdy ----------------
 # Mostovka nad silnicí/tratí/vodou musí mít podjezdnou výšku. Aby to nebyl „skokánek“, nájezd se rozloží do navazující
@@ -602,6 +606,16 @@ for _, g, c, w, _n in roads:
 for _, g, c, w, _n in roads:
     if c != 'rail' and w >= 3.5: line(g, C['curb'], w + 0.7, block=True)
 for _, g, c, w, _n in roads:
+    if c == 'rail' and id(g) in RAIL_OLD:
+        # zarostlé těleso staré trati: pruh louky, v něm střídavě keře a vyšlapaná hlína, kolejnice žádné
+        line(g, C['meadow'], 3.4, block=True)
+        for ol in lines(g):
+            d, k = 0.0, 0
+            while d < ol.length:
+                piece = shapely.ops.substring(ol, d, min(d + 3.5, ol.length))
+                if piece.length > 0.3: line(piece, C['scrub'] if k % 3 else C['dirt'], 2.0 if k % 3 else 1.2, block=True)
+                d += 3.5; k += 1
+        continue
     if c == 'rail':
         line(g, C['dirt'], 3.2, block=True); line(g, C['rail'], 1.4); continue
     line(g, C[RCLS.get(c, 'road')], w, block=w >= 3)

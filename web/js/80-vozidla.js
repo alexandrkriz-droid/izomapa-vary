@@ -19,7 +19,8 @@
     rychlik: { h: 4.1, ...CD, nose: 1.4, cars: [{ len: 18, f: 1, loco: 1, top: 'panto' }, { len: 26.4 }, { len: 26.4 }, { len: 26.4 }] },   // lokomotiva 380 (18 m) a vozy
   };
   const VLAK = {{VLAK}};
-  const trainOf = (line) => TRAINS[VLAK.linky[line]] ? VLAK.linky[line] : TRAINS[VLAK.vychozi] ? VLAK.vychozi : 'regionova';
+  const trainOf = (line) => { const k = VLAK.linky[line] || VLAK.linky[String(line).split(' ')[0]];   // linka, nebo druh vlaku ("R 1234" -> "R")
+    return TRAINS[k] ? k : TRAINS[VLAK.vychozi] ? VLAK.vychozi : 'regionova'; };
   // col = "kabina|nástavba|druh" (druh: box = skříň, tarp = plachta)
   function truckFaces(ctx) {
     const { R, box, faces, fx_, fy_, sxv, syv, vis, sun, l, w, col, snow } = ctx;

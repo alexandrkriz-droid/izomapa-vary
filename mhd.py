@@ -15,12 +15,25 @@ from nastroje.gtfs_casy import cekani_na_konecne, dopln_mezicasy
 from geo import CHUNKS, HALF, MESTO, chunk_center, to_local
 
 URL = (MESTO.get('mhd') or {}).get('gtfs')
-if not URL: sys.exit('mesto.json nemá mhd.gtfs – MHD se vynechá')
+VLAKY = 'build/vlaky/vlaky_mhd.json'
+if not URL and not (MESTO.get('vlak') and os.path.exists(VLAKY)): sys.exit('mesto.json nemá mhd.gtfs ani vlaky – MHD se vynechá')
 Z = 'build/gtfs.zip'
-if '--stahnout' in sys.argv or not os.path.exists(Z) or time.time() - os.path.getmtime(Z) > 86400:
-    subprocess.run(['curl', '-sL', '-m', '120', '-o', Z + '.tmp', URL], check=True)
-    zipfile.ZipFile(Z + '.tmp').testzip(); os.replace(Z + '.tmp', Z)
-zf = zipfile.ZipFile(Z)
+if URL:
+    if '--stahnout' in sys.argv or not os.path.exists(Z) or time.time() - os.path.getmtime(Z) > 86400:
+        subprocess.run(['curl', '-sL', '-m', '120', '-o', Z + '.tmp', URL], check=True)
+        zipfile.ZipFile(Z + '.tmp').testzip(); os.replace(Z + '.tmp', Z)
+    zf = zipfile.ZipFile(Z)
+else:   # bez GTFS MHD jen vlaky z celostátního jízdního řádu: prázdné GTFS (jen hlavičky), zbytek skriptu běží beze změny
+    Z = VLAKY
+    _b = io.BytesIO()
+    with zipfile.ZipFile(_b, 'w') as _z:
+        for _n, _h in {'routes': 'route_id,route_short_name,route_type', 'trips': 'route_id,service_id,trip_id,trip_headsign,shape_id',
+                       'stops': 'stop_id,stop_name,stop_lat,stop_lon', 'stop_times': 'trip_id,arrival_time,departure_time,stop_id,stop_sequence',
+                       'shapes': 'shape_id,shape_pt_lat,shape_pt_lon,shape_pt_sequence,shape_dist_traveled',
+                       'calendar': 'service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date',
+                       'calendar_dates': 'service_id,date,exception_type'}.items():
+            _z.writestr(_n + '.txt', _h + '\n')
+    zf = zipfile.ZipFile(_b)
 T = lambda n: (csv.DictReader(io.TextIOWrapper(zf.open(n + '.txt'), encoding='utf-8-sig')))
 sec = lambda t: (lambda h, m, s: h * 3600 + m * 60 + s)(*map(int, t.split(':')))
 
@@ -101,8 +114,8 @@ def nid(n):
     return NI[n]
 out = []
 # vlaky z celostátního jízdního řádu (nastroje/vlaky_vyber.py a nastroje/vlaky.py), hodí se, když GTFS vlaky nemá; druh vozidla určuje volba "vlak"
-if MESTO.get('vlak') and os.path.exists('build/vlaky/vlaky_mhd.json'):
-    _v = json.load(open('build/vlaky/vlaky_mhd.json', encoding='utf-8'))
+if MESTO.get('vlak') and os.path.exists(VLAKY):
+    _v = json.load(open(VLAKY, encoding='utf-8'))
     _r, _s = len(routes), len(shapes)
     routes += _v['routes']; shapes += _v['shapes']; services.update(_v['services'])
     for t in _v['trips']:

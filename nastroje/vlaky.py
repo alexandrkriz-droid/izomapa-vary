@@ -32,6 +32,7 @@ print('stanic v okolí', len(ST))
 
 
 def norm(n):
+    n = re.sub(r'dolní n\.$', 'dolní nádraží', n).replace('n.O.', 'nad Ohří')   # Karlovy Vary dolní n., Kynšperk n.O.
     n = n.replace('hl. n.', 'hlavní nádraží').replace('zast.', 'zastávka').replace('Mar.Údolí', 'Mariánské Údolí').replace('n.L.', 'nad Labem')
     return re.sub(r'\s+', ' ', n).strip()
 
@@ -45,7 +46,7 @@ def poloha(n, nezname=collections.Counter()):
 
 
 # ---- koleje ----
-rows = pq.read_table('data_all/segment.parquet', columns=['subtype', 'class', 'geometry']).to_pylist()
+rows = pq.read_table('data_all/segment.parquet', columns=['subtype', 'class', 'rail_flags', 'geometry']).to_pylist()
 ids, xy, I, J, W = {}, [], [], [], []
 def nid(p):
     k = (round(p[0] * 2), round(p[1] * 2))
@@ -53,6 +54,7 @@ def nid(p):
     return ids[k]
 for r in rows:
     if r['subtype'] != 'rail' or r['class'] not in ('standard_gauge', 'unknown'): continue
+    if any(v in ('is_abandoned', 'is_disused') for f in (r['rail_flags'] or []) for v in (f.get('values') or [])): continue   # opuštěné tratě: vlaky po nich nejezdí
     g = shapely.transform(shapely.from_wkb(r['geometry']), lambda c: np.column_stack(to_local(c[:, 0], c[:, 1])))
     c = shapely.get_coordinates(shapely.segmentize(g, 10.0))
     for a, b in zip(c[:-1], c[1:]):

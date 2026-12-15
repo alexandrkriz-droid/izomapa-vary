@@ -91,5 +91,15 @@
  "hlaseni": true,
  "letadla": true,
  "pocasi": true,
- "vitr": true
+ "vitr": true,
+ "vlak": {
+  "vychozi": "regionova",
+  "linky": {
+   "R": "rychlik",
+   "IC": "rychlik",
+   "SC": "rychlik",
+   "Ex": "rychlik",
+   "EC": "rychlik"
+  }
+ }
 }
