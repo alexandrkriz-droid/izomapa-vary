@@ -18,7 +18,10 @@ URL = (MESTO.get('mhd') or {}).get('gtfs')
 VLAKY = 'build/vlaky/vlaky_mhd.json'
 if not URL and not (MESTO.get('vlak') and os.path.exists(VLAKY)): sys.exit('mesto.json nemá mhd.gtfs ani vlaky – MHD se vynechá')
 Z = 'build/gtfs.zip'
-if URL:
+if URL and not URL.startswith('http'):   # místní GTFS, např. build/mhd_jdf.zip z nastroje/jdf_gtfs.py (celostátní jízdní řád JDF)
+    Z = URL
+    zf = zipfile.ZipFile(Z)
+elif URL:
     if '--stahnout' in sys.argv or not os.path.exists(Z) or time.time() - os.path.getmtime(Z) > 86400:
         subprocess.run(['curl', '-sL', '-m', '120', '-o', Z + '.tmp', URL], check=True)
         zipfile.ZipFile(Z + '.tmp').testzip(); os.replace(Z + '.tmp', Z)

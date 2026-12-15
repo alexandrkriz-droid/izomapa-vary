@@ -83,9 +83,12 @@
  "href": 392.6,
  "dno": -55,
  "mhd": {
-  "gtfs": null,
-  "zdroj": null,
-  "zdroj_url": null
+  "gtfs": "build/mhd_jdf.zip",
+  "zdroj": "CIS JŘ, Ministerstvo dopravy",
+  "zdroj_url": "https://portal.cisjr.cz/",
+  "jdf": {
+   "linky": "4250"
+  }
  },
  "vanocni_strom": null,
  "hlaseni": true,
