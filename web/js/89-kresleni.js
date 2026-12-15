@@ -1,4 +1,21 @@
   // vrstva s vozidly se kreslí ve stejné chvíli jako dlaždice (událost update-viewport), jinak by při posouvání mapy
+  const VYJEZDY = {{VYJEZDY}}, VYJT = new Map();
+  function vyjTabule(v, dpr) {                        // modrá (dálnice zelená) tabule „Plzeň [20]“ jako hotový obrázek
+    const key = v.ref + v.cil + dpr; let T = VYJT.get(key); if (T) return T;
+    const font = `700 12px ${DISPLAY_FONT}`, fn = `700 10px ${DISPLAY_FONT}`, g0 = document.createElement('canvas').getContext('2d');
+    g0.font = font; const w1 = Math.ceil(g0.measureText(v.cil).width); g0.font = fn; const w2 = Math.ceil(g0.measureText(v.ref).width) + 8;
+    const w = w1 + w2 + 18, h = 20, c = document.createElement('canvas'); c.width = Math.ceil(w * dpr); c.height = Math.ceil(h * dpr);
+    const g = c.getContext('2d'); g.scale(dpr, dpr);
+    g.fillStyle = 'rgba(20,26,40,0.55)'; g.fillRect(1, 2, w - 1, h - 2);                                  // stín
+    g.fillStyle = v.ref.startsWith('D') ? '#2f7d4f' : '#1f5fa8'; g.fillRect(0, 0, w - 1, h - 2);
+    g.strokeStyle = '#fff'; g.lineWidth = 1; g.strokeRect(1.5, 1.5, w - 4, h - 5);
+    g.font = font; g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(v.cil, 6, h / 2 - 0.5);
+    const bx = w1 + 11;                                                                                  // číslo silnice: dálnice červeně, jinak bílé
+    g.fillStyle = v.ref.startsWith('D') ? '#c4352b' : '#fff'; g.fillRect(bx, 4, w2, h - 10);
+    g.font = fn; g.fillStyle = v.ref.startsWith('D') ? '#fff' : '#1a1a1a'; g.textAlign = 'center'; g.fillText(v.ref, bx + w2 / 2, h / 2 - 0.5);
+    T = { c, w, h }; if (document.fonts.check(font)) VYJT.set(key, T);
+    return T;
+  }
   // o snímek zaostávala; když se mapa nehýbe, kreslí ji vlastní smyčka
   let osdT = -1e9, rafLast = performance.now();
   function frame(now) {
@@ -321,6 +338,36 @@
         }
         ctx.restore(); ctx.globalAlpha = 1;
       }
+    }
+    // šipky u silnic, které vedou ven z mapy (assets/vyjezdy.json z nastroje/vyjezdy.py): tabule s cílem a číslem silnice kousek
+    // uvnitř mapy u okraje, šipka po směru silnice ven. Vypíná je přepínač Popisky.
+    if (VYJEZDY.length && $('l-labels').checked) {
+      ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+      const vyjBox = [], vyj = [];                        // obsazená místa (šipky a tabule): překrývající se tabule se odsune
+      const vyjKolize = (x0, y0, x1, y1) => vyjBox.some((q) => x0 < q[2] && x1 > q[0] && y0 < q[3] && y1 > q[1]);
+      for (const v of VYJEZDY) {                           // 1. šipky v bodě silnice (pevně)
+        const px = v.x - v.dx * 120, py = v.y - v.dy * 120, h0 = gz(px, py) + 4;
+        const [ia, ib] = toImg(px, py, h0), [ja, jb] = toImg(px + v.dx * 200, py + v.dy * 200, h0);
+        const x = ox + ia * sx, y = oy + ib * sx;
+        if (x < -260 || y < -80 || x > cw + 260 || y > ch + 80) continue;
+        vyj.push([v, x, y, Math.atan2(jb - ib, ja - ia)]); vyjBox.push([x - 12, y - 12, x + 12, y + 12]);
+      }
+      for (const [v, x, y, a] of vyj) {                    // 2. tabule vedle šipky proti jejímu směru, při překryvu o řádek vedle
+        const ca = Math.cos(a), sa = Math.sin(a), T = vyjTabule(v, dpr);
+        let tx = x, ty = y;
+        if (Math.abs(ca) >= 0.35) { tx = x - Math.sign(ca) * (T.w / 2 + 13); ty = y - 2; }
+        else ty = y - Math.sign(sa) * (T.h / 2 + 13);
+        for (let k = 0, dy0 = (sa > 0 ? -1 : 1) * (T.h + 3); k < 4 && vyjKolize(tx - T.w / 2, ty - T.h / 2, tx + T.w / 2, ty + T.h / 2); k++) ty += dy0;
+        vyjBox.push([tx - T.w / 2, ty - T.h / 2, tx + T.w / 2, ty + T.h / 2]);
+        ctx.drawImage(T.c, Math.round((tx - T.w / 2) * dpr), Math.round((ty - T.h / 2) * dpr));
+        ctx.save(); ctx.translate(Math.round(x * dpr), Math.round(y * dpr)); ctx.rotate(a); ctx.scale(dpr, dpr);
+        ctx.beginPath(); ctx.moveTo(11, 0); ctx.lineTo(-3, -8); ctx.lineTo(-3, -3.5); ctx.lineTo(-10, -3.5); ctx.lineTo(-10, 3.5); ctx.lineTo(-3, 3.5); ctx.lineTo(-3, 8); ctx.closePath();
+        ctx.lineJoin = 'round'; ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(20,26,40,0.85)'; ctx.stroke();
+        ctx.fillStyle = v.ref.startsWith('D') ? '#2f7d4f' : '#1f5fa8'; ctx.fill();
+        ctx.lineWidth = 1.2; ctx.strokeStyle = '#fff'; ctx.stroke();
+        ctx.restore();
+      }
+      ctx.restore();
     }
     // počasí
     if (state.weather === 'rain') {
