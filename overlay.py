@@ -88,7 +88,19 @@ def _walk_src():
             for c, g, fl in zip(t['class'], t['geometry'], t['road_flags']):
                 k = WALK_K.get(c)
                 if not k or any('is_tunnel' in (q.get('values') or []) and not q.get('between') for q in fl or []): continue
-                lines.append((k, tr(shapely.from_wkb(g))))
+                g = tr(shapely.from_wkb(g))
+                # most (lávka, chodník na mostě): ten kus zvlášť a celý, prohlížeč ho vede po přímce mezi výškou obou břehů
+                br = [q.get('between') or [0.0, 1.0] for q in fl or [] if 'is_bridge' in (q.get('values') or [])]
+                if not br: lines.append((k, g)); continue
+                cuts, t0 = [], 0.0
+                for b0, b1 in sorted((float(u), float(v)) for u, v in br):
+                    if b0 > t0: cuts.append((t0, b0, False))
+                    cuts.append((max(b0, t0), b1, True)); t0 = max(t0, b1)
+                if t0 < 1: cuts.append((t0, 1.0, False))
+                for u, v, most in cuts:
+                    if v - u < 1e-4: continue
+                    q = shapely.ops.substring(g, u, v, normalized=True)
+                    if q.geom_type == 'LineString' and q.length > 0.5: lines.append((k + '*' if most else k, q))
         if os.path.exists('assets/cyklotrasy.json'):         # značené cyklotrasy (nastroje/cyklotrasy_osm.py): c po silnici, d po cestě, jen pro cyklisty
             for druh, pts in json.load(open('assets/cyklotrasy.json')):
                 if len(pts) > 1: lines.append((druh, shapely.geometry.LineString([to_local(lo, la) for la, lo in pts])))
@@ -102,8 +114,12 @@ def walk_of(chunk):
     lines, areas = _walk_src()
     cx, cy = chunk_center(chunk)
     box = shapely.box(cx - HALF, cy - HALF, cx + HALF, cy + HALF)
-    L, C, A = [], [], []
+    L, C, A, B = [], [], [], []
     for k, g in lines:
+        if k.endswith('*'):                                  # most: celý do čtverce, kde má střed (konce na březích, ne na švu čtverce)
+            m = g.interpolate(0.5, normalized=True)
+            if not (abs(m.x - cx) <= HALF and abs(m.y - cy) <= HALF and m.x - cx < HALF and m.y - cy < HALF): continue
+            B.append(len(L)); L.append([[round(x, 1), round(y, 1)] for x, y in g.simplify(0.4).coords]); C.append(k[0]); continue
         g = g.intersection(box)
         for q in getattr(g, 'geoms', [g]):
             if q.geom_type != 'LineString' or q.length < 4: continue
@@ -113,7 +129,7 @@ def walk_of(chunk):
         for q in getattr(g, 'geoms', [g]):
             if q.geom_type != 'Polygon' or q.area < 150: continue
             A.append([[round(x, 1), round(y, 1)] for x, y in q.simplify(1.0).exterior.coords[:-1]])
-    _WALK[tuple(chunk)] = {'walk': {'l': L, 'c': ''.join(C), 'a': A}} if L or A else {}
+    _WALK[tuple(chunk)] = {'walk': {'l': L, 'c': ''.join(C), 'a': A, **({'b': B} if B else {})}} if L or A else {}
     return _WALK[tuple(chunk)]
 
 ONE_BUILDING = set(MESTO.get('jedna_budova', []))      # dominanty se zónami střech: v prepu samostatné díly, na mapě jedna budova

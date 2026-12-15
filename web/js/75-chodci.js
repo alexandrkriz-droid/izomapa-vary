@@ -15,10 +15,11 @@
     let i = PEOPLE.length * 7 + k.length * 131 + 17;
     const add = (o) => { const n = ++i; PEOPLE.push({ k, q: rnd(n), oi: Math.floor(rnd(n + 1) * 160), v: 1.05 + rnd(n + 2) * 0.5, ph: rnd(n + 3) * 4, wait: 0,
       kid: rnd(n + 4) < 0.1, pair: rnd(n + 5) < 0.13, dog: rnd(n + 6) < 0.06 ? ['#7a5532', '#e8e0d0', '#2b2b30', '#b08a4e', '#d9bf7a'][n % 5] : null, ...o }); };
-    const W = d.walk || {}, lines = W.l || [], kinds = W.c || '';
+    const W = d.walk || {}, lines = W.l || [], kinds = W.c || '', mosty = new Set(W.b || []);
     lines.forEach((w, j) => {
       const len = [0]; for (let m = 1; m < w.length; m++) len.push(len[m - 1] + Math.hypot(w[m][0] - w[m - 1][0], w[m][1] - w[m - 1][1]));
       const r = { w, len, L: len[len.length - 1], c: kinds[j] || 'f', k };
+      if (mosty.has(j)) { const e = w[w.length - 1]; r.z0 = gz(w[0][0], w[0][1]); r.z1 = gz(e[0], e[1]); }   // most: výška po přímce mezi břehy
       for (const [e, dir] of [[w[0], 1], [w[w.length - 1], -1]]) { const q = pEk(e); if (!PWK.has(q)) PWK.set(q, []); PWK.get(q).push([r, dir]); }
       const n = r.L / 100 * (PDENS[r.c] ?? 0.5), cnt = Math.floor(n) + (rnd(i + j) < n % 1 ? 1 : 0);
       for (let m = 0; m < cnt; m++) add({ m: 'l', r, s: rnd(i + m * 3) * r.L, dir: rnd(i + m) < 0.5 ? 1 : -1, side: (rnd(i + m * 5) - 0.5) * 1.4 });
@@ -48,7 +49,9 @@
     const r = p.r, Ls = r.len; let i = 1; while (i < Ls.length - 1 && Ls[i] < p.s) i++;
     const a = r.w[i - 1], b = r.w[i], t = Math.max(0, Math.min(1, (p.s - Ls[i - 1]) / ((Ls[i] - Ls[i - 1]) || 1))), dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1;
     const sd = r.c === 'c' ? p.dir * 2.3 : p.side;            // po silnici u pravého okraje
-    const x = a[0] + dx * t + dy / L * sd, y = a[1] + dy * t - dx / L * sd; return [x, y, gz(x, y), dx * p.dir, dy * p.dir];
+    const x = a[0] + dx * t + dy / L * sd, y = a[1] + dy * t - dx / L * sd;
+    const z = r.z0 === undefined ? gz(x, y) : deckZ(x, y, dx, dy) ?? Math.max(gz(x, y), r.z0 + (r.z1 - r.z0) * Math.max(0, Math.min(1, p.s / (r.L || 1))));   // na mostě po mostovce (přímka mezi břehy), ne dole u vody; nikdy pod terénem
+    return [x, y, z, dx * p.dir, dy * p.dir];
   }
   // lidé na nástupišti: před příjezdem vlaku (3 min) přicházejí a čekají, při stání nastoupí, vystoupivší se po odjezdu rozejdou.
   // Vše podle času jízdy vlaku (el), takže bez stavu a stejné pro všechny návštěvníky. Strana nástupiště podle pěších cest v okolí.
