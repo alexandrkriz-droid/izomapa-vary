@@ -15,8 +15,9 @@ export async function onRequest({ request }) {
     let up = null;
     try { up = await fetch(src, { headers: { 'user-agent': 'izomapa' } }); } catch {}
     if (!up || !up.ok) {
-      const stale = await cache.match(staleKey);
-      return stale || new Response('{"ac":[]}', { status: 502, headers: { 'content-type': 'application/json' } });
+      const stale = await cache.match(staleKey);   // prohlížeči bez ukládání: stará kopie se nesmí držet 10 minut (letadla skákala zpátky)
+      if (stale) return new Response(stale.body, { headers: { 'content-type': stale.headers.get('content-type') || 'application/json', 'cache-control': 'no-store' } });
+      return new Response('{"ac":[]}', { status: 502, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
     }
     const body = await up.text(), ct = 'application/json; charset=utf-8';
     r = new Response(body, { headers: { 'content-type': ct, 'cache-control': 'public, max-age=15' } });

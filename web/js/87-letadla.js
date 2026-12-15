@@ -175,9 +175,11 @@
 
   function parseFlightData(d) {
     if (d && Array.isArray(d.states)) {
+      const t0 = d.time ? d.time * 1000 : Date.now();
       return d.states.filter((r) => !r[8] && r[5] != null && r[6] != null).map((r) => {
         const alt = r[7] ?? r[13] ?? 8000, speed = r[9] || 200, k = acClass('', alt, speed);
         return {
+          age: (Date.now() - t0) / 1000 + (d.time && r[3] ? d.time - r[3] : 0),
           id: r[0],
           callsign: (r[1] || '').trim() || r[0].toUpperCase(),
           country: r[2] || '',
@@ -189,10 +191,12 @@
     }
     const ac = d?.ac || d?.aircraft;
     if (Array.isArray(ac)) {
+      const t0 = d.now || Date.now();
       return ac.filter((a) => a.lat != null && a.lon != null && a.alt_baro !== 'ground').map((a) => {
         const alt = (a.alt_geom ?? a.alt_baro ?? 25000) * 0.3048;
         const speed = (a.gs || 400) * 0.5144, k = acClass(a.t || '', alt, speed);
         return {
+          age: (Date.now() - t0) / 1000 + (a.seen_pos ?? a.seen ?? 0),
           id: a.hex || a.flight,
           callsign: (a.flight || '').trim() || (a.r || a.hex || '').trim(),
           country: '',
@@ -209,8 +213,13 @@
     const seen = new Set();
     const now = performance.now();
     for (const f of incoming) {
+      // poloha z dat je stará (mezipaměť serveru, zpoždění přijímačů): posunout ji dopředu o stáří po směru letu.
+      // Data starší než 60 s polohu nemění (jinak letadlo skákalo zpátky na začátek stopy a letělo stejný kus znovu).
+      const age = Math.max(0, f.age || 0);
       seen.add(f.id);
-      const tx = (f.lon - cam.lon0) * cam.kx, ty = (f.lat - cam.lat0) * cam.ky;
+      if (age > 60 && PLANES.list.has(f.id)) continue;   // letí dál podle sebe, dokud nepřijdou čerstvá data
+      const rad = f.track * Math.PI / 180;
+      const tx = (f.lon - cam.lon0) * cam.kx + Math.sin(rad) * f.speed * age, ty = (f.lat - cam.lat0) * cam.ky + Math.cos(rad) * f.speed * age;
       let existing = PLANES.list.get(f.id);
       if (existing) {
         existing.x += (tx - existing.x) * 0.35;
@@ -241,7 +250,7 @@
     const lamin = (cam.lat0 - pad).toFixed(4), lamax = (cam.lat0 + pad).toFixed(4);
     const lomin = (cam.lon0 - pad * 1.5).toFixed(4), lomax = (cam.lon0 + pad * 1.5).toFixed(4);
     try {
-      const r = await fetch(`api/flights?lamin=${lamin}&lamax=${lamax}&lomin=${lomin}&lomax=${lomax}`, { signal: AbortSignal.timeout(4500) });
+      const r = await fetch(`api/flights?lamin=${lamin}&lamax=${lamax}&lomin=${lomin}&lomax=${lomax}`, { signal: AbortSignal.timeout(4500), cache: 'no-store' });
       if (r.status === 404) { PLANES.off = true; return; }
       if (!r.ok) return;
       const incoming = parseFlightData(await r.json());
