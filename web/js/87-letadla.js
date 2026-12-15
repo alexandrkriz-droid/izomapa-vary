@@ -150,7 +150,7 @@
     drawn: [],
     hover: null,
     follow: null,
-    lastFetch: 0,
+    lastFetch: -Infinity,   // první dotaz hned po načtení (čas snímku běží od otevření stránky, s 0 by se čekalo 20 s)
     off: false
   };
 
@@ -252,10 +252,10 @@
     try {
       const r = await fetch(`api/flights?lamin=${lamin}&lamax=${lamax}&lomin=${lomin}&lomax=${lomax}`, { signal: AbortSignal.timeout(4500), cache: 'no-store' });
       if (r.status === 404) { PLANES.off = true; return; }
-      if (!r.ok) return;
+      if (!r.ok) { PLANES.lastFetch -= 15000; return; }   // výpadek zdroje: zkusit znovu za 5 s, ne za 20
       const incoming = parseFlightData(await r.json());
       if (incoming && incoming.length) applyIncomingFlights(incoming);
-    } catch {}
+    } catch { PLANES.lastFetch -= 15000; }
   }
 
   function stepPlanes(dt, now) {
