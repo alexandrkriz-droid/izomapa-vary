@@ -36,7 +36,11 @@
     imgToWorld: (ix, iy) => imgToWorld(ix, iy),
     gz: (x, y) => gz(x, y),
     getRoads: () => roads,                                   // silnice načtených čtverců: {c, w: [[x, y, z]…] svět, p: [[ix, iy, d]…] obrázek}
-    onChunkLoaded(fn) { if (typeof fn === 'function') onChunk.push(fn); },   // po načtení dat čtverce (přibudou silnice, budovy)
+    onChunkLoaded(fn, opts = {}) {                           // po načtení dat čtverce (přibudou silnice, budovy); replay: i čtverce načtené dřív
+      if (typeof fn !== 'function') return;
+      onChunk.push(fn);
+      if (opts.replay) for (const [k, c] of Object.entries(CH)) if (c.buildings) fn(k, c);
+    },
     isHidden: (x, y, z) => { const [ix, iy] = toImg(x, y, z); return occluded(ix, iy, depth(x, y, z)) || svetloSkryte(x, y, z); },   // bod světa zakrytý domem nebo stromem
     latLonToWorld: (lat, lon) => [(lon - cam.lon0) * cam.kx, (lat - cam.lat0) * cam.ky],
     worldToLatLon: (x, y) => { const [lon, lat] = lonlat(x, y); return [lat, lon]; },

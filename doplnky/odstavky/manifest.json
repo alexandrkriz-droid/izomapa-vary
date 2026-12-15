@@ -1,0 +1,8 @@
+{
+  "id": "odstavky",
+  "name": "Odstávky elektřiny a vody",
+  "version": "1.0.0",
+  "description": "Plánované odstávky elektřiny (ČEZ Distribuce, rozhraní banneru pro obce) a havárie a plánované opravy vody (Vodakva) přes /api/odstavky. Dotčené ulice se vyznačí na mapě podle názvu, karta s časem a odkazem na oznámení. Vrstva jde zapnout v menu.",
+  "hook": "overlay_hook.py",
+  "scripts": ["odstavky.js"]
+}

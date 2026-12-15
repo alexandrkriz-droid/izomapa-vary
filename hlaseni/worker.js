@@ -8,6 +8,7 @@ import { onRequest as flights } from '../functions/api/flights.js';
 import { onRequest as pluhy } from '../functions/api/pluhy.js';
 import { onRequest as ohre } from '../functions/api/ohre.js';
 import { onRequest as vystrahy } from '../functions/api/vystrahy.js';
+import { onRequest as odstavky } from '../functions/api/odstavky.js';
 import { prijem as ndicPrijem, seznam as uzavirky } from '../functions/api/ndic.js';
 const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 
@@ -55,7 +56,7 @@ async function report(req, env) {
 }
 
 // počítadlo akcí: POST /api/u {u: "nazev"} přičte 1 k (dnešek, název). Jen povolené názvy a jen z vlastního webu.
-const UDALOSTI = /^(otevreni|karta_budovy|misto|hledani|sdileni|plocha|napoveda|hlaseni|letadlo|pramen|ohre_karta|ohre_simulace|kamzik_(start|hotovo)_[1-9]|kamzik_vse|trasa_[a-z0-9_]{1,30}|osobnost_[a-z0-9_]{1,30}|uzavirky|uzavirka_karta|pocasi)$/;
+const UDALOSTI = /^(otevreni|karta_budovy|misto|hledani|sdileni|plocha|napoveda|hlaseni|letadlo|pramen|ohre_karta|ohre_simulace|kamzik_(start|hotovo)_[1-9]|kamzik_vse|trasa_[a-z0-9_]{1,30}|osobnost_[a-z0-9_]{1,30}|uzavirky|uzavirka_karta|pocasi|odstavky|odstavka_karta)$/;
 async function udalost(req, env) {
   const o = req.headers.get('origin');
   if (o && new URL(o).host !== new URL(req.url).host) return new Response(null, { status: 403 });
@@ -123,12 +124,13 @@ async function adminSet(req, env) {
 }
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const p = new URL(req.url).pathname;
     if (p === '/api/flights') return flights({ request: req });
     if (p === '/api/pluhy') return pluhy({ request: req });
     if (p === '/api/ohre') return ohre({ request: req });
     if (p === '/api/vystrahy') return vystrahy();
+    if (p === '/api/odstavky') return odstavky({ waitUntil: (x) => ctx?.waitUntil(x) });   // odstávky elektřiny (ČEZ) a vody (Vodakva)
     if (p === '/api/ndic' && req.method === 'POST') return ndicPrijem(req, env);   // NDIC HTTP PUSH (DATEX II), Basic Auth NDIC_USER/NDIC_PASS
     if (p === '/api/uzavirky') return uzavirky(req, env);
     if (p === '/api/report' && req.method === 'POST') return report(req, env);

@@ -76,7 +76,7 @@
     onInit(api) {
       const D = api.getPluginData(ID) || {};
       const URL_API = D.api || '/api/uzavirky', OBNOVA = Math.max(1, D.obnova_min || 5) * 60e3;
-      let on = false, polozky = [], vybrana = null, kresleno = [], casovac = null, pocitano = false, rn = -1, stav = null;
+      let on = false, polozky = [], vybrana = null, kresleno = [], casovac = null, pocitano = false, rn = -1, stav = null, hlasit = false;
 
       const anchor = $('l-hover')?.closest('label');
       if (anchor) {
@@ -87,7 +87,7 @@
           on = e.target.checked;
           clearInterval(casovac); casovac = null;
           if (on) {
-            nacti(); casovac = setInterval(nacti, OBNOVA);
+            hlasit = true; nacti(); casovac = setInterval(nacti, OBNOVA);
             if (!pocitano) { pocitano = true; api.udalost?.('uzavirky'); }
           } else vybrana = null;
         });
@@ -141,12 +141,23 @@
           polozky = (j.udalosti || []).filter((u) => (!u.do || Date.parse(u.do) > now) && (!u.od || Date.parse(u.od) < now + 3 * 864e5) && u.cary?.length);
           if (vybrana) vybrana = polozky.find((u) => u.id === vybrana.id) || null;
           pripravit();
+          if (hlasit) { hlasit = false; if (on && !polozky.length) prazdno(); }   // po zapnutí vrstvy: nic se neděje -> okénko
         } catch (e) { console.warn('Uzavírky: data teď nejdou načíst', e); }
       }
       offs.push(() => clearInterval(casovac));
       api.onChunkLoaded?.(() => { if (on && polozky.length && api.getRoads().length !== rn) pripravit(); });
 
       const datum = (s) => { if (!s) return null; const d = new Date(s); return Number.isNaN(+d) ? s : d.toLocaleString('cs-CZ', { day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }); };
+      function prazdno() {                                // okénko „nic tu teď není“ (karta mapy, zavírá se křížkem)
+        if (!$('card')) return;
+        vybrana = null;
+        $('cardTitle').textContent = 'Uzavírky a dopravní události';
+        $('cardText').textContent = 'Na území mapy teď není žádná uzavírka, omezení ani nehoda a žádná uzavírka nezačne v příštích 3 dnech.';
+        $('cardText').hidden = false;
+        $('cardDl').innerHTML = stav ? `<dt>Aktualizováno</dt><dd>${esc(datum(stav))}</dd>` : '';
+        $('cardLinks').innerHTML = `<small>${esc(ZDROJ)}</small> <a href="https://dopravniinfo.gov.cz/" target="_blank" rel="noopener">dopravniinfo.gov.cz</a>`;
+        $('card').hidden = false;
+      }
       function karta(it) {
         if (!$('card')) return;
         vybrana = it;

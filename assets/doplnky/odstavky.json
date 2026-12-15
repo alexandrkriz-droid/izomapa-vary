@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "api": "/api/odstavky",
+  "obnova_min": 30,
+  "dni_dopredu": 7
+}
