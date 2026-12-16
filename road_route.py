@@ -16,9 +16,20 @@ COST = {'motorway': 1.0, 'trunk': 1.0, 'primary': 1.0, 'secondary': 1.0, 'tertia
 SNAP = 80.0
 
 
+def segmenty(sloupce):
+    """segmenty Overture z celé mapy: data_all i data_c*/ jednotlivých čtverců (data_all pokrývá jen část mapy), bez duplicit podle id"""
+    import glob
+    out, videno = [], set()
+    for f in sorted(set(glob.glob('data_all/segment.parquet') + glob.glob('data*/segment.parquet'))):
+        for r in pq.read_table(f, columns=['id'] + [c for c in sloupce if c != 'id']).to_pylist():
+            if r['id'] in videno: continue
+            videno.add(r['id']); out.append(r)
+    return out
+
+
 class Graph:
-    def __init__(self, parquet):
-        t = pq.read_table(parquet, columns=['subtype', 'class', 'geometry']).to_pylist()
+    def __init__(self, parquet=None):
+        t = segmenty(['subtype', 'class', 'geometry']) if parquet is None else pq.read_table(parquet, columns=['subtype', 'class', 'geometry']).to_pylist()
         self.xy, self.idx, self.adj = [], {}, []
         for r in t:
             c = COST.get(r['class'])
@@ -64,6 +75,22 @@ class Graph:
         self.cache[(a, b)] = res
         return res
 
+    def k_bodu(self, a, p, lim=6000.0):
+        """cesta z uzlu a po silnicích k dosažitelnému uzlu nejblíž bodu p (zastávka mimo mapu): (body bez a, uzel) nebo None"""
+        dist, prev, q = {a: 0.0}, {}, [(0.0, a)]
+        best, bd = a, float(np.hypot(self.xy[a][0] - p[0], self.xy[a][1] - p[1]))
+        while q:
+            d, u = heapq.heappop(q)
+            if d > dist.get(u, 1e18) or d > lim: continue
+            du = float(np.hypot(self.xy[u][0] - p[0], self.xy[u][1] - p[1]))
+            if du < bd: best, bd = u, du
+            for v, w in self.adj[u]:
+                if d + w < dist.get(v, 1e18): dist[v] = d + w; prev[v] = u; heapq.heappush(q, (d + w, v))
+        if best == a: return None
+        res, u = [], best
+        while u != a: res.append(self.xy[u]); u = prev[u]
+        return res[::-1], best
+
     def path(self, stops):
         """lomená čára přes zastávky [(x, y)] a vzdálenost každé zastávky po ní"""
         near = [self.snap(p) for p in stops]
@@ -76,6 +103,9 @@ class Graph:
         for i in range(1, len(stops)):
             a, b = nodes[i - 1], nodes[i]
             pts = self.leg(a, b) if a is not None and b is not None else None
+            if pts is None and a is not None and near[i] is None:      # zastávka mimo mapu bez cesty k ní: po silnici co nejblíž, pak rovně ven
+                kb = self.k_bodu(a, stops[i])
+                if kb: pts, b = kb
             if pts is None:
                 if near[i - 1] is not None and near[i] is not None: self.fails += 1
                 add(stops[i])

@@ -84,7 +84,7 @@ if 'shapes.txt' not in zf.namelist():                      # GTFS bez tvarů tra
     import road_route
     near = AREA.buffer(300)
     trips = [t for t in trips if any(near.contains(shapely.Point(SXY[z[4]])) for z in st.get(t['trip_id'], []) if z[4] in SXY)]
-    R = road_route.Graph('data_all/segment.parquet')
+    R = road_route.Graph()                                  # silnice ze všech čtverců mapy
     syn = {}
     for t in trips:
         s = [z for z in st[t['trip_id']] if z[4] in SXY]

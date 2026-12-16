@@ -46,7 +46,8 @@ def poloha(n, nezname=collections.Counter()):
 
 
 # ---- koleje ----
-rows = pq.read_table('data_all/segment.parquet', columns=['subtype', 'class', 'rail_flags', 'geometry']).to_pylist()
+from road_route import segmenty
+rows = segmenty(['subtype', 'class', 'rail_flags', 'geometry'])   # koleje ze všech čtverců mapy (data_all pokrývá jen část)
 ids, xy, I, J, W = {}, [], [], [], []
 def nid(p):
     k = (round(p[0] * 2), round(p[1] * 2))
