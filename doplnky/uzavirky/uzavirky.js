@@ -94,11 +94,47 @@
       }
 
       // body NDIC [lat, lon, …] -> úsek po silnicích (obrázek) nebo rovně
-      function usek(c) {
+      // území mapy = sjednocení čtverců (cam.grounds); čáry z NDIC často pokračují daleko za okraj, ořízneme je
+      const CAM = api.getCam?.() || {};
+      const uvnitr = (x, y) => !CAM.grounds || CAM.grounds.some((g) => Math.abs(x - g.cx) <= CAM.half && Math.abs(y - g.cy) <= CAM.half);
+      function hrana(a, b) {                              // bod na okraji mapy mezi a (uvnitř) a b (venku)
+        let lo = 0, hi = 1;
+        for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; if (uvnitr(a[0] + (b[0] - a[0]) * m, a[1] + (b[1] - a[1]) * m)) lo = m; else hi = m; }
+        return [a[0] + (b[0] - a[0]) * lo, a[1] + (b[1] - a[1]) * lo];
+      }
+      function orez(body) {                               // -> kusy čáry uvnitř mapy (dlouhé úseky se nejdřív rozdělí po ~40 m)
+        const jemne = [body[0]];
+        for (let i = 1; i < body.length; i++) {
+          const [ax, ay] = body[i - 1], [bx, by] = body[i], n = Math.max(1, Math.ceil(Math.hypot(bx - ax, by - ay) / 40));
+          for (let k = 1; k <= n; k++) jemne.push([ax + (bx - ax) * k / n, ay + (by - ay) * k / n]);
+        }
+        const kusy = []; let cur = uvnitr(...jemne[0]) ? [jemne[0]] : null;
+        for (let i = 1; i < jemne.length; i++) {
+          const a = jemne[i - 1], b = jemne[i], ib = uvnitr(...b);
+          if (cur && ib) cur.push(b);
+          else if (cur && !ib) { cur.push(hrana(a, b)); kusy.push(cur); cur = null; }
+          else if (!cur && ib) cur = [hrana(b, a), b];
+        }
+        if (cur) kusy.push(cur);
+        // zpátky na původní body (pro přichycení na silnice), jen začátek a konec kusu zůstanou na okraji
+        return kusy.filter((k) => k.length > 1).map((k) => {
+          const out = [k[0]];
+          for (const q of body) if (uvnitr(...q) && Math.hypot(q[0] - k[0][0], q[1] - k[0][1]) > 1 && Math.hypot(q[0] - k[k.length - 1][0], q[1] - k[k.length - 1][1]) > 1
+            && k.some((r) => Math.hypot(r[0] - q[0], r[1] - q[1]) < 1)) out.push(q);
+          out.push(k[k.length - 1]);
+          return out;
+        });
+      }
+      function useky(c) {                                 // jedna čára z NDIC -> 0…n úseků uvnitř mapy
         const body = []; for (let i = 0; i + 1 < c.length; i += 2) body.push(api.latLonToWorld(c[i], c[i + 1]));
+        if (body.length < 2) return body.length && uvnitr(...body[0]) ? [usek(body, false)] : [];
+        const husta = body.length > 24;
+        return orez(body).map((k) => usek(k, husta));
+      }
+      function usek(body, husta) {
         const rovne = () => body.map(([x, y]) => api.toImg(x, y, api.gz(x, y) + 0.5));
         if (body.length < 2) return { pts: rovne(), bod: true };
-        if (body.length > 24) return { pts: rovne() };            // hustá čára z NDIC: kreslit, jak je
+        if (husta) return { pts: rovne() };                // hustá čára z NDIC: kreslit, jak je
         const g = graf(api.getRoads());
         if (!g.X.length) return { pts: rovne() };
         const out = [];
@@ -114,7 +150,7 @@
       function pripravit() {
         rn = api.getRoads().length;
         for (const it of polozky) {
-          it.useky = it.cary.map(usek);
+          it.useky = it.cary.flatMap(useky);
           // značka v půlce nejdelšího úseku
           let best = null, bl = -1;
           for (const u of it.useky) {
@@ -141,6 +177,7 @@
           polozky = (j.udalosti || []).filter((u) => (!u.do || Date.parse(u.do) > now) && (!u.od || Date.parse(u.od) < now + 3 * 864e5) && u.cary?.length);
           if (vybrana) vybrana = polozky.find((u) => u.id === vybrana.id) || null;
           pripravit();
+          polozky = polozky.filter((it) => it.useky.length);   // celé mimo mapu: neukazovat
           if (hlasit) { hlasit = false; if (on && !polozky.length) prazdno(); }   // po zapnutí vrstvy: nic se neděje -> okénko
         } catch (e) { console.warn('Uzavírky: data teď nejdou načíst', e); }
       }
