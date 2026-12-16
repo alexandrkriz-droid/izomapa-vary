@@ -25,18 +25,18 @@
   let G = null, gN = -1;
   function graf(roads) {
     if (G && gN === roads.length) return G;
-    const id = new Map(), X = [], Y = [], IM = [], adj = [];
+    const id = new Map(), X = [], Y = [], IM = [], adj = [], W = [];
     const uzel = (w, p) => {
       const k = Math.round(w[0] * 2) + ',' + Math.round(w[1] * 2);
       let i = id.get(k);
-      if (i === undefined) { i = X.length; id.set(k, i); X.push(w[0]); Y.push(w[1]); IM.push([p[0], p[1]]); adj.push([]); }
+      if (i === undefined) { i = X.length; id.set(k, i); X.push(w[0]); Y.push(w[1]); IM.push([p[0], p[1]]); adj.push([]); W.push(9); }
       return i;
     };
     for (const r of roads) {
       const f = TRIDA_VAHA[r.c] ?? 1.5;
-      let a = uzel(r.w[0], r.p[0]);
+      let a = uzel(r.w[0], r.p[0]); W[a] = Math.min(W[a], f);
       for (let j = 1; j < r.w.length; j++) {
-        const b = uzel(r.w[j], r.p[j]);
+        const b = uzel(r.w[j], r.p[j]); W[b] = Math.min(W[b], f);
         if (a !== b) { const d = Math.hypot(X[a] - X[b], Y[a] - Y[b]) * f; adj[a].push(b, d); adj[b].push(a, d); }
         a = b;
       }
@@ -44,13 +44,14 @@
     // mřížka pro hledání nejbližšího vrcholu
     const C = 50, mriz = new Map();
     for (let i = 0; i < X.length; i++) { const k = Math.floor(X[i] / C) + ',' + Math.floor(Y[i] / C); if (!mriz.has(k)) mriz.set(k, []); mriz.get(k).push(i); }
-    G = { X, Y, IM, adj, C, mriz }; gN = roads.length;
+    G = { X, Y, IM, adj, C, mriz, W }; gN = roads.length;
     return G;
   }
   function nejblizsi(g, x, y, max = 35) {
     let best = -1, bd = max;
     const cx = Math.floor(x / g.C), cy = Math.floor(y / g.C);
-    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const v of g.mriz.get((cx + i) + ',' + (cy + j)) || []) {
+    const R = Math.ceil(max / g.C);
+    for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) for (const v of g.mriz.get((cx + i) + ',' + (cy + j)) || []) {
       const d = Math.hypot(g.X[v] - x, g.Y[v] - y); if (d < bd) { bd = d; best = v; }
     }
     return best;
@@ -122,6 +123,8 @@
           for (const q of body) if (uvnitr(...q) && Math.hypot(q[0] - k[0][0], q[1] - k[0][1]) > 1 && Math.hypot(q[0] - k[k.length - 1][0], q[1] - k[k.length - 1][1]) > 1
             && k.some((r) => Math.hypot(r[0] - q[0], r[1] - q[1]) < 1)) out.push(q);
           out.push(k[k.length - 1]);
+          out.zac = Math.hypot(k[0][0] - body[0][0], k[0][1] - body[0][1]) > 1;                                  // začíná na okraji mapy
+          out.kon = Math.hypot(k[k.length - 1][0] - body[body.length - 1][0], k[k.length - 1][1] - body[body.length - 1][1]) > 1;   // končí na okraji
           return out;
         });
       }
@@ -131,6 +134,17 @@
         const husta = body.length > 24;
         return orez(body).map((k) => usek(k, husta));
       }
+      const uOkraje = (x, y) => uvnitr(x, y) && [[60, 0], [-60, 0], [0, 60], [0, -60]].some(([dx, dy]) => !uvnitr(x + dx, y + dy));
+      function okrajovy(g, x, y) {                        // vrchol silnice u okraje mapy nejblíž bodu, kde čára NDIC mapu opouští (přednost hlavním silnicím)
+        let best = -1, bs = Infinity;
+        for (let i = 0; i < g.X.length; i++) {
+          const d = Math.hypot(g.X[i] - x, g.Y[i] - y);
+          if (d > 1500 || !uOkraje(g.X[i], g.Y[i])) continue;
+          const sc = (d + 50) * (g.W[i] <= 1 ? 1 : 3);   // silnice I.–III. třídy a dálnice napřed
+          if (sc < bs) { bs = sc; best = i; }
+        }
+        return best;
+      }
       function usek(body, husta) {
         const rovne = () => body.map(([x, y]) => api.toImg(x, y, api.gz(x, y) + 0.5));
         if (body.length < 2) return { pts: rovne(), bod: true };
@@ -139,8 +153,10 @@
         if (!g.X.length) return { pts: rovne() };
         const out = [];
         for (let i = 1; i < body.length; i++) {
-          const [ax, ay] = body[i - 1], [bx, by] = body[i], s = nejblizsi(g, ax, ay), t = nejblizsi(g, bx, by);
-          const p = s >= 0 && t >= 0 && s !== t ? cesta(g, s, t, Math.hypot(bx - ax, by - ay) * 2.5 + 150) : null;
+          const [ax, ay] = body[i - 1], [bx, by] = body[i];
+          const s = i === 1 && body.zac ? okrajovy(g, ax, ay) : (nejblizsi(g, ax, ay) >= 0 ? nejblizsi(g, ax, ay) : nejblizsi(g, ax, ay, 150));
+          const t = i === body.length - 1 && body.kon ? okrajovy(g, bx, by) : (nejblizsi(g, bx, by) >= 0 ? nejblizsi(g, bx, by) : nejblizsi(g, bx, by, 150));
+          const p = s >= 0 && t >= 0 && s !== t ? cesta(g, s, t, Math.hypot(g.X[t] - g.X[s], g.Y[t] - g.Y[s]) * 2.5 + 300) : null;
           const seg = p ? p.map((v) => g.IM[v]) : [api.toImg(ax, ay, api.gz(ax, ay) + 0.5), api.toImg(bx, by, api.gz(bx, by) + 0.5)];
           if (out.length) seg.shift();
           out.push(...seg);
