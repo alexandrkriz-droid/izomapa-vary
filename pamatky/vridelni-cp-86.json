@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Vřídelní 86",
+ "skupina": "32. várka: Vřídelní (ulice po ulici)",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2256843,
+ "lon": 12.8822751,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "e7da4378"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1451.44,
+  1269.86
+ ],
+ "budovy": [
+  {
+   "oid": "e7da4378-6d1a-4381-92e0-42cc42091bfc",
+   "ring": [
+    [
+     1458.29,
+     1268.84
+    ],
+    [
+     1451.43,
+     1276.91
+    ],
+    [
+     1444.66,
+     1270.89
+    ],
+    [
+     1450.8,
+     1262.91
+    ]
+   ],
+   "base": 5.95,
+   "top": 25.5,
+   "addr": "Vřídelní 86",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1451.26,
+  "y": 1270.02,
+  "a": 2.2405,
+  "L": 10.59,
+  "W": 9.55
+ },
+ "z": 6.55
+}

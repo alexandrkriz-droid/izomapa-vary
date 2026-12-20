@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Vřídelní 98",
+ "skupina": "32. várka: Vřídelní (ulice po ulici)",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2250321,
+ "lon": 12.883149,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8177ab69"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1513.69,
+  1197.75
+ ],
+ "budovy": [
+  {
+   "oid": "8177ab69-73c7-4cd9-9dd2-17fd27833cc0",
+   "ring": [
+    [
+     1517.66,
+     1204.25
+    ],
+    [
+     1511.52,
+     1200.73
+    ],
+    [
+     1510.32,
+     1201.74
+    ],
+    [
+     1505.55,
+     1198.77
+    ],
+    [
+     1513.36,
+     1189.95
+    ],
+    [
+     1521.44,
+     1196.73
+    ]
+   ],
+   "base": 7.53,
+   "top": 32.59,
+   "addr": "Vřídelní 98",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1514.24,
+  "y": 1198.37,
+  "a": -2.4435,
+  "L": 12.8,
+  "W": 11.78
+ },
+ "z": 8.13
+}

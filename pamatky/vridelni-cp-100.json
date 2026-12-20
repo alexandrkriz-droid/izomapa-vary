@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Vřídelní 100",
+ "skupina": "32. várka: Vřídelní (ulice po ulici)",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2249066,
+ "lon": 12.8832973,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0b3aba98"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1524.25,
+  1183.87
+ ],
+ "budovy": [
+  {
+   "oid": "0b3aba98-54b1-48e6-b038-7313111a3baa",
+   "ring": [
+    [
+     1528.82,
+     1182.03
+    ],
+    [
+     1522.74,
+     1188.99
+    ],
+    [
+     1519.42,
+     1185.72
+    ],
+    [
+     1526.09,
+     1179.16
+    ]
+   ],
+   "base": 7.95,
+   "top": 18.02,
+   "addr": "Vřídelní 100",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1524.39,
+  "y": 1184.1,
+  "a": 2.3645,
+  "L": 9.36,
+  "W": 4.66
+ },
+ "z": 8.55
+}

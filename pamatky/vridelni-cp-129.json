@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Vřídelní 129",
+ "skupina": "32. várka: Vřídelní (ulice po ulici)",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2246481,
+ "lon": 12.8838248,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f70ba270"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1561.83,
+  1155.29
+ ],
+ "budovy": [
+  {
+   "oid": "f70ba270-3c51-4db5-badc-c9692ffc48ee",
+   "ring": [
+    [
+     1569.6,
+     1157.71
+    ],
+    [
+     1565.99,
+     1162.35
+    ],
+    [
+     1565.56,
+     1162.25
+    ],
+    [
+     1554.16,
+     1153.93
+    ],
+    [
+     1558.6,
+     1148.36
+    ],
+    [
+     1569.42,
+     1156.64
+    ]
+   ],
+   "base": 10.17,
+   "top": 40.6,
+   "addr": "Vřídelní 129",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1562.1,
+  "y": 1155.53,
+  "a": -2.4884,
+  "L": 14.56,
+  "W": 7.12
+ },
+ "z": 10.77
+}

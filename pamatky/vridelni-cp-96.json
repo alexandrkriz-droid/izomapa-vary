@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Vřídelní 96",
+ "skupina": "32. várka: Vřídelní (ulice po ulici)",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2251597,
+ "lon": 12.8829862,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "68e10181"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1502.09,
+  1211.86
+ ],
+ "budovy": [
+  {
+   "oid": "68e10181-2a41-4dce-9dee-71f8c87a2950",
+   "ring": [
+    [
+     1499.81,
+     1205.47
+    ],
+    [
+     1509.47,
+     1212.78
+    ],
+    [
+     1504.17,
+     1218.32
+    ],
+    [
+     1494.76,
+     1210.94
+    ]
+   ],
+   "base": 7.39,
+   "top": 28.86,
+   "addr": "Vřídelní 96",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1502.12,
+  "y": 1211.86,
+  "a": 0.6651,
+  "L": 12.71,
+  "W": 7.63
+ },
+ "z": 7.99
+}

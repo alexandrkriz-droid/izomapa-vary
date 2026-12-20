@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Vřídelní 92",
+ "skupina": "32. várka: Vřídelní (ulice po ulici)",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.225431,
+ "lon": 12.8826598,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "e61bcbbe"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1478.84,
+  1241.86
+ ],
+ "budovy": [
+  {
+   "oid": "e61bcbbe-7531-4c50-8f88-2722a3dc341d",
+   "ring": [
+    [
+     1477.17,
+     1230.98
+    ],
+    [
+     1491.06,
+     1240.63
+    ],
+    [
+     1481.55,
+     1251.82
+    ],
+    [
+     1480.29,
+     1250.7
+    ],
+    [
+     1478.4,
+     1252.88
+    ],
+    [
+     1466.6,
+     1243.08
+    ]
+   ],
+   "base": 6.67,
+   "top": 32.71,
+   "addr": "Vřídelní 92",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1478.83,
+  "y": 1241.85,
+  "a": -0.8664,
+  "L": 17.71,
+  "W": 17.05
+ },
+ "z": 7.27
+}

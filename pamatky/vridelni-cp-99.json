@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Vřídelní 99",
+ "skupina": "32. várka: Vřídelní (ulice po ulici)",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2249864,
+ "lon": 12.8832191,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9c7113be"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1518.68,
+  1192.7
+ ],
+ "budovy": [
+  {
+   "oid": "9c7113be-4894-4f76-b879-cc30d6ce8a0a",
+   "ring": [
+    [
+     1518.72,
+     1185.02
+    ],
+    [
+     1522.42,
+     1188.71
+    ],
+    [
+     1519.73,
+     1195.44
+    ],
+    [
+     1513.36,
+     1189.95
+    ]
+   ],
+   "base": 7.62,
+   "top": 17.63,
+   "addr": "Vřídelní 99",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1518.91,
+  "y": 1189.96,
+  "a": 0.7113,
+  "L": 8.41,
+  "W": 7.23
+ },
+ "z": 8.22
+}
