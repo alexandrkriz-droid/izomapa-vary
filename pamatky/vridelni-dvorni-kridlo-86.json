@@ -1,0 +1,72 @@
+{
+ "nazev": "dvorní křídlo za č. p. 86 (Vřídelní)",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2257625,
+ "lon": 12.8824298,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ca0143d1"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1462.46,
+  1278.51
+ ],
+ "budovy": [
+  {
+   "oid": "ca0143d1-b396-4a13-8e50-8b9f29709cfc",
+   "ring": [
+    [
+     1468.53,
+     1277.68
+    ],
+    [
+     1462.99,
+     1285.39
+    ],
+    [
+     1459.49,
+     1282.27
+    ],
+    [
+     1457.2,
+     1280.89
+    ],
+    [
+     1456.42,
+     1279.34
+    ],
+    [
+     1461.44,
+     1271.97
+    ]
+   ],
+   "base": 8.11,
+   "top": 22.57,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1462.21,
+  "y": 1278.68,
+  "a": -0.9477,
+  "L": 9.99,
+  "W": 9.09
+ },
+ "z": 8.71
+}

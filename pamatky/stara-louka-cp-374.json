@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Stará Louka 374",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2225,
+ "lon": 12.8820514,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2f0bc4b0"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1435.5,
+  917.76
+ ],
+ "budovy": [
+  {
+   "oid": "2f0bc4b0-8718-4cca-877a-dcb2e6c27809",
+   "ring": [
+    [
+     1425.88,
+     929.45
+    ],
+    [
+     1421.1,
+     921.94
+    ],
+    [
+     1445.71,
+     904.71
+    ],
+    [
+     1450.38,
+     913.58
+    ]
+   ],
+   "base": 7.59,
+   "top": 25.77,
+   "addr": "Stará Louka 374",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1435.8,
+  "y": 917.08,
+  "a": -0.5748,
+  "L": 30.09,
+  "W": 9.98
+ },
+ "z": 8.19
+}

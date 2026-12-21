@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Stará Louka 373",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2223544,
+ "lon": 12.882107,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d91b0037"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1439.46,
+  901.66
+ ],
+ "budovy": [
+  {
+   "oid": "d91b0037-1627-4b9a-86b6-6b0613022ce9",
+   "ring": [
+    [
+     1435.59,
+     911.65
+    ],
+    [
+     1429.3,
+     902.79
+    ],
+    [
+     1440.27,
+     892.46
+    ],
+    [
+     1442.8,
+     892.69
+    ],
+    [
+     1448.6,
+     900.55
+    ],
+    [
+     1448.24,
+     903.02
+    ]
+   ],
+   "base": 6.49,
+   "top": 30.02,
+   "addr": "Stará Louka 373",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1438.87,
+  "y": 901.56,
+  "a": -0.6174,
+  "L": 17.03,
+  "W": 13.22
+ },
+ "z": 7.09
+}

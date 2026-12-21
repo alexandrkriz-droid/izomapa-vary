@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Stará Louka 2051",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2217104,
+ "lon": 12.8806841,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4a098cf5"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1338.1,
+  830.45
+ ],
+ "budovy": [
+  {
+   "oid": "4a098cf5-b1c3-4763-99c6-14c844593043",
+   "ring": [
+    [
+     1337.44,
+     835.03
+    ],
+    [
+     1336.6,
+     835.86
+    ],
+    [
+     1332.39,
+     832.37
+    ],
+    [
+     1339.38,
+     825.42
+    ],
+    [
+     1343.16,
+     829.21
+    ],
+    [
+     1340.62,
+     831.7
+    ],
+    [
+     1343.57,
+     834.68
+    ],
+    [
+     1340.36,
+     837.91
+    ]
+   ],
+   "base": 16.17,
+   "top": 24.24,
+   "addr": "Stará Louka 2051",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1339.25,
+  "y": 832.27,
+  "a": 2.3575,
+  "L": 9.86,
+  "W": 9.55
+ },
+ "z": 16.77
+}

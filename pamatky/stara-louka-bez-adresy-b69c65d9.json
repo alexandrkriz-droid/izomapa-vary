@@ -1,0 +1,88 @@
+{
+ "nazev": "dům bez adresy (Stará Louka)",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2202171,
+ "lon": 12.878827,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b69c65d9"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1205.81,
+  665.33
+ ],
+ "budovy": [
+  {
+   "oid": "b69c65d9-2c29-412a-9c07-a1e0d3dc4a3b",
+   "ring": [
+    [
+     1200.81,
+     670.95
+    ],
+    [
+     1199.6,
+     673.66
+    ],
+    [
+     1197.17,
+     672.46
+    ],
+    [
+     1198.64,
+     669.4
+    ],
+    [
+     1204.59,
+     659.14
+    ],
+    [
+     1208.24,
+     661.95
+    ],
+    [
+     1209.91,
+     664.03
+    ],
+    [
+     1211.32,
+     666.64
+    ],
+    [
+     1206.33,
+     673.57
+    ],
+    [
+     1203.01,
+     671.59
+    ]
+   ],
+   "base": 2.86,
+   "top": 21.14,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1204.91,
+  "y": 668.14,
+  "a": 2.0963,
+  "L": 15.24,
+  "W": 9.58
+ },
+ "z": 3.46
+}

@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Stará Louka 337",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2212101,
+ "lon": 12.8800557,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b2b41543"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1293.34,
+  775.13
+ ],
+ "budovy": [
+  {
+   "oid": "b2b41543-805b-469e-ba12-568a47c2370b",
+   "ring": [
+    [
+     1287.37,
+     781.88
+    ],
+    [
+     1288.24,
+     780.77
+    ],
+    [
+     1284.94,
+     778.35
+    ],
+    [
+     1294.68,
+     766.22
+    ],
+    [
+     1301.44,
+     771.93
+    ],
+    [
+     1292.8,
+     784.06
+    ],
+    [
+     1290.81,
+     782.63
+    ],
+    [
+     1289.99,
+     783.77
+    ]
+   ],
+   "base": 12.0,
+   "top": 27.36,
+   "addr": "Stará Louka 337",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1293.21,
+  "y": 775.8,
+  "a": 2.2473,
+  "L": 16.79,
+  "W": 9.7
+ },
+ "z": 12.6
+}

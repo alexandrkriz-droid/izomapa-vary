@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Stará Louka 346",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2218403,
+ "lon": 12.8812595,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "93a31451"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1379.09,
+  844.82
+ ],
+ "budovy": [
+  {
+   "oid": "93a31451-1575-47c8-89b7-06482559c189",
+   "ring": [
+    [
+     1391.05,
+     847.27
+    ],
+    [
+     1379.67,
+     855.48
+    ],
+    [
+     1367.11,
+     842.36
+    ],
+    [
+     1378.33,
+     833.86
+    ]
+   ],
+   "base": 8.3,
+   "top": 30.88,
+   "addr": "Stará Louka 346",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1379.08,
+  "y": 844.81,
+  "a": -2.3298,
+  "L": 20.04,
+  "W": 13.99
+ },
+ "z": 8.9
+}

@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Stará Louka 334",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2210221,
+ "lon": 12.8797104,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9472d1f7"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1268.74,
+  754.35
+ ],
+ "budovy": [
+  {
+   "oid": "9472d1f7-10b1-4abe-8429-dd859516ecf6",
+   "ring": [
+    [
+     1262.87,
+     759.42
+    ],
+    [
+     1266.16,
+     756.54
+    ],
+    [
+     1261.42,
+     752.57
+    ],
+    [
+     1269.97,
+     743.02
+    ],
+    [
+     1277.66,
+     749.43
+    ],
+    [
+     1272.59,
+     756.13
+    ],
+    [
+     1272.77,
+     756.59
+    ],
+    [
+     1265.91,
+     762.71
+    ]
+   ],
+   "base": 11.05,
+   "top": 24.46,
+   "addr": "Stará Louka 334",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1268.44,
+  "y": 753.08,
+  "a": 2.301,
+  "L": 17.73,
+  "W": 11.14
+ },
+ "z": 11.65
+}

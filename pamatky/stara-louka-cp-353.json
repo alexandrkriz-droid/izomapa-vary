@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Stará Louka 353",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.222355,
+ "lon": 12.8818746,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ee05c403"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1422.91,
+  901.73
+ ],
+ "budovy": [
+  {
+   "oid": "ee05c403-4e66-428b-aeae-580cb97eba66",
+   "ring": [
+    [
+     1425.26,
+     906.88
+    ],
+    [
+     1421.35,
+     911.36
+    ],
+    [
+     1412.93,
+     907.45
+    ],
+    [
+     1426.15,
+     893.18
+    ],
+    [
+     1431.53,
+     897.96
+    ],
+    [
+     1423.64,
+     905.5
+    ]
+   ],
+   "base": 9.01,
+   "top": 20.61,
+   "addr": "Stará Louka 353",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1422.71,
+  "y": 903.13,
+  "a": 2.2972,
+  "L": 19.45,
+  "W": 8.89
+ },
+ "z": 9.61
+}

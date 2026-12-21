@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Stará Louka 332",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2208763,
+ "lon": 12.8795185,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "204b4d3e"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1255.07,
+  738.23
+ ],
+ "budovy": [
+  {
+   "oid": "204b4d3e-0eeb-436a-ad77-b960ab35aeb3",
+   "ring": [
+    [
+     1262.76,
+     736.73
+    ],
+    [
+     1254.26,
+     746.09
+    ],
+    [
+     1247.39,
+     739.73
+    ],
+    [
+     1255.84,
+     730.34
+    ]
+   ],
+   "base": 9.68,
+   "top": 31.45,
+   "addr": "Stará Louka 332",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1255.05,
+  "y": 738.21,
+  "a": -0.8335,
+  "L": 12.72,
+  "W": 9.42
+ },
+ "z": 10.28
+}

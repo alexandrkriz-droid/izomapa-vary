@@ -1,0 +1,76 @@
+{
+ "nazev": "dům Stará Louka 324",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2201844,
+ "lon": 12.8787213,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "bf25523a"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1198.28,
+  661.72
+ ],
+ "budovy": [
+  {
+   "oid": "bf25523a-c91c-40b0-98b7-688a41cdbc37",
+   "ring": [
+    [
+     1191.69,
+     666.27
+    ],
+    [
+     1192.38,
+     664.66
+    ],
+    [
+     1191.59,
+     664.24
+    ],
+    [
+     1195.34,
+     659.2
+    ],
+    [
+     1197.3,
+     655.77
+    ],
+    [
+     1204.59,
+     659.14
+    ],
+    [
+     1198.64,
+     669.4
+    ]
+   ],
+   "base": 3.8,
+   "top": 22.17,
+   "addr": "Stará Louka 324",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1197.66,
+  "y": 662.43,
+  "a": -1.0453,
+  "L": 12.64,
+  "W": 8.69
+ },
+ "z": 4.4
+}

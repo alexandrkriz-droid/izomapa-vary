@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Stará Louka 331",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.220827,
+ "lon": 12.8794071,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8f7e6a6f"
+ ],
+ "ulice": "Stará Louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1247.13,
+  732.77
+ ],
+ "budovy": [
+  {
+   "oid": "8f7e6a6f-fe30-48f1-b6f5-04182c87a9ce",
+   "ring": [
+    [
+     1239.98,
+     741.02
+    ],
+    [
+     1242.04,
+     738.7
+    ],
+    [
+     1238.36,
+     735.2
+    ],
+    [
+     1248.86,
+     723.99
+    ],
+    [
+     1255.84,
+     730.34
+    ],
+    [
+     1245.64,
+     741.58
+    ],
+    [
+     1246.14,
+     742.02
+    ],
+    [
+     1243.77,
+     744.59
+    ]
+   ],
+   "base": 9.68,
+   "top": 24.63,
+   "addr": "Stará Louka 331",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1246.29,
+  "y": 734.23,
+  "a": -0.8259,
+  "L": 18.66,
+  "W": 10.34
+ },
+ "z": 10.28
+}

@@ -1,0 +1,72 @@
+{
+ "nazev": "dům za č. p. 588 (Vřídelní, bez adresy)",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2263191,
+ "lon": 12.881679,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2b78e4ac"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1408.97,
+  1340.06
+ ],
+ "budovy": [
+  {
+   "oid": "2b78e4ac-4410-449c-8b89-682bda5e0080",
+   "ring": [
+    [
+     1416.41,
+     1349.11
+    ],
+    [
+     1397.57,
+     1337.32
+    ],
+    [
+     1400.83,
+     1331.32
+    ],
+    [
+     1416.16,
+     1339.76
+    ],
+    [
+     1415.83,
+     1340.36
+    ],
+    [
+     1420.32,
+     1343.15
+    ]
+   ],
+   "base": 3.09,
+   "top": 20.82,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1408.94,
+  "y": 1339.84,
+  "a": 0.5592,
+  "L": 22.8,
+  "W": 7.79
+ },
+ "z": 3.69
+}

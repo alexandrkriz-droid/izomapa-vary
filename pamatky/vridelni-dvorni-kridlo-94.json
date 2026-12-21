@@ -1,0 +1,64 @@
+{
+ "nazev": "dvorní křídlo za č. p. 94 (Vřídelní)",
+ "skupina": "33. várka: zbytek Vřídelní a Stará louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2253821,
+ "lon": 12.8829621,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "cd69aaec"
+ ],
+ "ulice": "Vřídelní",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1500.38,
+  1236.45
+ ],
+ "budovy": [
+  {
+   "oid": "cd69aaec-d31d-47ca-9581-3ef47c4d27f9",
+   "ring": [
+    [
+     1499.9,
+     1230.29
+    ],
+    [
+     1505.45,
+     1231.46
+    ],
+    [
+     1500.2,
+     1243.9
+    ],
+    [
+     1495.39,
+     1241.43
+    ]
+   ],
+   "base": 10.4,
+   "top": 24.75,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1500.26,
+  "y": 1236.6,
+  "a": -1.1714,
+  "L": 13.5,
+  "W": 5.57
+ },
+ "z": 11.0
+}
