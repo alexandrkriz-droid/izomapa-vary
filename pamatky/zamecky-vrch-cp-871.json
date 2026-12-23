@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Zámecký vrch 871",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2246977,
+ "lon": 12.8808424,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "cac59373"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1349.38,
+  1160.77
+ ],
+ "budovy": [
+  {
+   "oid": "cac59373-5d12-42c9-ab54-35d67201608b",
+   "ring": [
+    [
+     1352.57,
+     1149.76
+    ],
+    [
+     1355.21,
+     1156.69
+    ],
+    [
+     1354.19,
+     1157.44
+    ],
+    [
+     1357.54,
+     1164.1
+    ],
+    [
+     1346.18,
+     1167.67
+    ],
+    [
+     1340.0,
+     1154.71
+    ]
+   ],
+   "base": 20.82,
+   "top": 46.53,
+   "addr": "Zámecký vrch 871",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1349.06,
+  "y": 1159.29,
+  "a": 1.1957,
+  "L": 15.16,
+  "W": 13.51
+ },
+ "z": 21.42
+}

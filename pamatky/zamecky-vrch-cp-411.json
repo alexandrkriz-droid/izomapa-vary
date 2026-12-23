@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zámecký vrch 411",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2242388,
+ "lon": 12.8818855,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c45c91d8"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1423.68,
+  1110.03
+ ],
+ "budovy": [
+  {
+   "oid": "c45c91d8-3170-4016-ac8a-c80e3e06fc8c",
+   "ring": [
+    [
+     1433.89,
+     1114.09
+    ],
+    [
+     1428.44,
+     1122.16
+    ],
+    [
+     1418.5,
+     1115.84
+    ],
+    [
+     1420.96,
+     1105.98
+    ]
+   ],
+   "base": 12.93,
+   "top": 38.85,
+   "addr": "Zámecký vrch 411",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1424.84,
+  "y": 1114.16,
+  "a": -2.5814,
+  "L": 15.26,
+  "W": 9.73
+ },
+ "z": 13.53
+}

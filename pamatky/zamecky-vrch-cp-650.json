@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Zámecký vrch 650",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2241891,
+ "lon": 12.8825004,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2aac3ad1"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1467.49,
+  1104.53
+ ],
+ "budovy": [
+  {
+   "oid": "2aac3ad1-0caf-46a5-ac58-e559ff65743b",
+   "ring": [
+    [
+     1472.74,
+     1111.31
+    ],
+    [
+     1466.47,
+     1115.28
+    ],
+    [
+     1459.64,
+     1108.42
+    ],
+    [
+     1467.6,
+     1100.66
+    ],
+    [
+     1475.98,
+     1109.33
+    ],
+    [
+     1472.9,
+     1111.57
+    ]
+   ],
+   "base": 5.89,
+   "top": 27.39,
+   "addr": "Zámecký vrch 650",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1467.83,
+  "y": 1108.86,
+  "a": 0.7981,
+  "L": 12.06,
+  "W": 11.12
+ },
+ "z": 6.49
+}

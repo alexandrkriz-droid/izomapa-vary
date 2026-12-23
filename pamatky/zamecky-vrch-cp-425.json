@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Zámecký vrch 425",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2243903,
+ "lon": 12.8823322,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5769fd16"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1455.5,
+  1126.78
+ ],
+ "budovy": [
+  {
+   "oid": "5769fd16-2e40-4e33-957e-e785e6578d99",
+   "ring": [
+    [
+     1464.7,
+     1124.36
+    ],
+    [
+     1459.61,
+     1135.16
+    ],
+    [
+     1446.58,
+     1128.62
+    ],
+    [
+     1450.87,
+     1119.58
+    ],
+    [
+     1461.55,
+     1124.95
+    ],
+    [
+     1462.34,
+     1123.25
+    ]
+   ],
+   "base": 6.22,
+   "top": 26.34,
+   "addr": "Zámecký vrch 425",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1455.56,
+  "y": 1126.65,
+  "a": -2.7012,
+  "L": 14.57,
+  "W": 11.94
+ },
+ "z": 6.82
+}

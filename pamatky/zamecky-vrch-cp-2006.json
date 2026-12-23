@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zámecký vrch 2006",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2242553,
+ "lon": 12.8823952,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "3a2d2692"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1459.99,
+  1111.85
+ ],
+ "budovy": [
+  {
+   "oid": "3a2d2692-bea9-450f-a391-91dd5ae13ed8",
+   "ring": [
+    [
+     1466.47,
+     1115.28
+    ],
+    [
+     1461.88,
+     1119.68
+    ],
+    [
+     1453.93,
+     1115.66
+    ],
+    [
+     1459.64,
+     1108.42
+    ]
+   ],
+   "base": 6.77,
+   "top": 15.59,
+   "addr": "Zámecký vrch 2006",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1459.81,
+  "y": 1115.08,
+  "a": -2.354,
+  "L": 9.68,
+  "W": 9.15
+ },
+ "z": 7.37
+}

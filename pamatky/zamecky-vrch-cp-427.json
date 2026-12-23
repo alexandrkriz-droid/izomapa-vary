@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zámecký vrch 427",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2241734,
+ "lon": 12.8826118,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8eefbeeb"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1475.42,
+  1102.8
+ ],
+ "budovy": [
+  {
+   "oid": "8eefbeeb-345e-4584-b3bc-d27ed9b2e2ea",
+   "ring": [
+    [
+     1475.98,
+     1109.33
+    ],
+    [
+     1467.6,
+     1100.66
+    ],
+    [
+     1474.27,
+     1095.48
+    ],
+    [
+     1483.19,
+     1104.94
+    ]
+   ],
+   "base": 5.28,
+   "top": 32.31,
+   "addr": "Zámecký vrch 427",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1475.39,
+  "y": 1102.8,
+  "a": -2.3268,
+  "L": 13.81,
+  "W": 8.41
+ },
+ "z": 5.88
+}

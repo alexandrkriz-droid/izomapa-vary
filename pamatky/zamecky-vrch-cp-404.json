@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Zámecký vrch 404",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2239433,
+ "lon": 12.8818473,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "96226923"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1420.96,
+  1077.36
+ ],
+ "budovy": [
+  {
+   "oid": "96226923-5452-4513-890f-d00ef9d1d3ac",
+   "ring": [
+    [
+     1415.66,
+     1082.85
+    ],
+    [
+     1414.45,
+     1079.8
+    ],
+    [
+     1418.77,
+     1069.02
+    ],
+    [
+     1427.74,
+     1074.91
+    ],
+    [
+     1422.02,
+     1086.12
+    ]
+   ],
+   "base": 19.1,
+   "top": 34.49,
+   "addr": "Zámecký vrch 404",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1420.39,
+  "y": 1077.57,
+  "a": -1.099,
+  "L": 13.75,
+  "W": 10.67
+ },
+ "z": 19.7
+}

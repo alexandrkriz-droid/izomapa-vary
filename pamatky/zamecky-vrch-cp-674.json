@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zámecký vrch 674",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2246988,
+ "lon": 12.8809796,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "224788c2"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1359.15,
+  1160.89
+ ],
+ "budovy": [
+  {
+   "oid": "224788c2-2985-4f82-8738-6ef84bf52a75",
+   "ring": [
+    [
+     1367.2,
+     1157.68
+    ],
+    [
+     1357.54,
+     1164.1
+    ],
+    [
+     1354.19,
+     1157.44
+    ],
+    [
+     1363.07,
+     1151.44
+    ]
+   ],
+   "base": 20.08,
+   "top": 42.61,
+   "addr": "Zámecký vrch 674",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1360.31,
+  "y": 1157.77,
+  "a": -0.5866,
+  "L": 11.61,
+  "W": 7.48
+ },
+ "z": 20.68
+}

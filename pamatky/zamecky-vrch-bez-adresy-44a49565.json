@@ -1,0 +1,68 @@
+{
+ "nazev": "dům bez adresy (Zámecký vrch)",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.224365,
+ "lon": 12.8816339,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "44a49565"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1405.76,
+  1123.98
+ ],
+ "budovy": [
+  {
+   "oid": "44a49565-53dc-432d-bfb4-1913247560ec",
+   "ring": [
+    [
+     1410.11,
+     1128.87
+    ],
+    [
+     1404.21,
+     1126.14
+    ],
+    [
+     1400.04,
+     1124.97
+    ],
+    [
+     1400.9,
+     1120.76
+    ],
+    [
+     1411.52,
+     1123.01
+    ]
+   ],
+   "base": 15.85,
+   "top": 25.97,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1405.59,
+  "y": 1124.83,
+  "a": -2.9328,
+  "L": 10.86,
+  "W": 6.02
+ },
+ "z": 16.45
+}

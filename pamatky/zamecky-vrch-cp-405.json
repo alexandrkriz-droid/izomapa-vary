@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zámecký vrch 405",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.223917,
+ "lon": 12.8816316,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8cc6e198"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1405.6,
+  1074.45
+ ],
+ "budovy": [
+  {
+   "oid": "8cc6e198-8cec-493c-9fe0-2bf1d914e1e0",
+   "ring": [
+    [
+     1412.73,
+     1073.12
+    ],
+    [
+     1409.26,
+     1080.79
+    ],
+    [
+     1398.49,
+     1075.77
+    ],
+    [
+     1401.86,
+     1067.92
+    ]
+   ],
+   "base": 23.3,
+   "top": 31.16,
+   "addr": "Zámecký vrch 405",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1405.56,
+  "y": 1074.35,
+  "a": 0.4362,
+  "L": 12.14,
+  "W": 8.54
+ },
+ "z": 23.9
+}

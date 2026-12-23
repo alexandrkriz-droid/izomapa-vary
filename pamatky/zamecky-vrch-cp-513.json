@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zámecký vrch 513",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2250144,
+ "lon": 12.8807176,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f460ef57"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1340.49,
+  1195.79
+ ],
+ "budovy": [
+  {
+   "oid": "f460ef57-1e57-4015-bce4-f43b1656777b",
+   "ring": [
+    [
+     1339.76,
+     1188.14
+    ],
+    [
+     1348.36,
+     1196.11
+    ],
+    [
+     1341.32,
+     1203.49
+    ],
+    [
+     1332.61,
+     1195.47
+    ]
+   ],
+   "base": 17.56,
+   "top": 32.13,
+   "addr": "Zámecký vrch 513",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1340.48,
+  "y": 1195.79,
+  "a": -2.3942,
+  "L": 11.99,
+  "W": 10.24
+ },
+ "z": 18.16
+}

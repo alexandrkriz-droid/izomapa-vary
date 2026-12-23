@@ -1,0 +1,90 @@
+{
+ "nazev": "dům Zámecký vrch 422",
+ "skupina": "36. várka: Zámecký vrch",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2247349,
+ "lon": 12.8815515,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f323b0aa",
+  "e00bb041"
+ ],
+ "ulice": "Zámecký vrch",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1399.89,
+  1164.89
+ ],
+ "budovy": [
+  {
+   "oid": "f323b0aa-1660-4290-8226-6313a104ba3a",
+   "ring": [
+    [
+     1410.82,
+     1163.23
+    ],
+    [
+     1396.49,
+     1175.67
+    ],
+    [
+     1388.61,
+     1166.54
+    ],
+    [
+     1403.89,
+     1155.37
+    ]
+   ],
+   "base": 10.91,
+   "top": 32.57,
+   "addr": "Zámecký vrch 422",
+   "name": null
+  },
+  {
+   "oid": "e00bb041-dc4e-4fcd-9cd5-21cf23f81184",
+   "ring": [
+    [
+     1395.89,
+     1175.01
+    ],
+    [
+     1390.84,
+     1179.46
+    ],
+    [
+     1384.3,
+     1171.91
+    ],
+    [
+     1389.68,
+     1167.87
+    ]
+   ],
+   "base": 12.23,
+   "top": 17.13,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1397.15,
+  "y": 1167.11,
+  "a": -0.7149,
+  "L": 25.73,
+  "W": 12.06
+ },
+ "z": 11.51
+}
