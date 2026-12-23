@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Divadelní náměstí 253",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2211991,
+ "lon": 12.8827118,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8007f70e"
+ ],
+ "ulice": "Divadelní náměstí",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1482.55,
+  773.92
+ ],
+ "budovy": [
+  {
+   "oid": "8007f70e-4a0a-4409-862f-4ec220e9d9db",
+   "ring": [
+    [
+     1481.75,
+     761.91
+    ],
+    [
+     1499.15,
+     781.44
+    ],
+    [
+     1488.04,
+     791.4
+    ],
+    [
+     1466.02,
+     766.39
+    ],
+    [
+     1490.21,
+     748.41
+    ],
+    [
+     1493.15,
+     752.36
+    ]
+   ],
+   "base": 3.88,
+   "top": 17.81,
+   "addr": "Divadelní náměstí 253",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1488.3,
+  "y": 768.97,
+  "a": 0.8489,
+  "L": 33.32,
+  "W": 30.04
+ },
+ "z": 4.48
+}

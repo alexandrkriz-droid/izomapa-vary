@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Tržiště 2073",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2237593,
+ "lon": 12.8834426,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d30cb4ac"
+ ],
+ "ulice": "Tržiště",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1534.6,
+  1057.01
+ ],
+ "budovy": [
+  {
+   "oid": "d30cb4ac-f13f-4337-b158-cf4dedb85149",
+   "ring": [
+    [
+     1533.01,
+     1052.47
+    ],
+    [
+     1537.92,
+     1053.41
+    ],
+    [
+     1536.0,
+     1061.97
+    ],
+    [
+     1531.38,
+     1060.61
+    ]
+   ],
+   "base": 1.95,
+   "top": 7.99,
+   "addr": "Tržiště 2073",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1534.52,
+  "y": 1057.14,
+  "a": -1.3501,
+  "L": 8.77,
+  "W": 5.0
+ },
+ "z": 2.55
+}

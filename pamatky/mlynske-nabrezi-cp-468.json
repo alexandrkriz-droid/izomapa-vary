@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Mlýnské nábřeží 468",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2258162,
+ "lon": 12.8808871,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "1e7f4281"
+ ],
+ "ulice": "Mlýnské nábřeží",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1352.56,
+  1284.45
+ ],
+ "budovy": [
+  {
+   "oid": "1e7f4281-0e36-4f0f-a5f6-16514cb1e05e",
+   "ring": [
+    [
+     1355.71,
+     1290.86
+    ],
+    [
+     1347.7,
+     1289.7
+    ],
+    [
+     1349.42,
+     1278.04
+    ],
+    [
+     1357.42,
+     1279.19
+    ]
+   ],
+   "base": 6.02,
+   "top": 20.45,
+   "addr": "Mlýnské nábřeží 468",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1352.56,
+  "y": 1284.45,
+  "a": -1.4253,
+  "L": 11.81,
+  "W": 8.09
+ },
+ "z": 6.62
+}

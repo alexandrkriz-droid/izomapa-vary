@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Tržiště 382",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2231546,
+ "lon": 12.8824918,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "969b7046"
+ ],
+ "ulice": "Tržiště",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1466.87,
+  990.15
+ ],
+ "budovy": [
+  {
+   "oid": "969b7046-408a-45ed-935f-e7babe5fba06",
+   "ring": [
+    [
+     1460.1,
+     984.76
+    ],
+    [
+     1474.47,
+     985.2
+    ],
+    [
+     1473.86,
+     995.54
+    ],
+    [
+     1459.08,
+     995.1
+    ]
+   ],
+   "base": 9.55,
+   "top": 27.95,
+   "addr": "Tržiště 382",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1466.78,
+  "y": 990.15,
+  "a": -3.111,
+  "L": 15.08,
+  "W": 10.37
+ },
+ "z": 10.15
+}

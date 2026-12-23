@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Tržiště 26",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2237484,
+ "lon": 12.8838033,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "426051a0"
+ ],
+ "ulice": "Tržiště",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1560.3,
+  1055.8
+ ],
+ "budovy": [
+  {
+   "oid": "426051a0-8240-4831-bfbc-d7e9813ef675",
+   "ring": [
+    [
+     1568.52,
+     1068.87
+    ],
+    [
+     1550.46,
+     1063.47
+    ],
+    [
+     1552.49,
+     1049.98
+    ],
+    [
+     1567.71,
+     1048.66
+    ],
+    [
+     1570.02,
+     1061.64
+    ]
+   ],
+   "base": 2.54,
+   "top": 30.75,
+   "addr": "Tržiště 26",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1560.97,
+  "y": 1057.69,
+  "a": 1.7202,
+  "L": 19.86,
+  "W": 19.07
+ },
+ "z": 3.14
+}

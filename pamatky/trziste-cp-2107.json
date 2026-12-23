@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Tržiště 2107",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2229917,
+ "lon": 12.8830873,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f67d66eb"
+ ],
+ "ulice": "Tržiště",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1509.29,
+  972.13
+ ],
+ "budovy": [
+  {
+   "oid": "f67d66eb-566c-4c57-8c17-81d30632a2ba",
+   "ring": [
+    [
+     1506.25,
+     976.15
+    ],
+    [
+     1504.54,
+     974.09
+    ],
+    [
+     1514.48,
+     965.63
+    ],
+    [
+     1516.53,
+     968.2
+    ],
+    [
+     1514.21,
+     969.9
+    ],
+    [
+     1514.44,
+     970.18
+    ]
+   ],
+   "base": 2.52,
+   "top": 6.64,
+   "addr": "Tržiště 2107",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1510.61,
+  "y": 971.18,
+  "a": 2.4365,
+  "L": 13.09,
+  "W": 3.44
+ },
+ "z": 3.12
+}

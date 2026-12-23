@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Tržiště 30",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2233692,
+ "lon": 12.8835959,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "35e9b5cb"
+ ],
+ "ulice": "Tržiště",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1545.53,
+  1013.88
+ ],
+ "budovy": [
+  {
+   "oid": "35e9b5cb-8453-4e3a-8947-ee109fe14289",
+   "ring": [
+    [
+     1544.74,
+     1023.35
+    ],
+    [
+     1534.88,
+     1011.1
+    ],
+    [
+     1535.22,
+     1008.73
+    ],
+    [
+     1545.1,
+     1001.75
+    ],
+    [
+     1555.95,
+     1016.66
+    ]
+   ],
+   "base": 1.15,
+   "top": 30.26,
+   "addr": "Tržiště 30",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1544.91,
+  "y": 1013.19,
+  "a": -2.1999,
+  "L": 18.61,
+  "W": 13.77
+ },
+ "z": 1.75
+}

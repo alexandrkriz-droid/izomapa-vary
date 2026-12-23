@@ -1,0 +1,72 @@
+{
+ "nazev": "dům bez adresy (Divadelní náměstí)",
+ "skupina": "34. várka: Mlýnské nábřeží, Tržiště, Divadelní náměstí",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2212276,
+ "lon": 12.8829499,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "47d3f6f6"
+ ],
+ "ulice": "Divadelní náměstí",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1499.51,
+  777.07
+ ],
+ "budovy": [
+  {
+   "oid": "47d3f6f6-eefb-4d45-b112-a6d1184c81ca",
+   "ring": [
+    [
+     1501.29,
+     764.73
+    ],
+    [
+     1508.63,
+     772.69
+    ],
+    [
+     1499.15,
+     781.44
+    ],
+    [
+     1491.08,
+     772.67
+    ],
+    [
+     1497.66,
+     765.61
+    ],
+    [
+     1498.66,
+     766.94
+    ]
+   ],
+   "base": 7.7,
+   "top": 17.99,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1499.61,
+  "y": 772.42,
+  "a": 2.3967,
+  "L": 12.9,
+  "W": 12.65
+ },
+ "z": 8.3
+}
