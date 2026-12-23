@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 2069",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2240841,
+ "lon": 12.8832263,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0984d526"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1519.2,
+  1092.92
+ ],
+ "budovy": [
+  {
+   "oid": "0984d526-30f9-4ffc-bcc5-df97c66faddb",
+   "ring": [
+    [
+     1522.42,
+     1093.13
+    ],
+    [
+     1521.12,
+     1095.53
+    ],
+    [
+     1515.99,
+     1092.73
+    ],
+    [
+     1517.02,
+     1090.33
+    ]
+   ],
+   "base": 2.72,
+   "top": 7.7,
+   "addr": "Lázeňská 2069",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1519.1,
+  "y": 1092.88,
+  "a": -2.6452,
+  "L": 6.08,
+  "W": 2.73
+ },
+ "z": 3.32
+}

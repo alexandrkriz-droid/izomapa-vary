@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Lázeňská 18",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2246923,
+ "lon": 12.882473,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "fde6609b"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1465.53,
+  1160.18
+ ],
+ "budovy": [
+  {
+   "oid": "fde6609b-5fa3-4531-b275-763a08351715",
+   "ring": [
+    [
+     1463.49,
+     1154.41
+    ],
+    [
+     1471.89,
+     1158.63
+    ],
+    [
+     1466.76,
+     1166.47
+    ],
+    [
+     1459.56,
+     1161.73
+    ],
+    [
+     1461.06,
+     1158.06
+    ]
+   ],
+   "base": 4.57,
+   "top": 14.86,
+   "addr": "Lázeňská 18",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1465.4,
+  "y": 1159.98,
+  "a": -2.5622,
+  "L": 9.37,
+  "W": 9.37
+ },
+ "z": 5.17
+}

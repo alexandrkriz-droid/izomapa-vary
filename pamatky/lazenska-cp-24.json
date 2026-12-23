@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 24",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2240265,
+ "lon": 12.883684,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "1a26d39a"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1551.8,
+  1086.56
+ ],
+ "budovy": [
+  {
+   "oid": "1a26d39a-e96a-4fe0-8d07-9e80da6a6f77",
+   "ring": [
+    [
+     1556.3,
+     1100.24
+    ],
+    [
+     1538.05,
+     1091.21
+    ],
+    [
+     1547.1,
+     1072.42
+    ],
+    [
+     1565.7,
+     1081.89
+    ]
+   ],
+   "base": 2.89,
+   "top": 22.62,
+   "addr": "Lázeňská 24",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1551.67,
+  "y": 1086.45,
+  "a": -2.6707,
+  "L": 20.87,
+  "W": 20.85
+ },
+ "z": 3.49
+}

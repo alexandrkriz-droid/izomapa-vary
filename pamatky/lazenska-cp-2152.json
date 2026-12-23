@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 2152",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2239597,
+ "lon": 12.8833212,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4e882664"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1525.96,
+  1079.17
+ ],
+ "budovy": [
+  {
+   "oid": "4e882664-943a-46d1-8654-d07bfcdbec20",
+   "ring": [
+    [
+     1524.36,
+     1075.56
+    ],
+    [
+     1529.75,
+     1078.31
+    ],
+    [
+     1527.65,
+     1082.65
+    ],
+    [
+     1522.15,
+     1080.03
+    ]
+   ],
+   "base": 2.37,
+   "top": 7.95,
+   "addr": "Lázeňská 2152",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1525.99,
+  "y": 1079.14,
+  "a": 0.4592,
+  "L": 6.09,
+  "W": 4.99
+ },
+ "z": 2.97
+}

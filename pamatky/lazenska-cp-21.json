@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 21",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2245101,
+ "lon": 12.8831196,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4ca0f958"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1511.6,
+  1140.03
+ ],
+ "budovy": [
+  {
+   "oid": "4ca0f958-ea24-48b1-8a61-e5e0b8cf9bf4",
+   "ring": [
+    [
+     1525.86,
+     1138.57
+    ],
+    [
+     1509.55,
+     1152.03
+    ],
+    [
+     1497.7,
+     1141.48
+    ],
+    [
+     1513.24,
+     1125.18
+    ]
+   ],
+   "base": 3.48,
+   "top": 24.63,
+   "addr": "Lázeňská 21",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1511.37,
+  "y": 1139.59,
+  "a": 2.3858,
+  "L": 22.49,
+  "W": 18.4
+ },
+ "z": 4.08
+}

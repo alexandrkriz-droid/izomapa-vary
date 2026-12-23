@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 2068",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2241132,
+ "lon": 12.8831988,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4af75e1a"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1517.24,
+  1096.14
+ ],
+ "budovy": [
+  {
+   "oid": "4af75e1a-4a51-4cdd-b198-8ee4b2c7d902",
+   "ring": [
+    [
+     1515.3,
+     1092.34
+    ],
+    [
+     1521.12,
+     1095.53
+    ],
+    [
+     1518.96,
+     1099.74
+    ],
+    [
+     1513.4,
+     1096.75
+    ]
+   ],
+   "base": 2.77,
+   "top": 7.73,
+   "addr": "Lázeňská 2068",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1517.13,
+  "y": 1096.04,
+  "a": 0.4934,
+  "L": 6.73,
+  "W": 4.78
+ },
+ "z": 3.37
+}

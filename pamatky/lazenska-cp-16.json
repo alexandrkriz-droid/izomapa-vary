@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Lázeňská 16",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.224413,
+ "lon": 12.8827477,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "20ef5cb3"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1485.1,
+  1129.29
+ ],
+ "budovy": [
+  {
+   "oid": "20ef5cb3-02ea-402a-9753-15507fdaa46a",
+   "ring": [
+    [
+     1496.69,
+     1122.71
+    ],
+    [
+     1485.01,
+     1138.12
+    ],
+    [
+     1476.94,
+     1132.75
+    ],
+    [
+     1480.07,
+     1125.83
+    ],
+    [
+     1487.33,
+     1115.79
+    ]
+   ],
+   "base": 3.92,
+   "top": 14.47,
+   "addr": "Lázeňská 16",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1486.12,
+  "y": 1127.22,
+  "a": 2.2074,
+  "L": 19.81,
+  "W": 11.64
+ },
+ "z": 4.52
+}

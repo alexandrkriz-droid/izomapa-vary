@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Lázeňská 693",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2241893,
+ "lon": 12.8835491,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "e1c67673"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1542.19,
+  1104.56
+ ],
+ "budovy": [
+  {
+   "oid": "e1c67673-dd88-45b9-b71d-bba4c895e2f5",
+   "ring": [
+    [
+     1553.99,
+     1103.87
+    ],
+    [
+     1546.12,
+     1114.29
+    ],
+    [
+     1530.54,
+     1105.24
+    ],
+    [
+     1535.34,
+     1096.44
+    ],
+    [
+     1537.39,
+     1095.74
+    ]
+   ],
+   "base": 2.92,
+   "top": 27.22,
+   "addr": "Lázeňská 693",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1542.15,
+  "y": 1104.77,
+  "a": 0.4993,
+  "L": 19.93,
+  "W": 12.92
+ },
+ "z": 3.52
+}

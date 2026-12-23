@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 23",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2242655,
+ "lon": 12.8834594,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8894325f"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1535.8,
+  1112.98
+ ],
+ "budovy": [
+  {
+   "oid": "8894325f-0645-42d3-97ce-218c2c81a042",
+   "ring": [
+    [
+     1546.12,
+     1114.29
+    ],
+    [
+     1540.18,
+     1122.13
+    ],
+    [
+     1525.96,
+     1111.67
+    ],
+    [
+     1530.54,
+     1105.24
+    ]
+   ],
+   "base": 2.95,
+   "top": 25.37,
+   "addr": "Lázeňská 23",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1535.99,
+  "y": 1112.94,
+  "a": 0.6342,
+  "L": 17.91,
+  "W": 9.84
+ },
+ "z": 3.55
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 2070",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2240589,
+ "lon": 12.8832447,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c2db92c7"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1520.51,
+  1090.14
+ ],
+ "budovy": [
+  {
+   "oid": "c2db92c7-099e-4d36-9d11-764ccdb0ebfa",
+   "ring": [
+    [
+     1522.42,
+     1093.13
+    ],
+    [
+     1517.02,
+     1090.33
+    ],
+    [
+     1518.7,
+     1086.96
+    ],
+    [
+     1524.0,
+     1089.95
+    ]
+   ],
+   "base": 2.64,
+   "top": 7.54,
+   "addr": "Lázeňská 2070",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1520.56,
+  "y": 1090.04,
+  "a": 0.4784,
+  "L": 6.14,
+  "W": 3.77
+ },
+ "z": 3.24
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Lázeňská 510",
+ "skupina": "35. várka: Lázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2244856,
+ "lon": 12.8826517,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0836370f"
+ ],
+ "ulice": "Lázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1478.26,
+  1137.32
+ ],
+ "budovy": [
+  {
+   "oid": "0836370f-bee2-4291-82b8-d9006841865e",
+   "ring": [
+    [
+     1485.01,
+     1138.12
+    ],
+    [
+     1481.44,
+     1142.83
+    ],
+    [
+     1471.46,
+     1136.51
+    ],
+    [
+     1474.67,
+     1131.25
+    ]
+   ],
+   "base": 4.36,
+   "top": 13.83,
+   "addr": "Lázeňská 510",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1478.14,
+  "y": 1137.25,
+  "a": -2.5552,
+  "L": 12.41,
+  "W": 6.16
+ },
+ "z": 4.96
+}
