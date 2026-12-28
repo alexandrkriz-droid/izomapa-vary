@@ -1,0 +1,68 @@
+{
+ "nazev": "dům I. P. Pavlova 78",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2263425,
+ "lon": 12.8815116,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9cf5fe3f"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1397.05,
+  1342.64
+ ],
+ "budovy": [
+  {
+   "oid": "9cf5fe3f-7312-413d-8dbe-ec44a2a5bec4",
+   "ring": [
+    [
+     1397.57,
+     1337.32
+    ],
+    [
+     1416.41,
+     1349.11
+    ],
+    [
+     1410.05,
+     1360.96
+    ],
+    [
+     1385.4,
+     1347.97
+    ],
+    [
+     1392.05,
+     1334.45
+    ]
+   ],
+   "base": 2.37,
+   "top": 21.88,
+   "addr": "I. P. Pavlova 78",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1401.1,
+  "y": 1347.71,
+  "a": 0.485,
+  "L": 28.39,
+  "W": 15.1
+ },
+ "z": 2.97
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům I. P. Pavlova 473",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.230344,
+ "lon": 12.8745163,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4518df03"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  898.73,
+  1785.11
+ ],
+ "budovy": [
+  {
+   "oid": "4518df03-7b48-45f9-ac11-ffc6786f7fa7",
+   "ring": [
+    [
+     903.64,
+     1767.41
+    ],
+    [
+     913.04,
+     1773.66
+    ],
+    [
+     893.85,
+     1802.78
+    ],
+    [
+     884.41,
+     1796.55
+    ]
+   ],
+   "base": -6.4,
+   "top": 20.15,
+   "addr": "I. P. Pavlova 473",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 898.75,
+  "y": 1785.1,
+  "a": 2.1541,
+  "L": 34.91,
+  "W": 11.31
+ },
+ "z": -5.8
+}

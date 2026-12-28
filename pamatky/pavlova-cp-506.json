@@ -1,0 +1,64 @@
+{
+ "nazev": "dům I. P. Pavlova 506",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2277154,
+ "lon": 12.8802601,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "362a81f2"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1307.9,
+  1494.45
+ ],
+ "budovy": [
+  {
+   "oid": "362a81f2-e624-476e-901c-3aa223a0ad16",
+   "ring": [
+    [
+     1304.15,
+     1486.25
+    ],
+    [
+     1315.99,
+     1491.32
+    ],
+    [
+     1311.69,
+     1502.59
+    ],
+    [
+     1299.8,
+     1497.58
+    ]
+   ],
+   "base": -2.04,
+   "top": 21.19,
+   "addr": "I. P. Pavlova 506",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1307.92,
+  "y": 1494.42,
+  "a": 0.3988,
+  "L": 13.29,
+  "W": 12.13
+ },
+ "z": -1.44
+}

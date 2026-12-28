@@ -1,0 +1,72 @@
+{
+ "nazev": "dům I. P. Pavlova 441",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2305998,
+ "lon": 12.8742552,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ea2b0e92"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  880.13,
+  1813.39
+ ],
+ "budovy": [
+  {
+   "oid": "ea2b0e92-64e2-45dc-b846-99a9cd06212f",
+   "ring": [
+    [
+     870.94,
+     1817.95
+    ],
+    [
+     870.57,
+     1817.69
+    ],
+    [
+     880.29,
+     1802.9
+    ],
+    [
+     889.72,
+     1809.09
+    ],
+    [
+     879.79,
+     1824.07
+    ],
+    [
+     870.67,
+     1818.36
+    ]
+   ],
+   "base": -6.92,
+   "top": 15.82,
+   "addr": "I. P. Pavlova 441",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 880.01,
+  "y": 1813.6,
+  "a": 2.1522,
+  "L": 18.21,
+  "W": 11.28
+ },
+ "z": -6.32
+}

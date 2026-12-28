@@ -1,0 +1,72 @@
+{
+ "nazev": "dům I. P. Pavlova 74",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.227469,
+ "lon": 12.8807395,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "911d469c"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1342.05,
+  1467.21
+ ],
+ "budovy": [
+  {
+   "oid": "911d469c-b459-48b4-8eeb-5df2b7adb77c",
+   "ring": [
+    [
+     1352.49,
+     1472.9
+    ],
+    [
+     1350.55,
+     1478.01
+    ],
+    [
+     1333.68,
+     1471.26
+    ],
+    [
+     1338.65,
+     1458.95
+    ],
+    [
+     1350.24,
+     1463.61
+    ],
+    [
+     1347.3,
+     1470.8
+    ]
+   ],
+   "base": -0.03,
+   "top": 23.9,
+   "addr": "I. P. Pavlova 74",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1344.58,
+  "y": 1468.47,
+  "a": 0.3806,
+  "L": 18.17,
+  "W": 13.28
+ },
+ "z": 0.57
+}

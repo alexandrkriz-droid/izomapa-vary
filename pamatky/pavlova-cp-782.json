@@ -1,0 +1,80 @@
+{
+ "nazev": "dům I. P. Pavlova 782",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2277962,
+ "lon": 12.8805923,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ecadbed2"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1331.56,
+  1503.39
+ ],
+ "budovy": [
+  {
+   "oid": "ecadbed2-dba5-4b2a-96de-e58e50bc9cb4",
+   "ring": [
+    [
+     1336.13,
+     1510.96
+    ],
+    [
+     1333.84,
+     1517.69
+    ],
+    [
+     1320.95,
+     1513.42
+    ],
+    [
+     1326.85,
+     1496.04
+    ],
+    [
+     1340.01,
+     1499.76
+    ],
+    [
+     1337.53,
+     1507.02
+    ],
+    [
+     1338.0,
+     1507.18
+    ],
+    [
+     1336.65,
+     1511.13
+    ]
+   ],
+   "base": 2.36,
+   "top": 24.04,
+   "addr": "I. P. Pavlova 782",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1330.71,
+  "y": 1506.67,
+  "a": 1.8981,
+  "L": 19.06,
+  "W": 14.14
+ },
+ "z": 2.96
+}

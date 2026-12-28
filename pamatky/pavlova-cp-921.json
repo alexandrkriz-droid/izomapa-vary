@@ -1,0 +1,64 @@
+{
+ "nazev": "dům I. P. Pavlova 921",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2296706,
+ "lon": 12.8747538,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "e3507433"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  915.65,
+  1710.65
+ ],
+ "budovy": [
+  {
+   "oid": "e3507433-31c0-4057-b9f7-8c4224b65505",
+   "ring": [
+    [
+     925.95,
+     1706.61
+    ],
+    [
+     919.75,
+     1720.52
+    ],
+    [
+     905.63,
+     1714.69
+    ],
+    [
+     911.03,
+     1700.33
+    ]
+   ],
+   "base": -9.18,
+   "top": 15.56,
+   "addr": "I. P. Pavlova 921",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 915.52,
+  "y": 1710.53,
+  "a": -2.7432,
+  "L": 16.19,
+  "W": 15.33
+ },
+ "z": -8.58
+}

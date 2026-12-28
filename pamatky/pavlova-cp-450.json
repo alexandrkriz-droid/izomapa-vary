@@ -1,0 +1,64 @@
+{
+ "nazev": "dům I. P. Pavlova 450",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2299549,
+ "lon": 12.8748974,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ade1f5b4"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  925.88,
+  1742.08
+ ],
+ "budovy": [
+  {
+   "oid": "ade1f5b4-7cab-462a-a242-29088cc6bf0e",
+   "ring": [
+    [
+     936.45,
+     1739.61
+    ],
+    [
+     928.02,
+     1752.63
+    ],
+    [
+     915.32,
+     1744.55
+    ],
+    [
+     923.88,
+     1731.27
+    ]
+   ],
+   "base": -5.91,
+   "top": 16.2,
+   "addr": "I. P. Pavlova 450",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 925.94,
+  "y": 1742.0,
+  "a": 2.1434,
+  "L": 15.8,
+  "W": 15.08
+ },
+ "z": -5.31
+}

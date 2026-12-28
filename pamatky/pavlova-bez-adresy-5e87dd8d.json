@@ -1,0 +1,64 @@
+{
+ "nazev": "dům bez adresy (I. P. Pavlova)",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2293044,
+ "lon": 12.8758505,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5e87dd8d"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  993.78,
+  1670.15
+ ],
+ "budovy": [
+  {
+   "oid": "5e87dd8d-6fc0-45f0-b954-f81923f3b8f1",
+   "ring": [
+    [
+     1027.58,
+     1664.64
+    ],
+    [
+     977.57,
+     1695.59
+    ],
+    [
+     961.47,
+     1675.67
+    ],
+    [
+     1009.9,
+     1639.64
+    ]
+   ],
+   "base": -5.66,
+   "top": 10.64,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 994.11,
+  "y": 1669.56,
+  "a": 2.5261,
+  "L": 60.34,
+  "W": 30.62
+ },
+ "z": -5.06
+}

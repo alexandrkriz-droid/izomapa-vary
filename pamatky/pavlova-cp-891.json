@@ -1,0 +1,68 @@
+{
+ "nazev": "dům I. P. Pavlova 891",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2280824,
+ "lon": 12.879915,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0da22eb1"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1283.31,
+  1535.03
+ ],
+ "budovy": [
+  {
+   "oid": "0da22eb1-a495-4617-bb4b-2a00102d5915",
+   "ring": [
+    [
+     1283.97,
+     1543.8
+    ],
+    [
+     1276.42,
+     1546.54
+    ],
+    [
+     1269.09,
+     1539.68
+    ],
+    [
+     1285.46,
+     1521.94
+    ],
+    [
+     1298.16,
+     1530.39
+    ]
+   ],
+   "base": 0.02,
+   "top": 20.03,
+   "addr": "I. P. Pavlova 891",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1283.6,
+  "y": 1535.06,
+  "a": 2.3161,
+  "L": 26.61,
+  "W": 15.06
+ },
+ "z": 0.62
+}

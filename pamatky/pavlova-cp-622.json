@@ -1,0 +1,72 @@
+{
+ "nazev": "dům I. P. Pavlova 622",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2279479,
+ "lon": 12.880501,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "528464eb"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1325.06,
+  1520.16
+ ],
+ "budovy": [
+  {
+   "oid": "528464eb-7dc1-44bf-9813-482b3e3b2fa7",
+   "ring": [
+    [
+     1330.31,
+     1523.48
+    ],
+    [
+     1330.88,
+     1523.65
+    ],
+    [
+     1329.67,
+     1527.26
+    ],
+    [
+     1317.73,
+     1523.1
+    ],
+    [
+     1320.95,
+     1513.42
+    ],
+    [
+     1332.37,
+     1517.21
+    ]
+   ],
+   "base": 3.73,
+   "top": 20.24,
+   "addr": "I. P. Pavlova 622",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1325.32,
+  "y": 1520.34,
+  "a": 0.3211,
+  "L": 12.65,
+  "W": 10.39
+ },
+ "z": 4.33
+}

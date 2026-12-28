@@ -1,0 +1,68 @@
+{
+ "nazev": "dům I. P. Pavlova 568",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2300507,
+ "lon": 12.8753199,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8eba7e78"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  955.98,
+  1752.68
+ ],
+ "budovy": [
+  {
+   "oid": "8eba7e78-b444-4bbb-a96d-21b0dc5ca1e3",
+   "ring": [
+    [
+     960.16,
+     1764.37
+    ],
+    [
+     944.0,
+     1755.74
+    ],
+    [
+     955.14,
+     1736.12
+    ],
+    [
+     963.69,
+     1749.62
+    ],
+    [
+     969.46,
+     1756.62
+    ]
+   ],
+   "base": -1.2,
+   "top": 17.41,
+   "addr": "I. P. Pavlova 568",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 959.39,
+  "y": 1751.5,
+  "a": 0.5164,
+  "L": 22.57,
+  "W": 22.56
+ },
+ "z": -0.6
+}

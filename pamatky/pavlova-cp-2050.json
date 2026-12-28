@@ -1,0 +1,64 @@
+{
+ "nazev": "dům I. P. Pavlova 2050",
+ "skupina": "38. várka: I. P. Pavlova",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2305044,
+ "lon": 12.8743526,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f4391c7f"
+ ],
+ "ulice": "I. P. Pavlova",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  887.07,
+  1802.84
+ ],
+ "budovy": [
+  {
+   "oid": "f4391c7f-e102-450c-bb4b-a6bc5620c048",
+   "ring": [
+    [
+     893.85,
+     1802.78
+    ],
+    [
+     889.72,
+     1809.09
+    ],
+    [
+     880.29,
+     1802.9
+    ],
+    [
+     884.41,
+     1796.55
+    ]
+   ],
+   "base": -6.59,
+   "top": 4.16,
+   "addr": "I. P. Pavlova 2050",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 887.07,
+  "y": 1802.82,
+  "a": 0.5809,
+  "L": 11.32,
+  "W": 7.57
+ },
+ "z": -5.99
+}
