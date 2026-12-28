@@ -1,0 +1,88 @@
+{
+ "nazev": "dům Mariánskolázeňská 2086",
+ "skupina": "39. várka: Mariánskolázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2198209,
+ "lon": 12.8801208,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "abef6c32"
+ ],
+ "ulice": "Mariánskolázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1297.97,
+  621.53
+ ],
+ "budovy": [
+  {
+   "oid": "abef6c32-e1b6-4126-abde-1afd2913f9f0",
+   "ring": [
+    [
+     1310.2,
+     633.1
+    ],
+    [
+     1307.14,
+     633.72
+    ],
+    [
+     1303.12,
+     624.9
+    ],
+    [
+     1301.98,
+     623.37
+    ],
+    [
+     1287.9,
+     630.64
+    ],
+    [
+     1288.14,
+     625.99
+    ],
+    [
+     1288.76,
+     625.89
+    ],
+    [
+     1286.85,
+     615.38
+    ],
+    [
+     1305.83,
+     608.09
+    ],
+    [
+     1307.62,
+     619.69
+    ]
+   ],
+   "base": 0.43,
+   "top": 22.65,
+   "addr": "Mariánskolázeňská 2086",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1297.41,
+  "y": 622.49,
+  "a": -1.7438,
+  "L": 25.47,
+  "W": 21.54
+ },
+ "z": 1.03
+}

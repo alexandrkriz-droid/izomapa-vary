@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Mariánskolázeňská 448",
+ "skupina": "39. várka: Mariánskolázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2196866,
+ "lon": 12.8806009,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c9af033e"
+ ],
+ "ulice": "Mariánskolázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1332.17,
+  606.68
+ ],
+ "budovy": [
+  {
+   "oid": "c9af033e-87df-45b2-9f1f-79f3e55a5bff",
+   "ring": [
+    [
+     1326.25,
+     613.31
+    ],
+    [
+     1322.59,
+     602.52
+    ],
+    [
+     1333.67,
+     599.71
+    ],
+    [
+     1338.57,
+     598.92
+    ],
+    [
+     1342.35,
+     615.38
+    ],
+    [
+     1336.41,
+     616.49
+    ],
+    [
+     1334.69,
+     610.83
+    ],
+    [
+     1327.01,
+     612.81
+    ]
+   ],
+   "base": 2.09,
+   "top": 28.2,
+   "addr": "Mariánskolázeňská 448",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1332.44,
+  "y": 608.82,
+  "a": -1.7965,
+  "L": 17.22,
+  "W": 16.38
+ },
+ "z": 2.69
+}

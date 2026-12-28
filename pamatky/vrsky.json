@@ -12,7 +12,7 @@
   ]
  },
  "mlynska-kolonada": {
-  "vrsek": 17.49,
+  "vrsek": 17.74,
   "obalka": [
    1377.57,
    1181.29,
@@ -39,9 +39,9 @@
   ]
  },
  "hotel-thermal": {
-  "vrsek": 65.17,
+  "vrsek": 63.28,
   "obalka": [
-   977.67,
+   970.81,
    1558.32,
    1127.57,
    1663.91
@@ -184,7 +184,7 @@
   ]
  },
  "vojensky-lazensky-ustav": {
-  "vrsek": 19.27,
+  "vrsek": 18.65,
   "obalka": [
    1216.33,
    1390.71,
@@ -727,7 +727,7 @@
   ]
  },
  "anglicky-dvur": {
-  "vrsek": 44.7,
+  "vrsek": 44.74,
   "obalka": [
    1054.71,
    1287.84,
@@ -787,7 +787,7 @@
   ]
  },
  "materska-skola": {
-  "vrsek": 78.37,
+  "vrsek": 78.33,
   "obalka": [
    1901.99,
    1048.74,
@@ -1034,7 +1034,7 @@
   ]
  },
  "socha-karla-iv": {
-  "vrsek": 42.88,
+  "vrsek": 39.71,
   "obalka": [
    1688.68,
    1030.63,
@@ -1290,7 +1290,7 @@
   ]
  },
  "hotel-pavlov": {
-  "vrsek": 27.01,
+  "vrsek": 27,
   "obalka": [
    1210.78,
    1526.36,
@@ -1719,9 +1719,9 @@
   ]
  },
  "kralovska-vila": {
-  "vrsek": 42.87,
+  "vrsek": 44.02,
   "obalka": [
-   1256.86,
+   1260.73,
    1228.27,
    1286.09,
    1264.33
@@ -1901,12 +1901,12 @@
   ]
  },
  "soubor-domu-marianskolazenske-ul": {
-  "vrsek": 38.06,
+  "vrsek": 38.86,
   "obalka": [
-   1443.14,
-   512.48,
-   1461.68,
-   539.71
+   1443.07,
+   512.97,
+   1461.17,
+   539.17
   ],
   "oids": [
    "5daa9332"
@@ -2834,7 +2834,7 @@
   ]
  },
  "vridelni-cp-137": {
-  "vrsek": 35.46,
+  "vrsek": 35.43,
   "obalka": [
    1593.6,
    1054.28,
@@ -3062,7 +3062,7 @@
   ]
  },
  "vridelni-dvorni-kridlo-94": {
-  "vrsek": 25.95,
+  "vrsek": 25.9,
   "obalka": [
    1495.14,
    1230.06,
@@ -3460,11 +3460,11 @@
   ]
  },
  "trziste-cp-2090": {
-  "vrsek": 8,
+  "vrsek": 7.91,
   "obalka": [
    1528.47,
-   1064.87,
-   1534.93,
+   1060.54,
+   1536.3,
    1070.47
   ],
   "oids": [
@@ -4996,13 +4996,170 @@
  "pavlova-bez-adresy-70e23132": {
   "vrsek": 15.8,
   "obalka": [
-   814.73,
-   1820.47,
-   855.18,
-   1862.17
+   814.6,
+   1820.35,
+   855.32,
+   1862.31
   ],
   "oids": [
    "70e23132"
+  ]
+ },
+ "marianskolazenska-cp-698": {
+  "vrsek": 39.7,
+  "obalka": [
+   1500.66,
+   461.66,
+   1539.62,
+   489.83
+  ],
+  "oids": [
+   "162ebfe3"
+  ]
+ },
+ "marianskolazenska-cp-467": {
+  "vrsek": 22.05,
+  "obalka": [
+   1338.46,
+   595.68,
+   1371.03,
+   612.08
+  ],
+  "oids": [
+   "3db01e91"
+  ]
+ },
+ "marianskolazenska-cp-302": {
+  "vrsek": 27.2,
+  "obalka": [
+   1264.26,
+   614.76,
+   1285.86,
+   638.38
+  ],
+  "oids": [
+   "4af2cac2"
+  ]
+ },
+ "marianskolazenska-cp-308": {
+  "vrsek": 31,
+  "obalka": [
+   1473.17,
+   483.17,
+   1487.95,
+   498.85
+  ],
+  "oids": [
+   "6fd13747"
+  ]
+ },
+ "marianskolazenska-cp-2086": {
+  "vrsek": 23.4,
+  "obalka": [
+   1286.54,
+   607.62,
+   1310.2,
+   633.72
+  ],
+  "oids": [
+   "abef6c32"
+  ]
+ },
+ "marianskolazenska-cp-602": {
+  "vrsek": 27.9,
+  "obalka": [
+   1535.19,
+   456.04,
+   1551.87,
+   472.03
+  ],
+  "oids": [
+   "ae2b44c7"
+  ]
+ },
+ "marianskolazenska-cp-516": {
+  "vrsek": 32.4,
+  "obalka": [
+   1483.38,
+   476.85,
+   1504.15,
+   491.08
+  ],
+  "oids": [
+   "c8d3f49d"
+  ]
+ },
+ "marianskolazenska-cp-304": {
+  "vrsek": 23.65,
+  "obalka": [
+   1305.64,
+   601.63,
+   1327.42,
+   619.69
+  ],
+  "oids": [
+   "c9419de0"
+  ]
+ },
+ "marianskolazenska-cp-448": {
+  "vrsek": 28.9,
+  "obalka": [
+   1322.39,
+   598.46,
+   1342.35,
+   616.67
+  ],
+  "oids": [
+   "c9af033e"
+  ]
+ },
+ "marianskolazenska-bez-adresy-62fd8ed1": {
+  "vrsek": 39.9,
+  "obalka": [
+   1516.33,
+   478.18,
+   1538.31,
+   500.1
+  ],
+  "oids": [
+   "62fd8ed1",
+   "32c25090"
+  ]
+ },
+ "marianskolazenska-bez-adresy-77259df0": {
+  "vrsek": 13.47,
+  "obalka": [
+   1459.88,
+   518.03,
+   1469.17,
+   525.89
+  ],
+  "oids": [
+   "77259df0"
+  ]
+ },
+ "marianskolazenska-bez-adresy-82dcf909": {
+  "vrsek": 16.25,
+  "obalka": [
+   1506.54,
+   485.26,
+   1518.7,
+   495.02
+  ],
+  "oids": [
+   "82dcf909"
+  ]
+ },
+ "marianskolazenska-bez-adresy-e8c6ca51": {
+  "vrsek": 18.56,
+  "obalka": [
+   1531.12,
+   474.69,
+   1542.04,
+   483.84
+  ],
+  "oids": [
+   "e8c6ca51"
   ]
  }
 }

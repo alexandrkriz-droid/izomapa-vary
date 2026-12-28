@@ -1,0 +1,76 @@
+{
+ "nazev": "dům Mariánskolázeňská 304",
+ "skupina": "39. várka: Mariánskolázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.219723,
+ "lon": 12.880371,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c9419de0"
+ ],
+ "ulice": "Mariánskolázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1315.8,
+  610.7
+ ],
+ "budovy": [
+  {
+   "oid": "c9419de0-ecc7-46a6-a08c-b43b8541d176",
+   "ring": [
+    [
+     1307.62,
+     619.69
+    ],
+    [
+     1305.83,
+     608.09
+    ],
+    [
+     1322.59,
+     602.52
+    ],
+    [
+     1326.25,
+     613.31
+    ],
+    [
+     1327.42,
+     617.87
+    ],
+    [
+     1322.54,
+     619.15
+    ],
+    [
+     1321.68,
+     616.24
+    ]
+   ],
+   "base": 1.62,
+   "top": 23.83,
+   "addr": "Mariánskolázeňská 304",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1315.91,
+  "y": 612.58,
+  "a": -0.2565,
+  "L": 19.64,
+  "W": 16.07
+ },
+ "z": 2.22
+}

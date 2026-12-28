@@ -1,0 +1,64 @@
+{
+ "nazev": "dům bez adresy (Mariánskolázeňská)",
+ "skupina": "39. várka: Mariánskolázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2189275,
+ "lon": 12.8824545,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "77259df0"
+ ],
+ "ulice": "Mariánskolázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1464.22,
+  522.74
+ ],
+ "budovy": [
+  {
+   "oid": "77259df0-244e-4d5b-b464-1bb6af425cd2",
+   "ring": [
+    [
+     1469.31,
+     520.8
+    ],
+    [
+     1466.53,
+     526.0
+    ],
+    [
+     1459.76,
+     524.67
+    ],
+    [
+     1461.17,
+     517.9
+    ]
+   ],
+   "base": 8.66,
+   "top": 24.44,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1464.09,
+  "y": 522.58,
+  "a": -2.7993,
+  "L": 8.64,
+  "W": 6.85
+ },
+ "z": 9.26
+}

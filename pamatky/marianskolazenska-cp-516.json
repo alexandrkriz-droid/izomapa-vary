@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Mariánskolázeňská 516",
+ "skupina": "39. várka: Mariánskolázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.21858,
+ "lon": 12.8828706,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c8d3f49d"
+ ],
+ "ulice": "Mariánskolázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1493.86,
+  484.31
+ ],
+ "budovy": [
+  {
+   "oid": "c8d3f49d-f08e-4dcb-92cb-bd0a4b3346a0",
+   "ring": [
+    [
+     1501.07,
+     477.81
+    ],
+    [
+     1504.15,
+     484.96
+    ],
+    [
+     1486.2,
+     491.08
+    ],
+    [
+     1483.62,
+     483.66
+    ]
+   ],
+   "base": 9.32,
+   "top": 33.05,
+   "addr": "Mariánskolázeňská 516",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1493.89,
+  "y": 484.31,
+  "a": -0.3286,
+  "L": 19.01,
+  "W": 7.86
+ },
+ "z": 9.92
+}

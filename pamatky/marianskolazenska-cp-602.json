@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Mariánskolázeňská 602",
+ "skupina": "39. várka: Mariánskolázeňská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2183996,
+ "lon": 12.883571,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ae2b44c7"
+ ],
+ "ulice": "Mariánskolázeňská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1543.75,
+  464.37
+ ],
+ "budovy": [
+  {
+   "oid": "ae2b44c7-4264-480a-9ec7-83d4d2d6ece5",
+   "ring": [
+    [
+     1551.87,
+     466.82
+    ],
+    [
+     1540.28,
+     472.03
+    ],
+    [
+     1535.64,
+     461.92
+    ],
+    [
+     1547.21,
+     456.71
+    ]
+   ],
+   "base": 14.18,
+   "top": 22.92,
+   "addr": "Mariánskolázeňská 602",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1543.76,
+  "y": 464.37,
+  "a": 2.7185,
+  "L": 12.79,
+  "W": 11.13
+ },
+ "z": 14.78
+}
