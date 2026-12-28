@@ -1,0 +1,80 @@
+{
+ "nazev": "dům bez adresy (nábřeží Jana Palacha)",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2350684,
+ "lon": 12.8714796,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5a87ba2d"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  682.41,
+  2307.5
+ ],
+ "budovy": [
+  {
+   "oid": "5a87ba2d-0f3f-419d-a54d-e730525ed6dc",
+   "ring": [
+    [
+     685.64,
+     2291.76
+    ],
+    [
+     694.58,
+     2297.04
+    ],
+    [
+     679.25,
+     2323.04
+    ],
+    [
+     673.84,
+     2318.21
+    ],
+    [
+     674.81,
+     2317.13
+    ],
+    [
+     671.06,
+     2313.78
+    ],
+    [
+     675.07,
+     2307.21
+    ],
+    [
+     676.24,
+     2307.79
+    ]
+   ],
+   "base": -17.86,
+   "top": 5.91,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 681.86,
+  "y": 2307.06,
+  "a": 2.1043,
+  "L": 30.18,
+  "W": 11.76
+ },
+ "z": -17.26
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 923",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2298147,
+ "lon": 12.8743997,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "90478f1f"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  890.43,
+  1726.58
+ ],
+ "budovy": [
+  {
+   "oid": "90478f1f-8f05-4d0a-9ad0-98e5c9ccdfbf",
+   "ring": [
+    [
+     900.99,
+     1723.11
+    ],
+    [
+     893.33,
+     1737.27
+    ],
+    [
+     879.88,
+     1730.05
+    ],
+    [
+     887.46,
+     1715.88
+    ]
+   ],
+   "base": -9.79,
+   "top": 13.15,
+   "addr": "nábřeží Jana Palacha 923",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 890.43,
+  "y": 1726.59,
+  "a": 2.062,
+  "L": 16.1,
+  "W": 15.34
+ },
+ "z": -9.19
+}

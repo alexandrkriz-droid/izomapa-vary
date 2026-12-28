@@ -516,6 +516,7 @@ bridge_segs = []
 for _k, items in _bg.items():
     for l in lines(shapely.ops.linemerge(shapely.MultiLineString([q for g0, _r in items for q in lines(g0)]))):
         bridge_segs.append((l, max(items, key=lambda it: it[0].intersection(l.buffer(0.5)).length)[1]))
+FLAT = [Point(*to_local(q['lon'], q['lat'])).buffer(q.get('r', 40)) for q in UP.get('bridge_flat', [])]   # mosty v úrovni ulice (cesta pod nimi vede podchodem): bez podjezdné výšky
 DECKS = []                                  # (čára, vzdálenosti, výšky mostovky, výšky terénu, šířka, druh, třída, název)
 for g0, r in bridge_segs:
     for l in lines(g0):
@@ -544,6 +545,7 @@ for g0, r in bridge_segs:
         ends = l.boundary.buffer(1.5)
         cross = [_under.geometries[j] for j in _under.query(l) if _under.geometries[j].intersects(l) and not _under.geometries[j].intersects(ends)]
         cross = shapely.unary_union(cross).buffer(w / 2 + 3) if cross else None     # cesty a tratě, které vedou pod mostem
+        if any(f.intersects(l) for f in FLAT): cross = None
         for i, (x, y) in enumerate(xy):
             if not span[i]: continue
             pt = Point(x, y)

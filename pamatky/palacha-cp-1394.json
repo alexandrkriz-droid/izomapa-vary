@@ -1,0 +1,64 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 1394",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2340131,
+ "lon": 12.870878,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "db5c2a78"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  639.56,
+  2190.81
+ ],
+ "budovy": [
+  {
+   "oid": "db5c2a78-001c-499b-8c46-23353e5d127b",
+   "ring": [
+    [
+     629.94,
+     2194.79
+    ],
+    [
+     638.61,
+     2180.44
+    ],
+    [
+     649.17,
+     2186.84
+    ],
+    [
+     640.54,
+     2201.15
+    ]
+   ],
+   "base": -17.52,
+   "top": 5.3,
+   "addr": "nábřeží Jana Palacha 1394",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 639.57,
+  "y": 2190.81,
+  "a": 2.1143,
+  "L": 16.77,
+  "W": 12.36
+ },
+ "z": -16.92
+}

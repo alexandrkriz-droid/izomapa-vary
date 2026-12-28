@@ -1,0 +1,64 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 925",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.230049,
+ "lon": 12.8742041,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "91174a55"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  876.49,
+  1752.49
+ ],
+ "budovy": [
+  {
+   "oid": "91174a55-774d-439b-8832-102dd9a77f39",
+   "ring": [
+    [
+     885.67,
+     1751.35
+    ],
+    [
+     880.35,
+     1761.1
+    ],
+    [
+     867.32,
+     1753.63
+    ],
+    [
+     872.37,
+     1744.23
+    ]
+   ],
+   "base": -9.71,
+   "top": 14.81,
+   "addr": "nábřeží Jana Palacha 925",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 876.39,
+  "y": 1752.61,
+  "a": -2.6421,
+  "L": 15.09,
+  "W": 11.11
+ },
+ "z": -9.11
+}

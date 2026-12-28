@@ -1,0 +1,80 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 1076",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2348208,
+ "lon": 12.8707998,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "33477f02"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  633.98,
+  2280.12
+ ],
+ "budovy": [
+  {
+   "oid": "33477f02-0c01-44b0-a187-7f714c2f67c6",
+   "ring": [
+    [
+     641.52,
+     2281.87
+    ],
+    [
+     631.95,
+     2287.72
+    ],
+    [
+     625.88,
+     2277.34
+    ],
+    [
+     637.62,
+     2271.23
+    ],
+    [
+     639.27,
+     2274.04
+    ],
+    [
+     640.74,
+     2273.2
+    ],
+    [
+     642.72,
+     2276.64
+    ],
+    [
+     639.42,
+     2278.37
+    ]
+   ],
+   "base": -17.75,
+   "top": 5.87,
+   "addr": "nábřeží Jana Palacha 1076",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 635.35,
+  "y": 2278.76,
+  "a": -0.5292,
+  "L": 14.92,
+  "W": 12.02
+ },
+ "z": -17.15
+}

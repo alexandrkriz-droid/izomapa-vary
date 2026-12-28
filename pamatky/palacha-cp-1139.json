@@ -1,0 +1,80 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 1139",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2341385,
+ "lon": 12.8707722,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0abcd29c"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  632.02,
+  2204.68
+ ],
+ "budovy": [
+  {
+   "oid": "0abcd29c-c06d-4ad8-bad4-a51199b87051",
+   "ring": [
+    [
+     634.18,
+     2214.35
+    ],
+    [
+     622.52,
+     2207.6
+    ],
+    [
+     629.94,
+     2194.79
+    ],
+    [
+     641.52,
+     2201.76
+    ],
+    [
+     637.96,
+     2207.89
+    ],
+    [
+     639.06,
+     2208.55
+    ],
+    [
+     637.3,
+     2211.59
+    ],
+    [
+     636.18,
+     2210.95
+    ]
+   ],
+   "base": -17.74,
+   "top": 3.81,
+   "addr": "nábřeží Jana Palacha 1139",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 632.63,
+  "y": 2204.9,
+  "a": 2.0958,
+  "L": 14.8,
+  "W": 14.79
+ },
+ "z": -17.14
+}

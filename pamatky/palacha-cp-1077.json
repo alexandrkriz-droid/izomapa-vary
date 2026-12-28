@@ -1,0 +1,80 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 1077",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2347208,
+ "lon": 12.8707424,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "efb9fd54"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  629.9,
+  2269.07
+ ],
+ "budovy": [
+  {
+   "oid": "efb9fd54-4c7b-418f-b9e4-54ddc08fab4c",
+   "ring": [
+    [
+     638.9,
+     2270.47
+    ],
+    [
+     625.88,
+     2277.34
+    ],
+    [
+     620.53,
+     2266.93
+    ],
+    [
+     633.51,
+     2260.21
+    ],
+    [
+     635.68,
+     2264.22
+    ],
+    [
+     636.52,
+     2263.79
+    ],
+    [
+     638.28,
+     2267.23
+    ],
+    [
+     637.43,
+     2267.67
+    ]
+   ],
+   "base": -17.5,
+   "top": 5.69,
+   "addr": "nábřeží Jana Palacha 1077",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 630.15,
+  "y": 2268.54,
+  "a": 2.6639,
+  "L": 15.68,
+  "W": 11.7
+ },
+ "z": -16.9
+}

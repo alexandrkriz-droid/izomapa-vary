@@ -1,0 +1,72 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 926",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2301539,
+ "lon": 12.8741141,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "8e921cbf"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  870.08,
+  1764.09
+ ],
+ "budovy": [
+  {
+   "oid": "8e921cbf-a28b-4600-9206-d8c336b9e2d0",
+   "ring": [
+    [
+     880.35,
+     1761.1
+    ],
+    [
+     873.12,
+     1774.49
+    ],
+    [
+     859.84,
+     1767.07
+    ],
+    [
+     865.04,
+     1757.23
+    ],
+    [
+     865.26,
+     1757.34
+    ],
+    [
+     867.32,
+     1753.63
+    ]
+   ],
+   "base": -9.92,
+   "top": 11.36,
+   "addr": "nábřeží Jana Palacha 926",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 870.12,
+  "y": 1764.0,
+  "a": 0.5095,
+  "L": 15.47,
+  "W": 15.38
+ },
+ "z": -9.32
+}

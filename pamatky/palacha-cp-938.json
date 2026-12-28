@@ -1,0 +1,64 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 938",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2302737,
+ "lon": 12.8740069,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0ffa627c"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  862.44,
+  1777.33
+ ],
+ "budovy": [
+  {
+   "oid": "0ffa627c-6658-46b5-95d3-664da36aa2fb",
+   "ring": [
+    [
+     859.84,
+     1767.07
+    ],
+    [
+     872.3,
+     1774.06
+    ],
+    [
+     865.03,
+     1787.63
+    ],
+    [
+     852.59,
+     1780.61
+    ]
+   ],
+   "base": -10.23,
+   "top": 11.07,
+   "addr": "nábřeží Jana Palacha 938",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 862.43,
+  "y": 1777.35,
+  "a": -1.079,
+  "L": 15.67,
+  "W": 14.28
+ },
+ "z": -9.63
+}

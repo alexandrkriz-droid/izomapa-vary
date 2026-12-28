@@ -1,0 +1,84 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 1708",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2343737,
+ "lon": 12.8705444,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f28bd063"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  615.79,
+  2230.69
+ ],
+ "budovy": [
+  {
+   "oid": "f28bd063-af04-42c9-8151-ab05cf1510c3",
+   "ring": [
+    [
+     610.63,
+     2241.07
+    ],
+    [
+     608.04,
+     2233.08
+    ],
+    [
+     614.99,
+     2220.65
+    ],
+    [
+     625.63,
+     2226.74
+    ],
+    [
+     624.73,
+     2228.29
+    ],
+    [
+     623.88,
+     2227.8
+    ],
+    [
+     619.5,
+     2235.34
+    ],
+    [
+     620.68,
+     2235.61
+    ],
+    [
+     621.56,
+     2238.16
+    ]
+   ],
+   "base": -17.99,
+   "top": 5.41,
+   "addr": "nábřeží Jana Palacha 1708",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 616.35,
+  "y": 2232.84,
+  "a": 2.0806,
+  "L": 19.95,
+  "W": 14.28
+ },
+ "z": -17.39
+}

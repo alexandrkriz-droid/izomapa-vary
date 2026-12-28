@@ -1,0 +1,64 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 969",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2305107,
+ "lon": 12.8738182,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "3fe31821"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  849.0,
+  1803.54
+ ],
+ "budovy": [
+  {
+   "oid": "3fe31821-70a2-4429-a629-565459162a08",
+   "ring": [
+    [
+     859.08,
+     1800.37
+    ],
+    [
+     851.8,
+     1813.88
+    ],
+    [
+     838.92,
+     1806.71
+    ],
+    [
+     846.24,
+     1793.13
+    ]
+   ],
+   "base": -10.75,
+   "top": 12.81,
+   "addr": "nábřeží Jana Palacha 969",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 849.02,
+  "y": 1803.51,
+  "a": 2.0652,
+  "L": 15.63,
+  "W": 14.74
+ },
+ "z": -10.15
+}

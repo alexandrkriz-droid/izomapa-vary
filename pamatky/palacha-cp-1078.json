@@ -1,0 +1,80 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 1078",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2346303,
+ "lon": 12.8706758,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "bc6cf92d"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  625.15,
+  2259.06
+ ],
+ "budovy": [
+  {
+   "oid": "bc6cf92d-c34a-4448-94dd-8bcd8ed82c81",
+   "ring": [
+    [
+     620.53,
+     2266.93
+    ],
+    [
+     615.9,
+     2255.8
+    ],
+    [
+     629.55,
+     2250.53
+    ],
+    [
+     631.12,
+     2254.34
+    ],
+    [
+     631.98,
+     2253.98
+    ],
+    [
+     633.46,
+     2257.55
+    ],
+    [
+     632.57,
+     2257.92
+    ],
+    [
+     633.51,
+     2260.21
+    ]
+   ],
+   "base": -17.52,
+   "top": 5.68,
+   "addr": "nábřeží Jana Palacha 1078",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 625.39,
+  "y": 2258.38,
+  "a": -0.3942,
+  "L": 15.55,
+  "W": 12.05
+ },
+ "z": -16.92
+}

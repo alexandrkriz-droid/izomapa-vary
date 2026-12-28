@@ -1,0 +1,72 @@
+{
+ "nazev": "dům nábřeží Jana Palacha 1025",
+ "skupina": "40. várka: nábřeží Jana Palacha",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2328463,
+ "lon": 12.8719341,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "71a554c2"
+ ],
+ "ulice": "nábřeží Jana Palacha",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  714.79,
+  2061.8
+ ],
+ "budovy": [
+  {
+   "oid": "71a554c2-8a7f-4d2f-9e82-13f16dd6030d",
+   "ring": [
+    [
+     717.26,
+     2071.8
+    ],
+    [
+     705.48,
+     2065.12
+    ],
+    [
+     712.92,
+     2052.09
+    ],
+    [
+     723.59,
+     2057.96
+    ],
+    [
+     721.6,
+     2061.45
+    ],
+    [
+     722.79,
+     2062.14
+    ]
+   ],
+   "base": -15.77,
+   "top": 7.84,
+   "addr": "nábřeží Jana Palacha 1025",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 715.13,
+  "y": 2061.88,
+  "a": 2.0896,
+  "L": 15.2,
+  "W": 13.55
+ },
+ "z": -15.17
+}

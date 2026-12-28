@@ -79,5 +79,13 @@
  "b": {},
  "roofs": [],
  "paved": [],
- "buses": []
+ "buses": [],
+ "bridge_flat": [
+  {
+   "lat": 50.23236,
+   "lon": 12.871948,
+   "r": 60,
+   "pozn": "Kruhový most a chodník u č. p. 1026: cesta pod nimi vede podchodem, mosty jsou v úrovni ulice"
+  }
+ ]
 }
