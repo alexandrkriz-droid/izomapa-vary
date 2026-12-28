@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 550",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2271312,
+ "lon": 12.882103,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "393cf9e3"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1439.18,
+  1429.85
+ ],
+ "budovy": [
+  {
+   "oid": "393cf9e3-e69e-4be1-8d29-b0359d43671b",
+   "ring": [
+    [
+     1444.99,
+     1425.72
+    ],
+    [
+     1442.29,
+     1436.53
+    ],
+    [
+     1433.49,
+     1433.98
+    ],
+    [
+     1435.94,
+     1422.83
+    ]
+   ],
+   "base": 16.84,
+   "top": 26.15,
+   "addr": "Ondřejská 550",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1439.11,
+  "y": 1429.68,
+  "a": -1.326,
+  "L": 11.75,
+  "W": 9.48
+ },
+ "z": 17.44
+}

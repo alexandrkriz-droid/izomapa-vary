@@ -1,0 +1,68 @@
+{
+ "nazev": "dům bez adresy (Ondřejská)",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2260152,
+ "lon": 12.8827126,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b5ff193d"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1482.6,
+  1306.45
+ ],
+ "budovy": [
+  {
+   "oid": "b5ff193d-fc5a-4f57-a4a4-0e16899ab038",
+   "ring": [
+    [
+     1480.17,
+     1312.73
+    ],
+    [
+     1473.03,
+     1309.59
+    ],
+    [
+     1479.03,
+     1297.94
+    ],
+    [
+     1491.94,
+     1303.31
+    ],
+    [
+     1486.26,
+     1316.21
+    ]
+   ],
+   "base": 14.28,
+   "top": 34.03,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1482.34,
+  "y": 1306.78,
+  "a": -2.7268,
+  "L": 14.78,
+  "W": 14.1
+ },
+ "z": 14.88
+}

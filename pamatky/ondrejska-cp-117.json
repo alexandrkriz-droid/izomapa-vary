@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 117",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2256634,
+ "lon": 12.8829708,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "23d6410a"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1501.0,
+  1267.55
+ ],
+ "budovy": [
+  {
+   "oid": "23d6410a-ee6f-4101-aa81-6962285fa3cf",
+   "ring": [
+    [
+     1499.17,
+     1258.46
+    ],
+    [
+     1509.48,
+     1263.35
+    ],
+    [
+     1502.78,
+     1276.63
+    ],
+    [
+     1492.53,
+     1271.76
+    ]
+   ],
+   "base": 14.08,
+   "top": 36.12,
+   "addr": "Ondřejská 117",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1501.0,
+  "y": 1267.56,
+  "a": 2.0338,
+  "L": 15.1,
+  "W": 11.41
+ },
+ "z": 14.68
+}

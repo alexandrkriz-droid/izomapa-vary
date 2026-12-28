@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 111",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2263624,
+ "lon": 12.8822156,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f2791a01"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1447.2,
+  1344.85
+ ],
+ "budovy": [
+  {
+   "oid": "f2791a01-d28b-4815-b2db-f7e6f5f5024b",
+   "ring": [
+    [
+     1451.12,
+     1350.88
+    ],
+    [
+     1440.8,
+     1347.75
+    ],
+    [
+     1443.31,
+     1338.62
+    ],
+    [
+     1453.6,
+     1341.94
+    ]
+   ],
+   "base": 9.78,
+   "top": 32.01,
+   "addr": "Ondřejská 111",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1447.22,
+  "y": 1344.75,
+  "a": 0.2945,
+  "L": 11.03,
+  "W": 9.47
+ },
+ "z": 10.38
+}

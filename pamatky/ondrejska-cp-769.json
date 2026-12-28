@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 769",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.228323,
+ "lon": 12.8815964,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c89b31ef"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1403.09,
+  1561.64
+ ],
+ "budovy": [
+  {
+   "oid": "c89b31ef-7966-49db-b71d-6ad342e5e9af",
+   "ring": [
+    [
+     1400.97,
+     1555.44
+    ],
+    [
+     1407.9,
+     1557.55
+    ],
+    [
+     1405.2,
+     1567.75
+    ],
+    [
+     1398.3,
+     1565.73
+    ]
+   ],
+   "base": 32.83,
+   "top": 46.66,
+   "addr": "Ondřejská 769",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1403.09,
+  "y": 1561.59,
+  "a": -1.312,
+  "L": 10.82,
+  "W": 7.24
+ },
+ "z": 33.43
+}

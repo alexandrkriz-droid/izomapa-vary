@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 112",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2265784,
+ "lon": 12.8824586,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4e9d3936"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1464.51,
+  1368.73
+ ],
+ "budovy": [
+  {
+   "oid": "4e9d3936-c2bc-42e8-a4eb-69f0b5bc538b",
+   "ring": [
+    [
+     1472.99,
+     1364.24
+    ],
+    [
+     1469.1,
+     1377.07
+    ],
+    [
+     1456.0,
+     1373.22
+    ],
+    [
+     1459.98,
+     1360.35
+    ]
+   ],
+   "base": 15.87,
+   "top": 31.2,
+   "addr": "Ondřejská 112",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1464.5,
+  "y": 1368.73,
+  "a": -2.8511,
+  "L": 13.71,
+  "W": 13.47
+ },
+ "z": 16.47
+}

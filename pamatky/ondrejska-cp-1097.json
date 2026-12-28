@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 1097",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2272172,
+ "lon": 12.8817454,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "1397c040"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1413.7,
+  1439.36
+ ],
+ "budovy": [
+  {
+   "oid": "1397c040-7bd1-4faf-abac-321dce7dec65",
+   "ring": [
+    [
+     1411.15,
+     1431.21
+    ],
+    [
+     1421.53,
+     1436.04
+    ],
+    [
+     1416.31,
+     1447.44
+    ],
+    [
+     1405.87,
+     1442.69
+    ]
+   ],
+   "base": 11.0,
+   "top": 30.16,
+   "addr": "Ondřejská 1097",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1413.72,
+  "y": 1439.35,
+  "a": 2.0019,
+  "L": 12.64,
+  "W": 11.47
+ },
+ "z": 11.6
+}

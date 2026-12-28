@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 110",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2262673,
+ "lon": 12.8822557,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4501517f"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1450.05,
+  1334.33
+ ],
+ "budovy": [
+  {
+   "oid": "4501517f-334d-4a41-b5ce-9bacb3976d26",
+   "ring": [
+    [
+     1456.52,
+     1330.04
+    ],
+    [
+     1453.6,
+     1341.94
+    ],
+    [
+     1443.31,
+     1338.62
+    ],
+    [
+     1448.34,
+     1322.45
+    ]
+   ],
+   "base": 9.73,
+   "top": 30.99,
+   "addr": "Ondřejská 110",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1450.97,
+  "y": 1332.2,
+  "a": 1.8724,
+  "L": 17.05,
+  "W": 10.81
+ },
+ "z": 10.33
+}

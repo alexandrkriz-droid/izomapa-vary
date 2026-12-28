@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 1073",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2271182,
+ "lon": 12.8818166,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9af51cb2"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1418.78,
+  1428.42
+ ],
+ "budovy": [
+  {
+   "oid": "9af51cb2-45a9-4166-ad55-9cc00323a03d",
+   "ring": [
+    [
+     1415.98,
+     1420.81
+    ],
+    [
+     1426.42,
+     1425.62
+    ],
+    [
+     1421.53,
+     1436.04
+    ],
+    [
+     1411.15,
+     1431.21
+    ]
+   ],
+   "base": 10.98,
+   "top": 32.47,
+   "addr": "Ondřejská 1073",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1418.78,
+  "y": 1428.42,
+  "a": 2.0056,
+  "L": 11.51,
+  "W": 11.49
+ },
+ "z": 11.58
+}

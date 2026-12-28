@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 108",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2260699,
+ "lon": 12.8823885,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b7fa4f51"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1459.51,
+  1312.5
+ ],
+ "budovy": [
+  {
+   "oid": "b7fa4f51-421b-4d3f-8989-157961cdb93e",
+   "ring": [
+    [
+     1466.6,
+     1310.4
+    ],
+    [
+     1461.82,
+     1319.66
+    ],
+    [
+     1452.45,
+     1314.6
+    ],
+    [
+     1457.35,
+     1304.99
+    ]
+   ],
+   "base": 10.03,
+   "top": 31.5,
+   "addr": "Ondřejská 108",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1459.58,
+  "y": 1312.32,
+  "a": -1.0943,
+  "L": 10.99,
+  "W": 10.7
+ },
+ "z": 10.63
+}

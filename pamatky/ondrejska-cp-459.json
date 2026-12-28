@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 459",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2270283,
+ "lon": 12.8821689,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d7937dd3"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1443.87,
+  1418.48
+ ],
+ "budovy": [
+  {
+   "oid": "d7937dd3-ebab-46d8-a409-a3b848cf54b0",
+   "ring": [
+    [
+     1447.99,
+     1426.69
+    ],
+    [
+     1435.94,
+     1422.83
+    ],
+    [
+     1439.74,
+     1410.43
+    ],
+    [
+     1451.78,
+     1414.13
+    ]
+   ],
+   "base": 16.04,
+   "top": 27.6,
+   "addr": "Ondřejská 459",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1443.87,
+  "y": 1418.56,
+  "a": 1.8682,
+  "L": 13.13,
+  "W": 12.65
+ },
+ "z": 16.64
+}

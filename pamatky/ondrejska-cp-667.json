@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 667",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2270324,
+ "lon": 12.8818789,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "30dfd3e5"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1423.21,
+  1418.93
+ ],
+ "budovy": [
+  {
+   "oid": "30dfd3e5-48a5-428f-b33a-12e77027c0f1",
+   "ring": [
+    [
+     1430.43,
+     1417.06
+    ],
+    [
+     1426.42,
+     1425.62
+    ],
+    [
+     1415.98,
+     1420.81
+    ],
+    [
+     1420.03,
+     1412.32
+    ]
+   ],
+   "base": 10.98,
+   "top": 30.3,
+   "addr": "Ondřejská 667",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1423.2,
+  "y": 1418.94,
+  "a": 0.4317,
+  "L": 11.55,
+  "W": 9.45
+ },
+ "z": 11.58
+}

@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Ondřejská 1277",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2258916,
+ "lon": 12.8827455,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "045fd1dd"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1484.95,
+  1292.79
+ ],
+ "budovy": [
+  {
+   "oid": "045fd1dd-f305-4f3a-b7a2-5e4f7ad1c7b5",
+   "ring": [
+    [
+     1488.66,
+     1287.66
+    ],
+    [
+     1490.29,
+     1288.76
+    ],
+    [
+     1484.91,
+     1299.23
+    ],
+    [
+     1479.56,
+     1296.82
+    ],
+    [
+     1485.2,
+     1286.06
+    ]
+   ],
+   "base": 14.46,
+   "top": 26.1,
+   "addr": "Ondřejská 1277",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1484.98,
+  "y": 1292.69,
+  "a": -1.0961,
+  "L": 12.31,
+  "W": 5.86
+ },
+ "z": 15.06
+}

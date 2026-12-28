@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Ondřejská 1122",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2275681,
+ "lon": 12.8819618,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0e8f407b"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1429.12,
+  1478.16
+ ],
+ "budovy": [
+  {
+   "oid": "0e8f407b-8a81-4a48-aa01-559a79f0dcc4",
+   "ring": [
+    [
+     1431.65,
+     1492.11
+    ],
+    [
+     1429.42,
+     1497.81
+    ],
+    [
+     1418.56,
+     1493.74
+    ],
+    [
+     1427.34,
+     1461.69
+    ],
+    [
+     1439.16,
+     1464.21
+    ]
+   ],
+   "base": 21.26,
+   "top": 35.11,
+   "addr": "Ondřejská 1122",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1428.78,
+  "y": 1479.5,
+  "a": 1.8382,
+  "L": 34.98,
+  "W": 12.19
+ },
+ "z": 21.86
+}

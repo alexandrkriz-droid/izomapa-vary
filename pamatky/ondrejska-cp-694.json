@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 694",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2268097,
+ "lon": 12.8823497,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "04d7c8da"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1456.75,
+  1394.3
+ ],
+ "budovy": [
+  {
+   "oid": "04d7c8da-0e21-4831-ad36-1f490f444c02",
+   "ring": [
+    [
+     1465.16,
+     1389.87
+    ],
+    [
+     1461.26,
+     1402.97
+    ],
+    [
+     1448.32,
+     1398.75
+    ],
+    [
+     1452.11,
+     1386.24
+    ]
+   ],
+   "base": 16.45,
+   "top": 30.48,
+   "addr": "Ondřejská 694",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1456.69,
+  "y": 1394.48,
+  "a": -1.2814,
+  "L": 13.67,
+  "W": 13.61
+ },
+ "z": 17.05
+}

@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Ondřejská 115",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2261297,
+ "lon": 12.8826309,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "1cfa22c7"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1476.78,
+  1319.11
+ ],
+ "budovy": [
+  {
+   "oid": "1cfa22c7-8117-46d1-84ee-aae44fd09f70",
+   "ring": [
+    [
+     1473.9,
+     1310.01
+    ],
+    [
+     1480.17,
+     1312.73
+    ],
+    [
+     1485.92,
+     1316.04
+    ],
+    [
+     1479.54,
+     1328.26
+    ],
+    [
+     1467.69,
+     1322.2
+    ]
+   ],
+   "base": 14.22,
+   "top": 39.86,
+   "addr": "Ondřejská 115",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1476.87,
+  "y": 1318.97,
+  "a": -1.0981,
+  "L": 14.11,
+  "W": 13.45
+ },
+ "z": 14.82
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 751",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2269374,
+ "lon": 12.8819362,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "052b54fb"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1427.3,
+  1408.43
+ ],
+ "budovy": [
+  {
+   "oid": "052b54fb-b272-4f70-a4ef-298d13d7e487",
+   "ring": [
+    [
+     1420.03,
+     1412.32
+    ],
+    [
+     1424.04,
+     1401.79
+    ],
+    [
+     1434.27,
+     1404.53
+    ],
+    [
+     1430.43,
+     1417.06
+    ]
+   ],
+   "base": 10.82,
+   "top": 27.37,
+   "addr": "Ondřejská 751",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1426.93,
+  "y": 1409.13,
+  "a": -1.2734,
+  "L": 13.11,
+  "W": 11.33
+ },
+ "z": 11.42
+}

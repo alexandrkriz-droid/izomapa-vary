@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 113",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2266939,
+ "lon": 12.8824041,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b3abd4e7"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1460.63,
+  1381.5
+ ],
+ "budovy": [
+  {
+   "oid": "b3abd4e7-0bbf-44f1-9084-26f40b9b2f03",
+   "ring": [
+    [
+     1465.16,
+     1389.87
+    ],
+    [
+     1452.18,
+     1385.93
+    ],
+    [
+     1456.0,
+     1373.22
+    ],
+    [
+     1469.1,
+     1377.07
+    ]
+   ],
+   "base": 16.08,
+   "top": 30.08,
+   "addr": "Ondřejská 113",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1460.62,
+  "y": 1381.49,
+  "a": 0.2947,
+  "L": 13.65,
+  "W": 13.39
+ },
+ "z": 16.68
+}

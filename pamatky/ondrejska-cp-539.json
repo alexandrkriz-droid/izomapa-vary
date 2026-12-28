@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 539",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2272354,
+ "lon": 12.8820829,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "803a5be0"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1437.75,
+  1441.38
+ ],
+ "budovy": [
+  {
+   "oid": "803a5be0-81e6-4d79-8523-c419c58db769",
+   "ring": [
+    [
+     1444.49,
+     1437.16
+    ],
+    [
+     1442.25,
+     1447.93
+    ],
+    [
+     1430.95,
+     1445.6
+    ],
+    [
+     1433.49,
+     1433.98
+    ]
+   ],
+   "base": 17.97,
+   "top": 38.08,
+   "addr": "Ondřejská 539",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1437.86,
+  "y": 1441.02,
+  "a": 1.786,
+  "L": 11.89,
+  "W": 11.54
+ },
+ "z": 18.57
+}

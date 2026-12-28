@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Ondřejská 2029",
+ "skupina": "37. várka: Ondřejská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2273117,
+ "lon": 12.8820353,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5817724a"
+ ],
+ "ulice": "Ondřejská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1434.35,
+  1449.81
+ ],
+ "budovy": [
+  {
+   "oid": "5817724a-774e-4741-b730-dbeb8397274e",
+   "ring": [
+    [
+     1430.95,
+     1445.6
+    ],
+    [
+     1439.29,
+     1447.33
+    ],
+    [
+     1437.79,
+     1453.99
+    ],
+    [
+     1429.4,
+     1452.29
+    ]
+   ],
+   "base": 19.29,
+   "top": 35.17,
+   "addr": "Ondřejská 2029",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1434.34,
+  "y": 1449.81,
+  "a": -2.9371,
+  "L": 8.68,
+  "W": 6.87
+ },
+ "z": 19.89
+}
