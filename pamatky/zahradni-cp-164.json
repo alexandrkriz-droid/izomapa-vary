@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zahradní 164",
+ "skupina": "41. várka: Zahradní",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2285429,
+ "lon": 12.8744396,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "e95324a7"
+ ],
+ "ulice": "Zahradní",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  893.27,
+  1585.95
+ ],
+ "budovy": [
+  {
+   "oid": "e95324a7-1506-48fa-9116-804afa79cd15",
+   "ring": [
+    [
+     895.66,
+     1595.91
+    ],
+    [
+     882.89,
+     1587.26
+    ],
+    [
+     892.06,
+     1574.23
+    ],
+    [
+     903.65,
+     1584.65
+    ]
+   ],
+   "base": 0.25,
+   "top": 23.04,
+   "addr": "Zahradní 164",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 893.8,
+  "y": 1585.2,
+  "a": 2.184,
+  "L": 15.93,
+  "W": 15.48
+ },
+ "z": 0.85
+}

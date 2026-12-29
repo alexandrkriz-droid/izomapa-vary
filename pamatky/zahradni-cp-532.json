@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zahradní 532",
+ "skupina": "41. várka: Zahradní",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2281326,
+ "lon": 12.8749681,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2a68dd40"
+ ],
+ "ulice": "Zahradní",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  930.92,
+  1540.58
+ ],
+ "budovy": [
+  {
+   "oid": "2a68dd40-7d4b-4aa9-ab42-5f34e30afc43",
+   "ring": [
+    [
+     930.89,
+     1554.83
+    ],
+    [
+     920.77,
+     1545.55
+    ],
+    [
+     931.27,
+     1535.62
+    ],
+    [
+     940.7,
+     1545.91
+    ]
+   ],
+   "base": 1.61,
+   "top": 23.36,
+   "addr": "Zahradní 532",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 930.81,
+  "y": 1545.65,
+  "a": 2.3841,
+  "L": 14.45,
+  "W": 13.96
+ },
+ "z": 2.21
+}

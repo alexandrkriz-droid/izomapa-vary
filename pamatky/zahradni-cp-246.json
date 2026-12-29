@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zahradní 246",
+ "skupina": "41. várka: Zahradní",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.228334,
+ "lon": 12.874714,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "a6ea9942"
+ ],
+ "ulice": "Zahradní",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  912.82,
+  1562.85
+ ],
+ "budovy": [
+  {
+   "oid": "a6ea9942-a075-4c4c-8d92-6d8ba802d7d5",
+   "ring": [
+    [
+     911.6,
+     1552.77
+    ],
+    [
+     923.17,
+     1563.13
+    ],
+    [
+     914.17,
+     1573.1
+    ],
+    [
+     902.46,
+     1562.58
+    ]
+   ],
+   "base": 1.24,
+   "top": 24.35,
+   "addr": "Zahradní 246",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 912.81,
+  "y": 1562.85,
+  "a": 0.7319,
+  "L": 15.77,
+  "W": 13.43
+ },
+ "z": 1.84
+}

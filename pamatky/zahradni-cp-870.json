@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Zahradní 870",
+ "skupina": "41. várka: Zahradní",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2279238,
+ "lon": 12.8754493,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "16f241ab"
+ ],
+ "ulice": "Zahradní",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  965.2,
+  1517.5
+ ],
+ "budovy": [
+  {
+   "oid": "16f241ab-7633-4f17-a7a8-993905e39239",
+   "ring": [
+    [
+     963.91,
+     1526.76
+    ],
+    [
+     955.86,
+     1516.2
+    ],
+    [
+     966.57,
+     1508.2
+    ],
+    [
+     974.51,
+     1518.8
+    ]
+   ],
+   "base": 1.62,
+   "top": 23.03,
+   "addr": "Zahradní 870",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 965.19,
+  "y": 1517.51,
+  "a": 2.4987,
+  "L": 13.37,
+  "W": 13.28
+ },
+ "z": 2.22
+}

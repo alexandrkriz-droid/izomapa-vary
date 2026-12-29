@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Zahradní 898",
+ "skupina": "41. várka: Zahradní",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2279983,
+ "lon": 12.8752863,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "cce27bd5"
+ ],
+ "ulice": "Zahradní",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  953.58,
+  1525.73
+ ],
+ "budovy": [
+  {
+   "oid": "cce27bd5-6a2c-407e-8810-97126e7f10f0",
+   "ring": [
+    [
+     963.91,
+     1526.76
+    ],
+    [
+     951.89,
+     1535.99
+    ],
+    [
+     943.16,
+     1524.57
+    ],
+    [
+     943.94,
+     1523.99
+    ],
+    [
+     944.49,
+     1524.7
+    ],
+    [
+     955.86,
+     1516.2
+    ]
+   ],
+   "base": 1.78,
+   "top": 23.17,
+   "addr": "Zahradní 898",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 953.55,
+  "y": 1525.67,
+  "a": -0.6527,
+  "L": 15.17,
+  "W": 14.37
+ },
+ "z": 2.38
+}

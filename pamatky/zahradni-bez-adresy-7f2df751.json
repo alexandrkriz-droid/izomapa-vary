@@ -1,0 +1,64 @@
+{
+ "nazev": "dům bez adresy (Zahradní)",
+ "skupina": "41. várka: Zahradní",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.228434,
+ "lon": 12.8742969,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "7f2df751"
+ ],
+ "ulice": "Zahradní",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  883.1,
+  1573.91
+ ],
+ "budovy": [
+  {
+   "oid": "7f2df751-3b9f-44f5-a42d-e15c03ca74ba",
+   "ring": [
+    [
+     883.98,
+     1567.44
+    ],
+    [
+     888.82,
+     1570.69
+    ],
+    [
+     882.23,
+     1580.38
+    ],
+    [
+     877.38,
+     1577.13
+    ]
+   ],
+   "base": 2.91,
+   "top": 12.77,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 883.1,
+  "y": 1573.91,
+  "a": -0.9736,
+  "L": 11.76,
+  "W": 5.84
+ },
+ "z": 3.51
+}
