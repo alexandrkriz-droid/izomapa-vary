@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 44",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2111053,
+ "lon": 12.8760331,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2a3ac48c"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  1006.78,
+  -342.19
+ ],
+ "budovy": [
+  {
+   "oid": "2a3ac48c-a354-4cc7-a6ec-df28b94b0004",
+   "ring": [
+    [
+     1003.04,
+     -344.48
+    ],
+    [
+     1006.74,
+     -347.55
+    ],
+    [
+     1012.22,
+     -340.95
+    ],
+    [
+     1005.14,
+     -335.13
+    ],
+    [
+     1000.52,
+     -340.67
+    ],
+    [
+     1003.9,
+     -343.44
+    ]
+   ],
+   "base": 9.11,
+   "top": 18.99,
+   "addr": "Slovenská 44",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1005.95,
+  "y": -341.32,
+  "a": 2.4486,
+  "L": 9.18,
+  "W": 8.58
+ },
+ "z": 9.71
+}

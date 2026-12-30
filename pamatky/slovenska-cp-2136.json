@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Slovenská 2136",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2125355,
+ "lon": 12.8746601,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2d47dac7"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  908.98,
+  -184.05
+ ],
+ "budovy": [
+  {
+   "oid": "2d47dac7-b3cf-4d03-93b8-699abc32daa8",
+   "ring": [
+    [
+     917.0,
+     -179.78
+    ],
+    [
+     910.01,
+     -175.12
+    ],
+    [
+     900.95,
+     -188.33
+    ],
+    [
+     907.94,
+     -193.01
+    ]
+   ],
+   "base": 24.86,
+   "top": 30.17,
+   "addr": "Slovenská 2136",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 908.97,
+  "y": -184.06,
+  "a": -2.1713,
+  "L": 16.12,
+  "W": 8.41
+ },
+ "z": 25.46
+}

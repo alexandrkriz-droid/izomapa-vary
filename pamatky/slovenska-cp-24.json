@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Slovenská 24",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2110761,
+ "lon": 12.8754747,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f7881e2f"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  967.0,
+  -345.42
+ ],
+ "budovy": [
+  {
+   "oid": "f7881e2f-50b6-4cd7-8e45-5bc365e62ad9",
+   "ring": [
+    [
+     974.03,
+     -344.15
+    ],
+    [
+     966.9,
+     -338.3
+    ],
+    [
+     959.98,
+     -346.7
+    ],
+    [
+     967.11,
+     -352.52
+    ]
+   ],
+   "base": 7.62,
+   "top": 16.9,
+   "addr": "Slovenská 24",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 967.0,
+  "y": -345.42,
+  "a": 0.8817,
+  "L": 10.9,
+  "W": 9.22
+ },
+ "z": 8.22
+}

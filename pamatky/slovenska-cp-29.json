@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 29",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2107959,
+ "lon": 12.8747386,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "18b63489"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  914.57,
+  -376.4
+ ],
+ "budovy": [
+  {
+   "oid": "18b63489-8a16-41a5-8cce-08baab835f11",
+   "ring": [
+    [
+     907.66,
+     -380.19
+    ],
+    [
+     914.7,
+     -381.02
+    ],
+    [
+     914.25,
+     -384.74
+    ],
+    [
+     920.09,
+     -385.42
+    ],
+    [
+     921.57,
+     -372.61
+    ],
+    [
+     908.48,
+     -371.27
+    ]
+   ],
+   "base": 8.1,
+   "top": 17.13,
+   "addr": "Slovenská 29",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 914.37,
+  "y": -378.35,
+  "a": -0.102,
+  "L": 13.16,
+  "W": 12.89
+ },
+ "z": 8.7
+}

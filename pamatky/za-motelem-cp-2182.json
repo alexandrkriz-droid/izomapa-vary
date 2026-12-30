@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Za Motelem 2182",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2103122,
+ "lon": 12.8749699,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "64d2c05e"
+ ],
+ "ulice": "Za Motelem",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  931.04,
+  -429.89
+ ],
+ "budovy": [
+  {
+   "oid": "64d2c05e-98ad-4317-a010-6e7df6e33b9f",
+   "ring": [
+    [
+     927.01,
+     -432.64
+    ],
+    [
+     929.88,
+     -436.46
+    ],
+    [
+     936.69,
+     -431.35
+    ],
+    [
+     931.19,
+     -424.06
+    ],
+    [
+     925.39,
+     -428.42
+    ],
+    [
+     928.07,
+     -431.94
+    ]
+   ],
+   "base": 11.03,
+   "top": 20.92,
+   "addr": "Za Motelem 2182",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 930.54,
+  "y": -430.26,
+  "a": 2.2151,
+  "L": 9.13,
+  "W": 8.51
+ },
+ "z": 11.63
+}

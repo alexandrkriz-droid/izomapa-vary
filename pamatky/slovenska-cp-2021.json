@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Slovenská 2021",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2138641,
+ "lon": 12.8766498,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "03c7dadf"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  1050.71,
+  -37.14
+ ],
+ "budovy": [
+  {
+   "oid": "03c7dadf-f545-4d65-a6ca-1553cf62ac52",
+   "ring": [
+    [
+     1065.11,
+     -13.71
+    ],
+    [
+     1049.16,
+     -9.7
+    ],
+    [
+     1047.49,
+     -16.03
+    ],
+    [
+     1048.26,
+     -16.23
+    ],
+    [
+     1039.5,
+     -50.68
+    ],
+    [
+     1054.1,
+     -54.42
+    ],
+    [
+     1061.96,
+     -23.47
+    ],
+    [
+     1062.53,
+     -23.61
+    ]
+   ],
+   "base": 6.92,
+   "top": 23.12,
+   "addr": "Slovenská 2021",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1051.82,
+  "y": -32.07,
+  "a": -1.8257,
+  "L": 42.23,
+  "W": 16.47
+ },
+ "z": 7.52
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Slovenská 242",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2140244,
+ "lon": 12.8810652,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "74cf9b70"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1365.25,
+  -19.42
+ ],
+ "budovy": [
+  {
+   "oid": "74cf9b70-4f75-409f-9f0b-a728bb7e501b",
+   "ring": [
+    [
+     1368.4,
+     -26.8
+    ],
+    [
+     1372.07,
+     -15.2
+    ],
+    [
+     1362.04,
+     -12.07
+    ],
+    [
+     1358.46,
+     -23.63
+    ]
+   ],
+   "base": 17.46,
+   "top": 31.44,
+   "addr": "Slovenská 242",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1365.24,
+  "y": -19.44,
+  "a": -1.8733,
+  "L": 12.17,
+  "W": 10.51
+ },
+ "z": 18.06
+}

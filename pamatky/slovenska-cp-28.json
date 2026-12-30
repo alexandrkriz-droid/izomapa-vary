@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Slovenská 28",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2106352,
+ "lon": 12.8749323,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f686564c"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  928.37,
+  -394.17
+ ],
+ "budovy": [
+  {
+   "oid": "f686564c-7c56-453c-9530-c91fb35b672c",
+   "ring": [
+    [
+     935.36,
+     -392.73
+    ],
+    [
+     928.25,
+     -387.05
+    ],
+    [
+     921.36,
+     -395.61
+    ],
+    [
+     928.44,
+     -401.46
+    ]
+   ],
+   "base": 8.28,
+   "top": 17.37,
+   "addr": "Slovenská 28",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 928.33,
+  "y": -394.24,
+  "a": -2.2449,
+  "L": 11.14,
+  "W": 9.18
+ },
+ "z": 8.88
+}

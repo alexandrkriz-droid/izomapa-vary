@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Slovenská 477",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2137702,
+ "lon": 12.8804707,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0fcb88b0"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1322.9,
+  -47.52
+ ],
+ "budovy": [
+  {
+   "oid": "0fcb88b0-33e7-47b2-9900-a35274612fd3",
+   "ring": [
+    [
+     1328.41,
+     -54.38
+    ],
+    [
+     1331.41,
+     -45.34
+    ],
+    [
+     1318.01,
+     -41.07
+    ],
+    [
+     1314.14,
+     -49.71
+    ]
+   ],
+   "base": 13.0,
+   "top": 22.74,
+   "addr": "Slovenská 477",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1322.78,
+  "y": -47.53,
+  "a": 2.8253,
+  "L": 15.05,
+  "W": 9.52
+ },
+ "z": 13.6
+}

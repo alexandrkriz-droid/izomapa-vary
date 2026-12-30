@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 20",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.211369,
+ "lon": 12.8763146,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d73f6dce"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  1026.84,
+  -313.03
+ ],
+ "budovy": [
+  {
+   "oid": "d73f6dce-2d98-4502-99a0-66a3f99e2a8a",
+   "ring": [
+    [
+     1024.03,
+     -317.12
+    ],
+    [
+     1028.14,
+     -319.64
+    ],
+    [
+     1032.63,
+     -312.36
+    ],
+    [
+     1024.83,
+     -307.57
+    ],
+    [
+     1021.04,
+     -313.71
+    ],
+    [
+     1024.74,
+     -315.97
+    ]
+   ],
+   "base": 9.23,
+   "top": 19.12,
+   "addr": "Slovenská 20",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1026.49,
+  "y": -313.6,
+  "a": 2.5889,
+  "L": 9.16,
+  "W": 8.57
+ },
+ "z": 9.83
+}

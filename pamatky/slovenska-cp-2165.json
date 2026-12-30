@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Slovenská 2165",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2127156,
+ "lon": 12.875458,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "79d9bfe8"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  965.82,
+  -164.14
+ ],
+ "budovy": [
+  {
+   "oid": "79d9bfe8-3629-4128-9188-5cb6ae1c9b2d",
+   "ring": [
+    [
+     971.7,
+     -152.21
+    ],
+    [
+     953.06,
+     -167.81
+    ],
+    [
+     959.92,
+     -176.07
+    ],
+    [
+     978.57,
+     -160.46
+    ]
+   ],
+   "base": 16.28,
+   "top": 25.02,
+   "addr": "Slovenská 2165",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 965.81,
+  "y": -164.14,
+  "a": 0.6968,
+  "L": 24.35,
+  "W": 10.74
+ },
+ "z": 16.88
+}

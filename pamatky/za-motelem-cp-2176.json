@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Za Motelem 2176",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2108574,
+ "lon": 12.8742378,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "94b54afb"
+ ],
+ "ulice": "Za Motelem",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  878.89,
+  -369.6
+ ],
+ "budovy": [
+  {
+   "oid": "94b54afb-5d80-4aaf-b89e-923d48a96d5b",
+   "ring": [
+    [
+     884.21,
+     -379.05
+    ],
+    [
+     885.86,
+     -366.2
+    ],
+    [
+     872.99,
+     -364.58
+    ],
+    [
+     871.93,
+     -373.02
+    ],
+    [
+     875.73,
+     -373.51
+    ],
+    [
+     875.2,
+     -377.89
+    ]
+   ],
+   "base": 10.25,
+   "top": 19.5,
+   "addr": "Za Motelem 2176",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 878.6,
+  "y": -371.8,
+  "a": 3.0139,
+  "L": 12.97,
+  "W": 12.96
+ },
+ "z": 10.85
+}

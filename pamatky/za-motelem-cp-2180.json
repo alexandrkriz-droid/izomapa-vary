@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Za Motelem 2180",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2105541,
+ "lon": 12.8752719,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "6fe45617"
+ ],
+ "ulice": "Za Motelem",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  952.56,
+  -403.14
+ ],
+ "budovy": [
+  {
+   "oid": "6fe45617-5c1d-4b7a-a985-cf2b30d35f70",
+   "ring": [
+    [
+     950.31,
+     -407.53
+    ],
+    [
+     954.73,
+     -409.48
+    ],
+    [
+     958.2,
+     -401.72
+    ],
+    [
+     949.83,
+     -397.96
+    ],
+    [
+     946.93,
+     -404.56
+    ],
+    [
+     950.88,
+     -406.3
+    ]
+   ],
+   "base": 9.63,
+   "top": 19.67,
+   "addr": "Za Motelem 2180",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 952.28,
+  "y": -403.73,
+  "a": 2.7211,
+  "L": 9.18,
+  "W": 8.54
+ },
+ "z": 10.23
+}

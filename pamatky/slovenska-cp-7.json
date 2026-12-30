@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 7",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2123283,
+ "lon": 12.8756283,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f311be9a"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  977.95,
+  -206.96
+ ],
+ "budovy": [
+  {
+   "oid": "f311be9a-d163-4763-812d-b84fb24e0bcb",
+   "ring": [
+    [
+     975.07,
+     -204.68
+    ],
+    [
+     973.79,
+     -204.52
+    ],
+    [
+     973.41,
+     -209.25
+    ],
+    [
+     982.09,
+     -210.01
+    ],
+    [
+     982.71,
+     -200.82
+    ],
+    [
+     975.5,
+     -200.27
+    ]
+   ],
+   "base": 11.91,
+   "top": 22.3,
+   "addr": "Slovenská 7",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 978.12,
+  "y": -205.07,
+  "a": 1.4906,
+  "L": 9.21,
+  "W": 8.71
+ },
+ "z": 12.51
+}

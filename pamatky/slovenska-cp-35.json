@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 35",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2104197,
+ "lon": 12.8746577,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "a5afe109"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  908.81,
+  -418.0
+ ],
+ "budovy": [
+  {
+   "oid": "a5afe109-de89-4cb9-8b47-0c5c805fb980",
+   "ring": [
+    [
+     914.58,
+     -417.22
+    ],
+    [
+     906.65,
+     -412.58
+    ],
+    [
+     903.03,
+     -418.78
+    ],
+    [
+     906.8,
+     -421.07
+    ],
+    [
+     906.15,
+     -422.18
+    ],
+    [
+     910.22,
+     -424.63
+    ]
+   ],
+   "base": 9.36,
+   "top": 19.22,
+   "addr": "Slovenská 35",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 908.44,
+  "y": -418.61,
+  "a": -0.5294,
+  "L": 9.19,
+  "W": 8.6
+ },
+ "z": 9.96
+}

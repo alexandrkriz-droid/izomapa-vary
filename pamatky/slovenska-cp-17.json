@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 17",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2129176,
+ "lon": 12.8763453,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2fecdb4b"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  1029.02,
+  -141.8
+ ],
+ "budovy": [
+  {
+   "oid": "2fecdb4b-b47c-464e-be7d-3fd9517621ee",
+   "ring": [
+    [
+     1033.54,
+     -137.93
+    ],
+    [
+     1024.29,
+     -138.24
+    ],
+    [
+     1024.49,
+     -145.46
+    ],
+    [
+     1028.94,
+     -145.36
+    ],
+    [
+     1028.92,
+     -146.7
+    ],
+    [
+     1033.79,
+     -146.54
+    ]
+   ],
+   "base": 9.62,
+   "top": 19.33,
+   "addr": "Slovenská 17",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1029.03,
+  "y": -142.38,
+  "a": -3.1126,
+  "L": 9.26,
+  "W": 8.63
+ },
+ "z": 10.22
+}

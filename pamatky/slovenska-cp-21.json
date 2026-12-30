@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 21",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2112338,
+ "lon": 12.8761694,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0f746dfc"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  1016.49,
+  -327.98
+ ],
+ "budovy": [
+  {
+   "oid": "0f746dfc-bd89-4177-aa5f-c0f0cc6700a7",
+   "ring": [
+    [
+     1021.98,
+     -326.71
+    ],
+    [
+     1014.86,
+     -320.87
+    ],
+    [
+     1010.24,
+     -326.47
+    ],
+    [
+     1013.63,
+     -329.25
+    ],
+    [
+     1012.78,
+     -330.27
+    ],
+    [
+     1016.41,
+     -333.24
+    ]
+   ],
+   "base": 9.19,
+   "top": 19.09,
+   "addr": "Slovenská 21",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1015.69,
+  "y": -327.1,
+  "a": -0.6898,
+  "L": 9.21,
+  "W": 8.6
+ },
+ "z": 9.79
+}

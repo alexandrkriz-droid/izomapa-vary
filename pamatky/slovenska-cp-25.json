@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 25",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2109732,
+ "lon": 12.8759152,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "f5c505d0"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  998.38,
+  -356.8
+ ],
+ "budovy": [
+  {
+   "oid": "f5c505d0-342f-415d-bae8-49b9bf0a40e7",
+   "ring": [
+    [
+     998.28,
+     -362.13
+    ],
+    [
+     1003.79,
+     -355.59
+    ],
+    [
+     996.77,
+     -349.72
+    ],
+    [
+     992.12,
+     -355.23
+    ],
+    [
+     995.44,
+     -358.01
+    ],
+    [
+     994.58,
+     -359.03
+    ]
+   ],
+   "base": 9.25,
+   "top": 19.01,
+   "addr": "Slovenská 25",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 997.53,
+  "y": -355.92,
+  "a": 2.4415,
+  "L": 9.16,
+  "W": 8.56
+ },
+ "z": 9.85
+}

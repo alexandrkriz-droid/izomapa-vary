@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 30",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2110043,
+ "lon": 12.8747347,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "261c8d6f"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  914.29,
+  -353.36
+ ],
+ "budovy": [
+  {
+   "oid": "261c8d6f-f0f1-428c-b18d-ec24a791ef5e",
+   "ring": [
+    [
+     919.67,
+     -362.47
+    ],
+    [
+     921.32,
+     -349.69
+    ],
+    [
+     908.39,
+     -348.05
+    ],
+    [
+     907.28,
+     -357.03
+    ],
+    [
+     914.31,
+     -357.93
+    ],
+    [
+     913.81,
+     -361.74
+    ]
+   ],
+   "base": 8.19,
+   "top": 17.15,
+   "addr": "Slovenská 30",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 914.04,
+  "y": -355.27,
+  "a": -0.1262,
+  "L": 13.03,
+  "W": 12.9
+ },
+ "z": 8.79
+}

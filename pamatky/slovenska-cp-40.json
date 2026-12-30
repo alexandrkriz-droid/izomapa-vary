@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Slovenská 40",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2100925,
+ "lon": 12.8739553,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "faba4479"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  858.77,
+  -454.18
+ ],
+ "budovy": [
+  {
+   "oid": "faba4479-8fbc-4314-9ab4-ac10bc1d53f0",
+   "ring": [
+    [
+     856.23,
+     -447.9
+    ],
+    [
+     851.99,
+     -454.66
+    ],
+    [
+     861.16,
+     -460.35
+    ],
+    [
+     865.56,
+     -453.71
+    ],
+    [
+     862.54,
+     -451.86
+    ],
+    [
+     863.67,
+     -450.29
+    ],
+    [
+     860.14,
+     -448.23
+    ],
+    [
+     859.18,
+     -449.75
+    ]
+   ],
+   "base": 10.97,
+   "top": 18.94,
+   "addr": "Slovenská 40",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 859.28,
+  "y": -453.37,
+  "a": 2.5862,
+  "L": 11.03,
+  "W": 9.87
+ },
+ "z": 11.57
+}

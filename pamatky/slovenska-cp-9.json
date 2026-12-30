@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Slovenská 9",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2123008,
+ "lon": 12.875891,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "50449ed7"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  996.66,
+  -210.0
+ ],
+ "budovy": [
+  {
+   "oid": "50449ed7-4ce0-49f2-b250-f461faccf256",
+   "ring": [
+    [
+     994.24,
+     -203.36
+    ],
+    [
+     993.87,
+     -207.67
+    ],
+    [
+     992.54,
+     -207.57
+    ],
+    [
+     992.15,
+     -212.34
+    ],
+    [
+     1000.74,
+     -213.02
+    ],
+    [
+     1001.48,
+     -203.94
+    ]
+   ],
+   "base": 10.71,
+   "top": 21.24,
+   "addr": "Slovenská 9",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 996.81,
+  "y": -208.14,
+  "a": -1.6521,
+  "L": 9.13,
+  "W": 8.62
+ },
+ "z": 11.31
+}

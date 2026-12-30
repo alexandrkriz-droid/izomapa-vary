@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Slovenská 33",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2106438,
+ "lon": 12.874235,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b57aea95"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  878.69,
+  -393.22
+ ],
+ "budovy": [
+  {
+   "oid": "b57aea95-2e21-4626-9ea4-8df9e1a26514",
+   "ring": [
+    [
+     871.38,
+     -387.72
+    ],
+    [
+     873.19,
+     -400.48
+    ],
+    [
+     886.01,
+     -398.73
+    ],
+    [
+     884.2,
+     -385.9
+    ]
+   ],
+   "base": 9.83,
+   "top": 18.84,
+   "addr": "Slovenská 33",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 878.69,
+  "y": -393.22,
+  "a": -1.4306,
+  "L": 12.96,
+  "W": 12.95
+ },
+ "z": 10.43
+}

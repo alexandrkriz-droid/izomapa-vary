@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Za Motelem 2181",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2097554,
+ "lon": 12.8741441,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "6de71072"
+ ],
+ "ulice": "Za Motelem",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  0
+ ],
+ "bod": [
+  872.22,
+  -491.46
+ ],
+ "budovy": [
+  {
+   "oid": "6de71072-1f76-42cc-8854-be40218ebb4a",
+   "ring": [
+    [
+     867.27,
+     -486.29
+    ],
+    [
+     866.27,
+     -495.38
+    ],
+    [
+     877.18,
+     -496.58
+    ],
+    [
+     878.17,
+     -487.53
+    ]
+   ],
+   "base": 12.17,
+   "top": 21.6,
+   "addr": "Za Motelem 2181",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 872.22,
+  "y": -491.44,
+  "a": -0.1096,
+  "L": 10.98,
+  "W": 9.14
+ },
+ "z": 12.77
+}

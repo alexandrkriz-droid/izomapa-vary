@@ -1,0 +1,80 @@
+{
+ "nazev": "dům Slovenská 6",
+ "skupina": "42. várka: Slovenská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2182671,
+ "lon": 12.8857811,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "744f4dea"
+ ],
+ "ulice": "Slovenská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1701.19,
+  449.72
+ ],
+ "budovy": [
+  {
+   "oid": "744f4dea-b60c-4b71-ad58-9c5bb395eb21",
+   "ring": [
+    [
+     1693.52,
+     456.74
+    ],
+    [
+     1691.74,
+     447.9
+    ],
+    [
+     1710.96,
+     444.46
+    ],
+    [
+     1711.63,
+     448.34
+    ],
+    [
+     1711.08,
+     448.44
+    ],
+    [
+     1709.47,
+     450.99
+    ],
+    [
+     1700.23,
+     452.63
+    ],
+    [
+     1698.28,
+     455.77
+    ]
+   ],
+   "base": 18.93,
+   "top": 30.72,
+   "addr": "Slovenská 6",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1702.14,
+  "y": 450.62,
+  "a": 2.9645,
+  "L": 19.53,
+  "W": 9.02
+ },
+ "z": 19.53
+}
