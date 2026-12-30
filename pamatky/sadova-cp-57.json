@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 57",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2253549,
+ "lon": 12.875929,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c452db5d"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  999.37,
+  1233.44
+ ],
+ "budovy": [
+  {
+   "oid": "c452db5d-c6ab-48b2-88bc-83c7c8d624c4",
+   "ring": [
+    [
+     995.98,
+     1224.66
+    ],
+    [
+     1009.96,
+     1230.74
+    ],
+    [
+     1003.53,
+     1243.65
+    ],
+    [
+     988.31,
+     1236.15
+    ]
+   ],
+   "base": 21.03,
+   "top": 44.83,
+   "addr": "Sadová 57",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 999.13,
+  "y": 1233.44,
+  "a": 0.4578,
+  "L": 17.03,
+  "W": 14.42
+ },
+ "z": 21.63
+}

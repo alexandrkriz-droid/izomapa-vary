@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 958",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2259303,
+ "lon": 12.8766438,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4cd43d94"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1050.29,
+  1297.07
+ ],
+ "budovy": [
+  {
+   "oid": "4cd43d94-dbf2-40e0-8642-3e2a523f9f45",
+   "ring": [
+    [
+     1057.18,
+     1290.69
+    ],
+    [
+     1055.34,
+     1305.09
+    ],
+    [
+     1042.76,
+     1303.45
+    ],
+    [
+     1046.04,
+     1289.01
+    ]
+   ],
+   "base": 16.48,
+   "top": 42.17,
+   "addr": "Sadová 958",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1050.0,
+  "y": 1296.96,
+  "a": -1.4412,
+  "L": 14.74,
+  "W": 12.69
+ },
+ "z": 17.08
+}

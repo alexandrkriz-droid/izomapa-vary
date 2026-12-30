@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Sadová 376",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2255578,
+ "lon": 12.8780295,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "1b1c5ff9"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1149.0,
+  1255.88
+ ],
+ "budovy": [
+  {
+   "oid": "1b1c5ff9-6cb8-4e54-8484-f422c7239453",
+   "ring": [
+    [
+     1156.48,
+     1258.12
+    ],
+    [
+     1149.38,
+     1263.42
+    ],
+    [
+     1142.19,
+     1253.48
+    ],
+    [
+     1151.03,
+     1247.15
+    ],
+    [
+     1155.85,
+     1253.64
+    ]
+   ],
+   "base": 16.57,
+   "top": 25.17,
+   "addr": "Sadová 376",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1150.23,
+  "y": 1255.23,
+  "a": 0.9446,
+  "L": 12.27,
+  "W": 10.97
+ },
+ "z": 17.17
+}

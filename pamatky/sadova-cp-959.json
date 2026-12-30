@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Sadová 959",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2257991,
+ "lon": 12.8760355,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "bb5893c2"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1006.95,
+  1282.56
+ ],
+ "budovy": [
+  {
+   "oid": "bb5893c2-dc73-4c9f-b16a-4737c571357d",
+   "ring": [
+    [
+     1017.09,
+     1279.32
+    ],
+    [
+     1010.79,
+     1292.52
+    ],
+    [
+     996.76,
+     1285.79
+    ],
+    [
+     1003.38,
+     1272.44
+    ],
+    [
+     1016.96,
+     1279.02
+    ]
+   ],
+   "base": 20.06,
+   "top": 42.03,
+   "addr": "Sadová 959",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1007.0,
+  "y": 1282.44,
+  "a": 0.4473,
+  "L": 15.56,
+  "W": 14.9
+ },
+ "z": 20.66
+}

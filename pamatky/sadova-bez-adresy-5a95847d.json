@@ -1,0 +1,64 @@
+{
+ "nazev": "dům bez adresy (Sadová)",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2260118,
+ "lon": 12.8766215,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5a95847d"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1048.7,
+  1306.08
+ ],
+ "budovy": [
+  {
+   "oid": "5a95847d-b55d-4ec2-8003-783f939150e3",
+   "ring": [
+    [
+     1055.34,
+     1305.09
+    ],
+    [
+     1054.57,
+     1308.64
+    ],
+    [
+     1042.09,
+     1307.06
+    ],
+    [
+     1042.76,
+     1303.45
+    ]
+   ],
+   "base": 16.48,
+   "top": 25.57,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1048.71,
+  "y": 1306.08,
+  "a": -3.012,
+  "L": 12.88,
+  "W": 3.67
+ },
+ "z": 17.08
+}

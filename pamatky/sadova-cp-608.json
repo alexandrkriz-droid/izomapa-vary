@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 608",
+ "skupina": "43. várka: Sadová, 1. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2265146,
+ "lon": 12.877925,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9ec01494"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1141.55,
+  1361.67
+ ],
+ "budovy": [
+  {
+   "oid": "9ec01494-89e9-4a42-b039-3050d6465c99",
+   "ring": [
+    [
+     1145.41,
+     1348.85
+    ],
+    [
+     1151.37,
+     1357.24
+    ],
+    [
+     1140.47,
+     1366.11
+    ],
+    [
+     1133.88,
+     1357.19
+    ]
+   ],
+   "base": 2.27,
+   "top": 29.5,
+   "addr": "Sadová 608",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1142.89,
+  "y": 1357.51,
+  "a": 2.5154,
+  "L": 14.23,
+  "W": 11.09
+ },
+ "z": 2.87
+}

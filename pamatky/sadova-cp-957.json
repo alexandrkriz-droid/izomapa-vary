@@ -1,0 +1,68 @@
+{
+ "nazev": "dům Sadová 957",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2258589,
+ "lon": 12.8762372,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d0032da8"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1021.32,
+  1289.17
+ ],
+ "budovy": [
+  {
+   "oid": "d0032da8-0499-458b-8858-ea3e2739880d",
+   "ring": [
+    [
+     1027.8,
+     1300.85
+    ],
+    [
+     1010.79,
+     1292.52
+    ],
+    [
+     1017.09,
+     1279.32
+    ],
+    [
+     1017.4,
+     1279.24
+    ],
+    [
+     1030.96,
+     1285.83
+    ]
+   ],
+   "base": 19.04,
+   "top": 39.32,
+   "addr": "Sadová 957",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1022.49,
+  "y": 1289.99,
+  "a": -2.6892,
+  "L": 19.04,
+  "W": 14.89
+ },
+ "z": 19.64
+}

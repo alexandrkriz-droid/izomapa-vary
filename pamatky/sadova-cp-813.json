@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 813",
+ "skupina": "43. várka: Sadová, 1. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2266479,
+ "lon": 12.8781462,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ad8de047"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1157.31,
+  1376.41
+ ],
+ "budovy": [
+  {
+   "oid": "ad8de047-6052-40c2-9527-a78ee74e47a1",
+   "ring": [
+    [
+     1155.37,
+     1385.02
+    ],
+    [
+     1148.68,
+     1375.99
+    ],
+    [
+     1159.16,
+     1367.82
+    ],
+    [
+     1165.95,
+     1376.83
+    ]
+   ],
+   "base": -2.27,
+   "top": 26.93,
+   "addr": "Sadová 813",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1157.26,
+  "y": 1376.42,
+  "a": -0.6587,
+  "L": 13.53,
+  "W": 11.28
+ },
+ "z": -1.67
+}

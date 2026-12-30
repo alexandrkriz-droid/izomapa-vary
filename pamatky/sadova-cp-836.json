@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 836",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2254167,
+ "lon": 12.8771945,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "b26ddb20"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1089.52,
+  1240.28
+ ],
+ "budovy": [
+  {
+   "oid": "b26ddb20-e5c7-4fb4-a7ec-0c8e1a07bcd9",
+   "ring": [
+    [
+     1096.71,
+     1245.14
+    ],
+    [
+     1083.01,
+     1246.19
+    ],
+    [
+     1082.19,
+     1235.41
+    ],
+    [
+     1096.18,
+     1234.3
+    ]
+   ],
+   "base": 18.02,
+   "top": 37.4,
+   "addr": "Sadová 836",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1089.6,
+  "y": 1240.25,
+  "a": -0.0765,
+  "L": 14.04,
+  "W": 10.85
+ },
+ "z": 18.62
+}

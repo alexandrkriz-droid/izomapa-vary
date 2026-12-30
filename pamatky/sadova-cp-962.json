@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 962",
+ "skupina": "44. várka: Sadová, 2. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2256506,
+ "lon": 12.8755744,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "796cb2f6"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  974.11,
+  1266.14
+ ],
+ "budovy": [
+  {
+   "oid": "796cb2f6-2942-4e37-aa86-76c97d7b13b5",
+   "ring": [
+    [
+     973.29,
+     1257.64
+    ],
+    [
+     982.98,
+     1262.48
+    ],
+    [
+     976.54,
+     1275.95
+    ],
+    [
+     964.26,
+     1269.79
+    ]
+   ],
+   "base": 23.28,
+   "top": 36.21,
+   "addr": "Sadová 962",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 973.75,
+  "y": 1266.2,
+  "a": -1.1058,
+  "L": 14.93,
+  "W": 13.74
+ },
+ "z": 23.88
+}

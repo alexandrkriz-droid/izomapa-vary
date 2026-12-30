@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 785",
+ "skupina": "43. várka: Sadová, 1. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2261474,
+ "lon": 12.8775659,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5a05b246"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1115.97,
+  1321.07
+ ],
+ "budovy": [
+  {
+   "oid": "5a05b246-293a-451b-91c7-6aef2e44d1d6",
+   "ring": [
+    [
+     1126.37,
+     1322.93
+    ],
+    [
+     1114.66,
+     1331.41
+    ],
+    [
+     1105.57,
+     1319.21
+    ],
+    [
+     1117.25,
+     1310.61
+    ]
+   ],
+   "base": 9.24,
+   "top": 37.4,
+   "addr": "Sadová 785",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1115.97,
+  "y": 1321.07,
+  "a": -2.208,
+  "L": 15.37,
+  "W": 14.5
+ },
+ "z": 9.84
+}

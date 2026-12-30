@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Sadová 815",
+ "skupina": "43. várka: Sadová, 1. část",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2267331,
+ "lon": 12.8782457,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "007986b4"
+ ],
+ "ulice": "Sadová",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  1
+ ],
+ "bod": [
+  1164.4,
+  1385.83
+ ],
+ "budovy": [
+  {
+   "oid": "007986b4-4e25-40ff-8028-fdf3eecc9f9c",
+   "ring": [
+    [
+     1173.43,
+     1386.64
+    ],
+    [
+     1162.8,
+     1394.76
+    ],
+    [
+     1155.37,
+     1385.02
+    ],
+    [
+     1165.95,
+     1376.83
+    ]
+   ],
+   "base": -4.29,
+   "top": 25.41,
+   "addr": "Sadová 815",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1164.38,
+  "y": 1385.8,
+  "a": -0.6523,
+  "L": 13.39,
+  "W": 12.34
+ },
+ "z": -3.69
+}

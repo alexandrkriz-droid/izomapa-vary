@@ -78,6 +78,8 @@ ROOF_COOL = [(120, 135, 150), (102, 116, 131), (89, 107, 126), (70, 84, 100), (1
 
 # tašky na slunci i ve stínu: v zalesněných čtvercích je jich málo a median cut je vypustil, střechy pak šedly do hněda (kolonie Slovenská)
 ROOF_WARM = [(170, 92, 63), (167, 85, 63), (155, 77, 57), (140, 58, 42), (127, 59, 43), (105, 46, 34), (76, 30, 35), (62, 25, 29)]
+# zelený měděný plech (patina): bez slotů zešedne na modrošedou, viz hotel Sadová 2026
+ROOF_PATINA = [(122, 163, 147), (110, 147, 132), (92, 124, 111), (68, 92, 84)]
 
 
 # ruční povrchy (plaza, plaza2, deck) ve světle a stínu, léto a zima: vzácné barvy by median cut sloučil s béžovou.
@@ -87,13 +89,13 @@ SURFACES_WINTER = [(197, 201, 208), (134, 143, 166), (210, 214, 220), (143, 152,
 
 
 def palette_with_water(sample, colors):
-    zaklad = colors - 1 - 3 * len(WATER + ROOF_COOL) - len(ROOF_WARM)
+    zaklad = colors - 1 - 3 * len(WATER + ROOF_COOL) - len(ROOF_WARM + ROOF_PATINA)
     q = sample.quantize(colors=zaklad, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     p = q.getpalette()[:3 * zaklad]
     for r, g, b in WATER + ROOF_COOL:
         for k in (1.0, 0.8, 0.66):         # stupně osvětlení terénu ve stínu
             p += [int(r * k), int(g * k), int(b * k)]
-    for c in ROOF_WARM: p += list(c)
+    for c in ROOF_WARM + ROOF_PATINA: p += list(c)
     im = Image.new('P', (1, 1)); im.putpalette(p + [0] * (768 - len(p)))
     return im
 
@@ -118,7 +120,7 @@ def quant_alpha(rgba, colors, pal=None, keep=()):
 
 
 def build_alpha(variant, chunk, img, info):
-    colors = 64 if variant == 'lights' else 160 + 3 * len(ROOF_COOL) + len(ROOF_WARM)       # sloty navíc: ostatní barvy mapy se neposunou
+    colors = 64 if variant == 'lights' else 160 + 3 * len(ROOF_COOL) + len(ROOF_WARM + ROOF_PATINA)       # sloty navíc: ostatní barvy mapy se neposunou
     sample = img.convert('RGB').resize((img.width // 3, img.height // 3), Image.Resampling.NEAREST)
     pal = palette_with_water(sample, colors) if variant != 'lights' else sample.quantize(colors=colors - 1, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     keep = () if variant == 'lights' else SURFACES_WINTER if variant == 'winter' else SURFACES
