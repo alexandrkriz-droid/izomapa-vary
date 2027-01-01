@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Nová louka 284",
+ "skupina": "45. várka: Nová louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2208222,
+ "lon": 12.8809927,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "bb87a4ba"
+ ],
+ "ulice": "Nová louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1360.08,
+  732.24
+ ],
+ "budovy": [
+  {
+   "oid": "bb87a4ba-f150-4857-8960-dd4b3b7d1a40",
+   "ring": [
+    [
+     1357.48,
+     724.8
+    ],
+    [
+     1367.49,
+     725.69
+    ],
+    [
+     1361.86,
+     742.6
+    ],
+    [
+     1352.55,
+     738.79
+    ]
+   ],
+   "base": -0.42,
+   "top": 27.58,
+   "addr": "Nová louka 284",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1359.91,
+  "y": 732.56,
+  "a": -1.2494,
+  "L": 17.82,
+  "W": 10.04
+ },
+ "z": 0.18
+}

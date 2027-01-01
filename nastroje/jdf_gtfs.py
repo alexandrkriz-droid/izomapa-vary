@@ -126,7 +126,7 @@ for lic, vv in sorted(verze.items()):
     vv.sort(key=lambda v: v[0])
     for i, (od, do, f) in enumerate(vv):
         kon = min(do, DO, (vv[i + 1][0] - dt.timedelta(days=1)) if i + 1 < len(vv) else DO)
-        zac = max(od, DNES - dt.timedelta(days=1))
+        zac = max(od, DNES - dt.timedelta(days=int(os.environ.get("JDF_ZPET", 1))))   # JDF_ZPET=0: bez včerejška (po výměně řádu)
         if zac > kon: continue
         zz = zipfile.ZipFile(io.BytesIO(z.read(f)))
         lin = rows(zz, 'Linky.txt')[0]

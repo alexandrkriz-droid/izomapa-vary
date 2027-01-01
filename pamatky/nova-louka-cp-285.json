@@ -1,0 +1,76 @@
+{
+ "nazev": "dům Nová louka 285",
+ "skupina": "45. várka: Nová louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2208032,
+ "lon": 12.8808399,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4bf74ae5"
+ ],
+ "ulice": "Nová louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1349.2,
+  730.14
+ ],
+ "budovy": [
+  {
+   "oid": "4bf74ae5-90fd-4bb6-b4ab-44d726cea1a7",
+   "ring": [
+    [
+     1357.58,
+     718.07
+    ],
+    [
+     1359.06,
+     719.99
+    ],
+    [
+     1352.55,
+     738.79
+    ],
+    [
+     1340.42,
+     733.82
+    ],
+    [
+     1346.33,
+     724.87
+    ],
+    [
+     1350.27,
+     726.46
+    ],
+    [
+     1353.52,
+     716.74
+    ]
+   ],
+   "base": -0.48,
+   "top": 18.32,
+   "addr": "Nová louka 285",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1350.48,
+  "y": 726.55,
+  "a": -1.1819,
+  "L": 21.08,
+  "W": 13.11
+ },
+ "z": 0.12
+}

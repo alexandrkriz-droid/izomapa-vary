@@ -1,0 +1,76 @@
+{
+ "nazev": "dům Nová louka 300",
+ "skupina": "45. várka: Nová louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2200988,
+ "lon": 12.8793791,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "25f9cabc"
+ ],
+ "ulice": "Nová louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1245.14,
+  652.25
+ ],
+ "budovy": [
+  {
+   "oid": "25f9cabc-2c04-4767-ac6c-2922c463c459",
+   "ring": [
+    [
+     1243.34,
+     655.15
+    ],
+    [
+     1243.8,
+     654.75
+    ],
+    [
+     1242.99,
+     648.8
+    ],
+    [
+     1242.46,
+     648.56
+    ],
+    [
+     1243.96,
+     644.64
+    ],
+    [
+     1249.21,
+     649.75
+    ],
+    [
+     1243.66,
+     655.55
+    ]
+   ],
+   "base": -0.57,
+   "top": 17.03,
+   "addr": "Nová louka 300",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1243.81,
+  "y": 650.1,
+  "a": -0.8074,
+  "L": 8.09,
+  "W": 7.33
+ },
+ "z": 0.03
+}

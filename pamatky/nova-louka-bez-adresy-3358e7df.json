@@ -1,0 +1,72 @@
+{
+ "nazev": "dům bez adresy (Nová louka)",
+ "skupina": "45. várka: Nová louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2206437,
+ "lon": 12.8811882,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "3358e7df"
+ ],
+ "ulice": "Nová louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1374.01,
+  712.51
+ ],
+ "budovy": [
+  {
+   "oid": "3358e7df-3343-4d1c-879e-bc7402ecac86",
+   "ring": [
+    [
+     1384.85,
+     718.07
+    ],
+    [
+     1380.31,
+     718.8
+    ],
+    [
+     1364.39,
+     720.42
+    ],
+    [
+     1363.6,
+     711.75
+    ],
+    [
+     1370.98,
+     705.96
+    ],
+    [
+     1385.91,
+     713.27
+    ]
+   ],
+   "base": 0.9,
+   "top": 23.58,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1374.71,
+  "y": 712.48,
+  "a": -0.1014,
+  "L": 22.13,
+  "W": 13.72
+ },
+ "z": 1.5
+}

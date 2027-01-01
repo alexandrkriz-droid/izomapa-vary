@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Nová louka 493",
+ "skupina": "45. várka: Nová louka",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2201636,
+ "lon": 12.8794437,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "bdd76605"
+ ],
+ "ulice": "Nová louka",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1249.74,
+  659.42
+ ],
+ "budovy": [
+  {
+   "oid": "bdd76605-e504-4b44-bb19-6d881a8b96ba",
+   "ring": [
+    [
+     1256.11,
+     655.52
+    ],
+    [
+     1249.6,
+     663.28
+    ],
+    [
+     1243.66,
+     655.55
+    ],
+    [
+     1249.21,
+     649.75
+    ]
+   ],
+   "base": -0.57,
+   "top": 18.94,
+   "addr": "Nová louka 493",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1249.21,
+  "y": 656.34,
+  "a": -0.8728,
+  "L": 10.13,
+  "W": 9.52
+ },
+ "z": 0.03
+}
