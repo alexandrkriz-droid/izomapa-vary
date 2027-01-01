@@ -1,6 +1,7 @@
 // Cloudflare Pages Function: aircraft near the map from adsb.lol (ODbL, no key).
 // Browsers cannot call adsb.lol or OpenSky directly (no CORS for other origins), so the map asks this endpoint.
 // Query: lamin, lamax, lomin, lomax (the box the map sends); answer is cached for 15 s for all visitors.
+const WEDOS = 'https://letadla.alexkriz.cz/';                // outputs/izomapa-vary/letadla-wedos; pevně okolí Karlových Varů
 export async function onRequest({ request }) {
   const q = new URL(request.url).searchParams;
   const n = (k) => Number.parseFloat(q.get(k));
@@ -12,11 +13,11 @@ export async function onRequest({ request }) {
   const staleKey = new Request(src + '#stale');                 // poslední dobrá odpověď na 10 min (adsb.lol občas odmítne)
   let r = await cache.match(key);
   if (!r) {
-    let up = null;                                             // adsb.lol asi polovinu dotazů z Cloudflare odmítne -> až 3 pokusy hned za sebou
-    for (const cekat of [0, 300, 700]) {
-      if (cekat) await new Promise((ok) => setTimeout(ok, cekat));
-      try { up = await fetch(src, { headers: { 'user-agent': 'izomapa' }, signal: AbortSignal.timeout(1100) }); } catch { up = null; }
-      if (up && up.ok) break;
+    let up = null;                                             // nejdřív prostředník na Wedosu (vlastní adresa, adsb.lol ho neomezuje), pak adsb.lol přímo (z Cloudflare často 429)
+    for (const url of [WEDOS, src]) {
+      try { up = await fetch(url, { headers: { 'user-agent': 'izomapa' }, signal: AbortSignal.timeout(url === WEDOS ? 2500 : 1500) }); } catch { up = null; }
+      if (up && up.ok && (up.headers.get('content-type') || '').includes('json')) break;
+      up = null;
     }
     if (!up || !up.ok) {
       const stale = await cache.match(staleKey);   // prohlížeči bez ukládání: stará kopie se nesmí držet 10 minut (letadla skákala zpátky)
@@ -24,7 +25,7 @@ export async function onRequest({ request }) {
       return new Response('{"ac":[]}', { status: 502, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-zdroj': String(up ? up.status : 'chyba') } });
     }
     const body = await up.text(), ct = 'application/json; charset=utf-8';
-    r = new Response(body, { headers: { 'content-type': ct, 'cache-control': 'public, max-age=15' } });
+    r = new Response(body, { headers: { 'content-type': ct, 'cache-control': 'public, max-age=15', 'x-zdroj': up.url.startsWith(WEDOS) ? 'wedos' : 'primo' } });
     await cache.put(key, r.clone());
     await cache.put(staleKey, new Response(body, { headers: { 'content-type': ct, 'cache-control': 'public, max-age=600' } }));
   }
