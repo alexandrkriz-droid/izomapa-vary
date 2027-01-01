@@ -223,7 +223,7 @@ export function makeKit(H, M) {
       for (let i = 0; i < n; i++) {
         if (o.vynech && o.vynech.includes(i)) continue;
         const u = (o.pozice ? o.pozice[i] : u0 + i * sp), a = u - w / 2, b = u + w / 2;
-        const glow = hash(F.x + u * 3.1 + ri * 7.7, F.y + h0) < sv ? 0.55 : 0, awg = [glow, 1, 0, 0];
+        const hg = hash(F.x + u * 3.1 + ri * 7.7, F.y + h0), svn = sv >= 1 ? 1 : Math.min(0.85, sv * 1.4), glow = hg < svn ? 0.78 + 0.22 * (hg / svn) : 0, awg = [glow, 1, 0, 0];   // noc: jas a podíl oken jako u obecných domů
         K.quad('X', F, P(a, h0, od), P(b, h0, od), P(b, h1, od), P(a, h1, od), SK, awg);
         let top = h1;
         if (o.oblouk) {                                                        // záklenek
