@@ -252,7 +252,7 @@
     try {
       const r = await fetch(`api/flights?lamin=${lamin}&lamax=${lamax}&lomin=${lomin}&lomax=${lomax}`, { signal: AbortSignal.timeout(4500), cache: 'no-store' });
       if (r.status === 404) { PLANES.off = true; return; }
-      if (!r.ok) { PLANES.lastFetch -= 15000; return; }   // výpadek zdroje: zkusit znovu za 5 s, ne za 20
+      if (!r.ok) { PLANES.lastFetch -= PLANES.list.size ? 15000 : 17500; return; }   // výpadek zdroje: znovu za 5 s (prázdná obloha za 2,5 s), ne za 20
       const incoming = parseFlightData(await r.json());
       if (incoming && incoming.length) applyIncomingFlights(incoming);
     } catch { PLANES.lastFetch -= 15000; }
