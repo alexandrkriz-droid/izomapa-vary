@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Moravská 185",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2221738,
+ "lon": 12.8857747,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "bd78ca75"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1700.73,
+  881.69
+ ],
+ "budovy": [
+  {
+   "oid": "bd78ca75-bcaf-42ff-850c-d7fcdbe9bc35",
+   "ring": [
+    [
+     1701.67,
+     876.11
+    ],
+    [
+     1706.23,
+     883.5
+    ],
+    [
+     1702.14,
+     886.04
+    ],
+    [
+     1703.36,
+     887.91
+    ],
+    [
+     1700.76,
+     889.44
+    ],
+    [
+     1695.33,
+     879.9
+    ]
+   ],
+   "base": 24.14,
+   "top": 44.72,
+   "addr": "Moravská 185",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1701.27,
+  "y": 882.75,
+  "a": 1.032,
+  "L": 11.0,
+  "W": 7.74
+ },
+ "z": 24.74
+}

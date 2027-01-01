@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Moravská 181",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2225545,
+ "lon": 12.885436,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "58969c69"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1676.61,
+  923.79
+ ],
+ "budovy": [
+  {
+   "oid": "58969c69-cbf6-42c8-811c-e1b53f0d15fc",
+   "ring": [
+    [
+     1683.09,
+     921.37
+    ],
+    [
+     1675.58,
+     926.22
+    ],
+    [
+     1672.12,
+     921.3
+    ],
+    [
+     1678.86,
+     916.87
+    ]
+   ],
+   "base": 19.38,
+   "top": 26.28,
+   "addr": "Moravská 181",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1677.6,
+  "y": 921.34,
+  "a": 2.5601,
+  "L": 9.13,
+  "W": 6.08
+ },
+ "z": 19.98
+}

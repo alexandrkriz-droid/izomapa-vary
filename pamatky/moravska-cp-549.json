@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Moravská 549",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2222529,
+ "lon": 12.8858526,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "0e2b08f0"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1706.28,
+  890.44
+ ],
+ "budovy": [
+  {
+   "oid": "0e2b08f0-bc63-4095-823c-4e25732f9dd3",
+   "ring": [
+    [
+     1713.19,
+     894.62
+    ],
+    [
+     1705.36,
+     897.03
+    ],
+    [
+     1701.24,
+     889.2
+    ],
+    [
+     1706.72,
+     886.02
+    ],
+    [
+     1708.8,
+     885.21
+    ],
+    [
+     1711.11,
+     891.69
+    ]
+   ],
+   "base": 24.62,
+   "top": 31.83,
+   "addr": "Moravská 549",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1707.1,
+  "y": 891.65,
+  "a": -2.0073,
+  "L": 10.53,
+  "W": 8.54
+ },
+ "z": 25.22
+}

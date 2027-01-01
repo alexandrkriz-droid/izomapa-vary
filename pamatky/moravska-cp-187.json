@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Moravská 187",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2221137,
+ "lon": 12.8859803,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ec78b705"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1715.38,
+  875.05
+ ],
+ "budovy": [
+  {
+   "oid": "ec78b705-549d-476a-b68e-3d9e03a374aa",
+   "ring": [
+    [
+     1717.93,
+     879.32
+    ],
+    [
+     1715.0,
+     881.04
+    ],
+    [
+     1709.17,
+     871.63
+    ],
+    [
+     1715.22,
+     868.17
+    ],
+    [
+     1721.58,
+     878.47
+    ],
+    [
+     1719.71,
+     879.76
+    ]
+   ],
+   "base": 26.44,
+   "top": 42.95,
+   "addr": "Moravská 187",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1715.41,
+  "y": 875.1,
+  "a": -2.124,
+  "L": 12.46,
+  "W": 6.97
+ },
+ "z": 27.04
+}

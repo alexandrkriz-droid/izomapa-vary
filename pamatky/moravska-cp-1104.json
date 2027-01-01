@@ -1,0 +1,76 @@
+{
+ "nazev": "dům Moravská 1104",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2215255,
+ "lon": 12.8890141,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "c14177e6"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1931.49,
+  810.01
+ ],
+ "budovy": [
+  {
+   "oid": "c14177e6-9711-4cd3-8708-8ec66764e8e7",
+   "ring": [
+    [
+     1928.94,
+     813.48
+    ],
+    [
+     1926.3,
+     814.21
+    ],
+    [
+     1923.59,
+     804.32
+    ],
+    [
+     1929.37,
+     802.72
+    ],
+    [
+     1936.89,
+     806.54
+    ],
+    [
+     1940.26,
+     818.75
+    ],
+    [
+     1931.31,
+     821.39
+    ]
+   ],
+   "base": 53.46,
+   "top": 71.11,
+   "addr": "Moravská 1104",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1931.94,
+  "y": 811.61,
+  "a": -1.8401,
+  "L": 18.51,
+  "W": 12.25
+ },
+ "z": 54.06
+}

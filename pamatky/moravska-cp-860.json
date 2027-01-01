@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Moravská 860",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2218594,
+ "lon": 12.8891121,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "308581d2"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1938.48,
+  846.93
+ ],
+ "budovy": [
+  {
+   "oid": "308581d2-4fba-4110-b8c4-b9042ebcdfd6",
+   "ring": [
+    [
+     1932.1,
+     850.86
+    ],
+    [
+     1933.49,
+     842.99
+    ],
+    [
+     1930.01,
+     842.22
+    ],
+    [
+     1930.95,
+     836.98
+    ],
+    [
+     1945.51,
+     838.98
+    ],
+    [
+     1943.23,
+     852.33
+    ]
+   ],
+   "base": 54.3,
+   "top": 62.05,
+   "addr": "Moravská 860",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1937.2,
+  "y": 844.7,
+  "a": -3.0051,
+  "L": 14.91,
+  "W": 13.59
+ },
+ "z": 54.9
+}

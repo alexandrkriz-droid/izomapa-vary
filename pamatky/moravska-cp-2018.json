@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Moravská 2018",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2220413,
+ "lon": 12.8833914,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "7c2c1d6d"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1530.96,
+  867.04
+ ],
+ "budovy": [
+  {
+   "oid": "7c2c1d6d-6211-47cf-b832-519dc70e1941",
+   "ring": [
+    [
+     1515.86,
+     869.37
+    ],
+    [
+     1536.19,
+     850.66
+    ],
+    [
+     1546.88,
+     862.49
+    ],
+    [
+     1545.67,
+     863.61
+    ],
+    [
+     1546.54,
+     864.72
+    ],
+    [
+     1526.16,
+     880.49
+    ]
+   ],
+   "base": 4.09,
+   "top": 20.58,
+   "addr": "Moravská 2018",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1531.9,
+  "y": 866.4,
+  "a": 2.3977,
+  "L": 27.63,
+  "W": 17.35
+ },
+ "z": 4.69
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům bez adresy (Moravská)",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2217945,
+ "lon": 12.8889026,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d190d76a"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1923.55,
+  839.75
+ ],
+ "budovy": [
+  {
+   "oid": "d190d76a-a1fd-4044-8f5a-e438856fdf76",
+   "ring": [
+    [
+     1926.79,
+     835.83
+    ],
+    [
+     1924.65,
+     844.9
+    ],
+    [
+     1920.09,
+     843.68
+    ],
+    [
+     1922.62,
+     835.1
+    ]
+   ],
+   "base": 53.57,
+   "top": 73.52,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1923.42,
+  "y": 839.82,
+  "a": -1.3391,
+  "L": 9.32,
+  "W": 4.72
+ },
+ "z": 54.17
+}

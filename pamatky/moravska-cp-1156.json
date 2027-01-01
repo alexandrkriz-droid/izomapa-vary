@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Moravská 1156",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2220521,
+ "lon": 12.8880904,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "af6a4c05"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1865.69,
+  868.24
+ ],
+ "budovy": [
+  {
+   "oid": "af6a4c05-9da1-4afa-989e-b24b03f83db0",
+   "ring": [
+    [
+     1870.96,
+     873.32
+    ],
+    [
+     1858.53,
+     872.75
+    ],
+    [
+     1861.1,
+     861.26
+    ],
+    [
+     1872.65,
+     863.73
+    ]
+   ],
+   "base": 46.45,
+   "top": 67.45,
+   "addr": "Moravská 1156",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1865.76,
+  "y": 868.28,
+  "a": -2.9309,
+  "L": 12.27,
+  "W": 11.77
+ },
+ "z": 47.05
+}

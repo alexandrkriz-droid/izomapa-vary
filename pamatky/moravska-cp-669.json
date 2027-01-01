@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Moravská 669",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2221019,
+ "lon": 12.888528,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "cd1bed00"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1896.87,
+  873.74
+ ],
+ "budovy": [
+  {
+   "oid": "cd1bed00-e80d-4290-bb9b-cbc9be905bdb",
+   "ring": [
+    [
+     1900.55,
+     879.3
+    ],
+    [
+     1891.42,
+     877.45
+    ],
+    [
+     1893.14,
+     868.07
+    ],
+    [
+     1902.37,
+     870.05
+    ]
+   ],
+   "base": 51.29,
+   "top": 64.56,
+   "addr": "Moravská 669",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1896.85,
+  "y": 873.69,
+  "a": -1.3765,
+  "L": 9.59,
+  "W": 9.44
+ },
+ "z": 51.89
+}

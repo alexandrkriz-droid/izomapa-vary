@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Moravská 1228",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2220371,
+ "lon": 12.8879264,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9e903252"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1854.01,
+  866.58
+ ],
+ "budovy": [
+  {
+   "oid": "9e903252-251f-4358-a8d0-b30bc27478b2",
+   "ring": [
+    [
+     1858.53,
+     872.75
+    ],
+    [
+     1847.04,
+     871.89
+    ],
+    [
+     1849.67,
+     858.88
+    ],
+    [
+     1861.1,
+     861.26
+    ]
+   ],
+   "base": 44.66,
+   "top": 65.77,
+   "addr": "Moravská 1228",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1854.08,
+  "y": 866.54,
+  "a": 1.7703,
+  "L": 13.27,
+  "W": 11.67
+ },
+ "z": 45.26
+}

@@ -1,0 +1,68 @@
+{
+ "nazev": "dům bez adresy (Petra Velikého)",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.225031,
+ "lon": 12.8773765,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4451c29a"
+ ],
+ "ulice": "Petra Velikého",
+ "jednodussi": true,
+ "ctverec": [
+  0,
+  1
+ ],
+ "bod": [
+  1102.48,
+  1197.63
+ ],
+ "budovy": [
+  {
+   "oid": "4451c29a-0787-4086-b941-f8dfa5400bf8",
+   "ring": [
+    [
+     1107.43,
+     1195.19
+    ],
+    [
+     1107.08,
+     1201.39
+    ],
+    [
+     1097.6,
+     1200.06
+    ],
+    [
+     1097.74,
+     1194.86
+    ],
+    [
+     1099.81,
+     1193.2
+    ]
+   ],
+   "base": 24.27,
+   "top": 34.39,
+   "addr": null,
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1102.54,
+  "y": 1197.17,
+  "a": 0.1394,
+  "L": 10.16,
+  "W": 7.1
+ },
+ "z": 24.87
+}

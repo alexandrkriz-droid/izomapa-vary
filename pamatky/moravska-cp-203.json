@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Moravská 203",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2218333,
+ "lon": 12.8861801,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d64873cc"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1729.61,
+  844.04
+ ],
+ "budovy": [
+  {
+   "oid": "d64873cc-e7e1-4fb9-ab9f-0310d240ba53",
+   "ring": [
+    [
+     1723.96,
+     852.17
+    ],
+    [
+     1719.56,
+     842.0
+    ],
+    [
+     1731.96,
+     836.93
+    ],
+    [
+     1731.95,
+     835.69
+    ],
+    [
+     1738.42,
+     835.64
+    ],
+    [
+     1738.87,
+     846.1
+    ]
+   ],
+   "base": 29.17,
+   "top": 46.69,
+   "addr": "Moravská 203",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1730.63,
+  "y": 842.84,
+  "a": -0.3866,
+  "L": 19.87,
+  "W": 12.25
+ },
+ "z": 29.77
+}

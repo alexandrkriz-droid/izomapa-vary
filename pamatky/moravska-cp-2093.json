@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Moravská 2093",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2223333,
+ "lon": 12.8846899,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9ed3e854"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1623.46,
+  899.33
+ ],
+ "budovy": [
+  {
+   "oid": "9ed3e854-3b97-4612-a965-8e927f78fe18",
+   "ring": [
+    [
+     1641.77,
+     895.82
+    ],
+    [
+     1613.19,
+     915.56
+    ],
+    [
+     1607.76,
+     909.13
+    ],
+    [
+     1605.11,
+     902.84
+    ],
+    [
+     1634.63,
+     882.6
+    ],
+    [
+     1642.14,
+     893.46
+    ]
+   ],
+   "base": 10.71,
+   "top": 31.34,
+   "addr": "Moravská 2093",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1623.54,
+  "y": 899.26,
+  "a": -0.6045,
+  "L": 37.19,
+  "W": 15.06
+ },
+ "z": 11.31
+}

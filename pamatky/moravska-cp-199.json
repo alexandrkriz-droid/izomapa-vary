@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Moravská 199",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.222066,
+ "lon": 12.8882567,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "cf2c1ce8"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1877.54,
+  869.78
+ ],
+ "budovy": [
+  {
+   "oid": "cf2c1ce8-cef3-4cd6-b97c-389e45fab479",
+   "ring": [
+    [
+     1872.65,
+     863.73
+    ],
+    [
+     1884.29,
+     866.24
+    ],
+    [
+     1882.17,
+     875.64
+    ],
+    [
+     1870.96,
+     873.32
+    ]
+   ],
+   "base": 48.37,
+   "top": 69.3,
+   "addr": "Moravská 199",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1877.44,
+  "y": 869.74,
+  "a": -2.9292,
+  "L": 11.91,
+  "W": 9.73
+ },
+ "z": 48.97
+}

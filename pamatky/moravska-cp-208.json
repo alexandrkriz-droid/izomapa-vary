@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Moravská 208",
+ "skupina": "46. várka: Petra Velikého a Moravská",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2220848,
+ "lon": 12.8883998,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "30a508c7"
+ ],
+ "ulice": "Moravská",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1887.73,
+  871.85
+ ],
+ "budovy": [
+  {
+   "oid": "30a508c7-2216-42b1-996d-c55c5f54947b",
+   "ring": [
+    [
+     1891.42,
+     877.45
+    ],
+    [
+     1882.17,
+     875.64
+    ],
+    [
+     1884.29,
+     866.24
+    ],
+    [
+     1893.14,
+     868.07
+    ]
+   ],
+   "base": 50.03,
+   "top": 63.41,
+   "addr": "Moravská 208",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1887.72,
+  "y": 871.82,
+  "a": -1.3776,
+  "L": 9.63,
+  "W": 9.43
+ },
+ "z": 50.63
+}
