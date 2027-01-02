@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 877",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2233481,
+ "lon": 12.8886284,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "ed23a0d5"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1904.02,
+  1011.54
+ ],
+ "budovy": [
+  {
+   "oid": "ed23a0d5-ea8f-43c0-8ede-c2759b6e6755",
+   "ring": [
+    [
+     1908.16,
+     1018.18
+    ],
+    [
+     1897.99,
+     1016.08
+    ],
+    [
+     1899.04,
+     1004.66
+    ],
+    [
+     1910.64,
+     1007.01
+    ]
+   ],
+   "base": 54.84,
+   "top": 70.12,
+   "addr": "Kolmá 877",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1903.7,
+  "y": 1011.44,
+  "a": -2.9417,
+  "L": 11.84,
+  "W": 11.44
+ },
+ "z": 55.44
+}

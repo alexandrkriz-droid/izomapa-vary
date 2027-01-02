@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Kolmá 857",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2226917,
+ "lon": 12.8851675,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "5a3f65f8"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1657.48,
+  938.96
+ ],
+ "budovy": [
+  {
+   "oid": "5a3f65f8-aee5-4762-a83a-ef9163ed9fb3",
+   "ring": [
+    [
+     1662.77,
+     934.1
+    ],
+    [
+     1659.62,
+     944.71
+    ],
+    [
+     1652.47,
+     941.5
+    ],
+    [
+     1654.92,
+     936.15
+    ],
+    [
+     1655.51,
+     936.43
+    ],
+    [
+     1657.37,
+     931.91
+    ]
+   ],
+   "base": 15.73,
+   "top": 30.05,
+   "addr": "Kolmá 857",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1658.29,
+  "y": 938.1,
+  "a": -1.1488,
+  "L": 10.97,
+  "W": 7.84
+ },
+ "z": 16.33
+}

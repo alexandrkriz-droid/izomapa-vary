@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 824",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2232685,
+ "lon": 12.8875103,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "830dde31"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1824.37,
+  1002.74
+ ],
+ "budovy": [
+  {
+   "oid": "830dde31-1624-4a8c-b7fa-03e394cab9c4",
+   "ring": [
+    [
+     1818.34,
+     1007.99
+    ],
+    [
+     1820.64,
+     996.82
+    ],
+    [
+     1830.09,
+     997.5
+    ],
+    [
+     1828.44,
+     1008.79
+    ]
+   ],
+   "base": 41.38,
+   "top": 56.49,
+   "addr": "Kolmá 824",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1824.21,
+  "y": 1002.74,
+  "a": -1.4257,
+  "L": 12.08,
+  "W": 10.11
+ },
+ "z": 41.98
+}

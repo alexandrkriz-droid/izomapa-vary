@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 788",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2233029,
+ "lon": 12.8880932,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "3ca9fbb9"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1865.89,
+  1006.54
+ ],
+ "budovy": [
+  {
+   "oid": "3ca9fbb9-3c33-438b-ad0c-1f5a79f74075",
+   "ring": [
+    [
+     1870.92,
+     1001.77
+    ],
+    [
+     1870.08,
+     1012.16
+    ],
+    [
+     1860.84,
+     1011.31
+    ],
+    [
+     1861.73,
+     1000.87
+    ]
+   ],
+   "base": 48.18,
+   "top": 65.32,
+   "addr": "Kolmá 788",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1865.91,
+  "y": 1006.51,
+  "a": 1.6558,
+  "L": 10.54,
+  "W": 9.28
+ },
+ "z": 48.78
+}

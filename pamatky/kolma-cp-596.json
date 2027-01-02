@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 596",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2228292,
+ "lon": 12.8853565,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "2d1d43f8"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1670.94,
+  954.17
+ ],
+ "budovy": [
+  {
+   "oid": "2d1d43f8-839f-479c-9cae-e5860842fdfb",
+   "ring": [
+    [
+     1673.96,
+     958.69
+    ],
+    [
+     1665.93,
+     957.17
+    ],
+    [
+     1666.98,
+     948.97
+    ],
+    [
+     1676.65,
+     951.17
+    ]
+   ],
+   "base": 17.93,
+   "top": 30.57,
+   "addr": "Kolmá 596",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1670.9,
+  "y": 954.08,
+  "a": -2.9179,
+  "L": 9.92,
+  "W": 8.23
+ },
+ "z": 18.53
+}

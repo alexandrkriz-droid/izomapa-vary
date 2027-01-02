@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 728",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2232418,
+ "lon": 12.8872067,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "430314a7"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1802.74,
+  999.79
+ ],
+ "budovy": [
+  {
+   "oid": "430314a7-fbb6-41f3-b92a-e4688a0094cc",
+   "ring": [
+    [
+     1798.47,
+     993.16
+    ],
+    [
+     1809.28,
+     995.25
+    ],
+    [
+     1807.07,
+     1006.47
+    ],
+    [
+     1796.17,
+     1004.33
+    ]
+   ],
+   "base": 38.09,
+   "top": 55.55,
+   "addr": "Kolmá 728",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1802.72,
+  "y": 999.79,
+  "a": -1.3763,
+  "L": 11.44,
+  "W": 11.11
+ },
+ "z": 38.69
+}

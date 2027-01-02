@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 750",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2232586,
+ "lon": 12.8873624,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "fa6805c0"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1813.83,
+  1001.65
+ ],
+ "budovy": [
+  {
+   "oid": "fa6805c0-4b44-4e7b-b6f6-266bbae67912",
+   "ring": [
+    [
+     1809.28,
+     995.25
+    ],
+    [
+     1820.64,
+     996.82
+    ],
+    [
+     1818.34,
+     1007.99
+    ],
+    [
+     1807.07,
+     1006.47
+    ]
+   ],
+   "base": 39.66,
+   "top": 57.24,
+   "addr": "Kolmá 750",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1813.85,
+  "y": 1001.64,
+  "a": -3.0043,
+  "L": 12.12,
+  "W": 11.42
+ },
+ "z": 40.26
+}

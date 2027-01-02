@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 834",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2232751,
+ "lon": 12.8876441,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "4d6ff93e"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1833.9,
+  1003.47
+ ],
+ "budovy": [
+  {
+   "oid": "4d6ff93e-902e-4785-acfa-7ab430608b67",
+   "ring": [
+    [
+     1838.08,
+     1009.54
+    ],
+    [
+     1828.44,
+     1008.79
+    ],
+    [
+     1830.09,
+     997.5
+    ],
+    [
+     1839.04,
+     998.15
+    ]
+   ],
+   "base": 42.86,
+   "top": 61.19,
+   "addr": "Kolmá 834",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1833.74,
+  "y": 1003.47,
+  "a": -1.4867,
+  "L": 11.49,
+  "W": 9.67
+ },
+ "z": 43.46
+}

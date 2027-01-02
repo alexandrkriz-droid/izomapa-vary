@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Kolmá 880",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.223366,
+ "lon": 12.8887629,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "e282ed42"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1913.6,
+  1013.52
+ ],
+ "budovy": [
+  {
+   "oid": "e282ed42-13cf-4d8d-931a-83531ade96db",
+   "ring": [
+    [
+     1916.09,
+     1019.82
+    ],
+    [
+     1908.16,
+     1018.18
+    ],
+    [
+     1910.64,
+     1007.01
+    ],
+    [
+     1919.42,
+     1008.86
+    ]
+   ],
+   "base": 56.41,
+   "top": 72.7,
+   "addr": "Kolmá 880",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1913.79,
+  "y": 1013.52,
+  "a": 1.7893,
+  "L": 11.54,
+  "W": 8.97
+ },
+ "z": 57.01
+}

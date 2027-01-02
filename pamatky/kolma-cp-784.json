@@ -1,0 +1,72 @@
+{
+ "nazev": "dům Kolmá 784",
+ "skupina": "48. várka: Kolmá",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2230077,
+ "lon": 12.8857744,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "24bea2b5"
+ ],
+ "ulice": "Kolmá",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1700.71,
+  973.9
+ ],
+ "budovy": [
+  {
+   "oid": "24bea2b5-94bd-44c5-96c4-ce8d4742c12d",
+   "ring": [
+    [
+     1701.85,
+     968.29
+    ],
+    [
+     1701.97,
+     968.61
+    ],
+    [
+     1709.79,
+     971.62
+    ],
+    [
+     1706.43,
+     980.0
+    ],
+    [
+     1691.86,
+     976.18
+    ],
+    [
+     1694.96,
+     965.9
+    ]
+   ],
+   "base": 23.53,
+   "top": 37.18,
+   "addr": "Kolmá 784",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1701.0,
+  "y": 973.33,
+  "a": 0.2929,
+  "L": 15.85,
+  "W": 10.74
+ },
+ "z": 24.13
+}
