@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 774",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2222217,
+ "lon": 12.8875439,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "036fc7d7"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1826.76,
+  886.99
+ ],
+ "budovy": [
+  {
+   "oid": "036fc7d7-b3f9-4411-8a3a-556fc4d00fe3",
+   "ring": [
+    [
+     1830.07,
+     891.61
+    ],
+    [
+     1824.48,
+     892.13
+    ],
+    [
+     1823.37,
+     882.37
+    ],
+    [
+     1829.13,
+     881.72
+    ]
+   ],
+   "base": 41.08,
+   "top": 55.09,
+   "addr": "Petřín 774",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1826.72,
+  "y": 886.94,
+  "a": -1.6656,
+  "L": 9.93,
+  "W": 5.8
+ },
+ "z": 41.68
+}

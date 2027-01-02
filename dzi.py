@@ -3,10 +3,11 @@
 python dzi.py [varianty...]            čtverec (0, 0) -> site/tiles/<varianta>/...
 python dzi.py --chunk 0,-1 [varianty]  další čtverec (průhledné pozadí) -> site/tiles/c0_-1/<varianta>/...
 """
-import json, math, os, shutil, sys, time
+import json, math, os, shutil, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image
+from scipy.spatial import cKDTree
 
 Image.MAX_IMAGE_PIXELS = None
 TS = 2048           # velké dlaždice = málo souborů (artefakt má limit počtu souborů)
@@ -80,6 +81,16 @@ ROOF_COOL = [(120, 135, 150), (102, 116, 131), (89, 107, 126), (70, 84, 100), (1
 ROOF_WARM = [(170, 92, 63), (167, 85, 63), (155, 77, 57), (140, 58, 42), (127, 59, 43), (105, 46, 34), (76, 30, 35), (62, 25, 29)]
 # zelený měděný plech (patina): bez slotů zešedne na modrošedou, viz hotel Sadová 2026
 ROOF_PATINA = [(122, 163, 147), (110, 147, 132), (92, 124, 111), (68, 92, 84)]
+# žluté a pískové omítky (světlo a stín) a jarní žluté květy: bez slotů je median cut otočil do zelena, viz vila Petřín 1166
+ZLUTE = [(227, 203, 66), (155, 144, 53), (217, 169, 62), (198, 173, 111), (176, 162, 126), (169, 149, 70), (152, 137, 84), (121, 114, 78)]
+# omítky a střechy vlastních modelů, které median cut posouval nejvíc (broskvová do žluté ap.); vybral nastroje/paleta_mezery.py ze 4 středních čtverců × 4 období
+OMITKY = [(223, 221, 211), (226, 199, 154), (196, 154, 40), (63, 130, 77), (199, 172, 141), (226, 144, 58), (208, 208, 202), (244, 221, 120), (106, 74, 48),
+          (149, 123, 106), (179, 179, 175), (232, 128, 80), (255, 255, 255), (168, 62, 34), (230, 211, 179), (58, 44, 20), (209, 188, 150), (76, 97,
+          128), (41, 83, 144), (239, 230, 207), (204, 184, 47), (171, 179, 199), (196, 106, 36), (110, 98, 77), (164, 141, 109), (146, 116, 58), (130,
+          74, 58), (83, 46, 36), (94, 126, 148), (194, 155, 128), (39, 31, 16), (129, 133, 67), (184, 153, 81), (120, 141, 172), (87, 68, 19), (40,
+          42, 48), (140, 169, 88), (182, 175, 157), (171, 95, 118), (98, 120, 42), (119, 103, 99), (149, 144, 135), (163, 174, 84), (69, 63, 61), (96,
+          64, 52), (115, 67, 92), (69, 137, 90), (82, 29, 20),
+          (203, 202, 199), (154, 153, 150)]   # neutrální světlé omítky v zimě, jinak jdou do mátové
 
 
 # ruční povrchy (plaza, plaza2, deck) ve světle a stínu, léto a zima: vzácné barvy by median cut sloučil s béžovou.
@@ -89,22 +100,41 @@ SURFACES_WINTER = [(197, 201, 208), (134, 143, 166), (210, 214, 220), (143, 152,
 
 
 def palette_with_water(sample, colors):
-    zaklad = colors - 1 - 3 * len(WATER + ROOF_COOL) - len(ROOF_WARM + ROOF_PATINA)
+    zaklad = colors - 1 - 3 * len(WATER + ROOF_COOL) - len(ROOF_WARM + ROOF_PATINA + ZLUTE + OMITKY)
     q = sample.quantize(colors=zaklad, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     p = q.getpalette()[:3 * zaklad]
     for r, g, b in WATER + ROOF_COOL:
         for k in (1.0, 0.8, 0.66):         # stupně osvětlení terénu ve stínu
             p += [int(r * k), int(g * k), int(b * k)]
-    for c in ROOF_WARM + ROOF_PATINA: p += list(c)
+    for c in ROOF_WARM + ROOF_PATINA + ZLUTE + OMITKY: p += list(c)
     im = Image.new('P', (1, 1)); im.putpalette(p + [0] * (768 - len(p)))
     return im
 
 
-def quant_alpha(rgba, colors, pal=None, keep=()):
+class Nejblizsi:
+    """Přesně nejbližší barva palety. Pillow při quantize(palette=…) barvu před hledáním zaokrouhlí dolů na násobek 4,
+    a světlé šedé omítky tak padaly do mátové, i když paleta bližší šedou má. Tabulka se plní jen barvami, které se objeví."""
+    def __init__(self, pal, n):
+        self.strom = cKDTree(np.array(pal.getpalette()[:3 * n]).reshape(-1, 3))
+        self.index, self.zname, self.zamek = np.zeros(1 << 24, np.uint8), np.zeros(1 << 24, bool), threading.Lock()
+
+    def __call__(self, key):
+        nove = key[~self.zname[key]]
+        if nove.size:
+            u = np.unique(nove)
+            i = self.strom.query(np.stack([u >> 16, (u >> 8) & 255, u & 255], 1))[1]
+            with self.zamek: self.index[u] = i; self.zname[u] = True      # index dřív než značka: jiné vlákno nesmí číst nevyplněné
+        return self.index[key]
+
+
+def quant_alpha(rgba, colors, pal=None, keep=(), presne=None):
     """paletový PNG s jedním průhledným indexem (pixel art má jen plnou nebo žádnou průhlednost)"""
     a = rgba.getchannel('A').point(lambda v: 255 if v > 127 else 0)
     rgb = rgba.convert('RGB')
-    q = rgb.quantize(palette=pal, dither=Image.Dither.NONE) if pal else \
+    if presne:
+        px = np.array(rgb).astype(np.uint32); key = (px[..., 0] << 16) | (px[..., 1] << 8) | px[..., 2]
+        q = Image.fromarray(presne(key), 'P'); q.putpalette(pal.getpalette())
+    else: q = rgb.quantize(palette=pal, dither=Image.Dither.NONE) if pal else \
         rgb.quantize(colors=colors - 1, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     p = q.getpalette()[:3 * (colors - 1)] + [0, 0, 0]
     for c in keep: p += list(c)
@@ -119,10 +149,19 @@ def quant_alpha(rgba, colors, pal=None, keep=()):
     return q
 
 
+def bez_palety(rgba):
+    """přesné barvy renderu, průhlednost jen plná nebo žádná (pixel art)"""
+    p = np.array(rgba)
+    p[..., 3] = np.where(p[..., 3] > 127, 255, 0)
+    p[p[..., 3] == 0] = 0
+    return Image.fromarray(p)
+
+
 def build_alpha(variant, chunk, img, info):
-    colors = 64 if variant == 'lights' else 160 + 3 * len(ROOF_COOL) + len(ROOF_WARM + ROOF_PATINA)       # sloty navíc: ostatní barvy mapy se neposunou
+    colors = 64 if variant == 'lights' else 160 + 3 * len(ROOF_COOL) + len(ROOF_WARM + ROOF_PATINA + ZLUTE + OMITKY)       # sloty navíc: ostatní barvy mapy se neposunou
     sample = img.convert('RGB').resize((img.width // 3, img.height // 3), Image.Resampling.NEAREST)
     pal = palette_with_water(sample, colors) if variant != 'lights' else sample.quantize(colors=colors - 1, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    presne = Nejblizsi(pal, colors - 1) if variant != 'lights' else None
     keep = () if variant == 'lights' else SURFACES_WINTER if variant == 'winter' else SURFACES
     name = f'c{chunk[0]}_{chunk[1]}' if chunk else None
     d0 = f'{OUT}/{name}/{variant}' if name else f'{OUT}/{variant}'
@@ -137,10 +176,13 @@ def build_alpha(variant, chunk, img, info):
         d = f'{d0}/{lvl}'
         os.makedirs(d, exist_ok=True)
         # zmenšené úrovně bez vlastní palety: kvantizace zmenšeniny měnila vzácné barvy (bazény, voda) na šedou
-        # bez palety i v plném rozlišení: vzácné barvy (malé vodní plochy) se v paletě čtverce měnily na šedou
-        def one(cr, im=im, d=d, w=w, h=h):                                        # stejná paleta (s vodou) pro všechny úrovně
+        def one(cr, im=im, d=d, w=w, h=h, s=s):                                        # stejná paleta (s vodou) pro všechny zmenšené úrovně
             c, r = cr
-            save(quant_alpha(im.crop((c * TS, r * TS, min(w, (c + 1) * TS), min(h, (r + 1) * TS))), colors, pal, keep), f'{d}/{c}_{r}.png')
+            vyrez = im.crop((c * TS, r * TS, min(w, (c + 1) * TS), min(h, (r + 1) * TS)))
+            # plné rozlišení bez palety: 256 barev na čtverec na omítky vlastních modelů nestačí a soubory narostou jen o málo;
+            # zmenšené úrovně s paletou, bez ní by byly asi 2,5× větší (průměrování vyrobí desetitisíce odstínů)
+            plne = s == 1 and FMT == 'webp' and variant != 'lights'
+            save(bez_palety(vyrez) if plne else quant_alpha(vyrez, colors, pal, keep, presne), f'{d}/{c}_{r}.png')
         jobs = [(c, r) for c in range(math.ceil(w / TS)) for r in range(math.ceil(h / TS))]
         with ThreadPoolExecutor(WORKERS) as ex: list(ex.map(one, jobs))           # Pillow při kódování pouští GIL; výstup je bajt po bajtu stejný
         n += len(jobs)

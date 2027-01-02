@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 695",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2224324,
+ "lon": 12.8867722,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "72a5304b"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1771.79,
+  910.29
+ ],
+ "budovy": [
+  {
+   "oid": "72a5304b-909c-476f-a5a6-2691ce5dbbbe",
+   "ring": [
+    [
+     1777.33,
+     907.6
+    ],
+    [
+     1773.34,
+     916.16
+    ],
+    [
+     1766.25,
+     912.98
+    ],
+    [
+     1770.28,
+     904.38
+    ]
+   ],
+   "base": 33.32,
+   "top": 49.48,
+   "addr": "Petřín 695",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1771.79,
+  "y": 910.29,
+  "a": -1.1346,
+  "L": 9.56,
+  "W": 7.77
+ },
+ "z": 33.92
+}

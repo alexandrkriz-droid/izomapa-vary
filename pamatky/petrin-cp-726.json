@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 726",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2222279,
+ "lon": 12.8874431,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "470bce22"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1819.58,
+  887.68
+ ],
+ "budovy": [
+  {
+   "oid": "470bce22-3ad2-482b-ba3c-619e35fb8f29",
+   "ring": [
+    [
+     1823.37,
+     882.37
+    ],
+    [
+     1824.48,
+     892.13
+    ],
+    [
+     1815.79,
+     893.1
+    ],
+    [
+     1814.71,
+     883.23
+    ]
+   ],
+   "base": 39.79,
+   "top": 52.52,
+   "addr": "Petřín 726",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1819.6,
+  "y": 887.69,
+  "a": 1.4618,
+  "L": 9.93,
+  "W": 8.74
+ },
+ "z": 40.39
+}

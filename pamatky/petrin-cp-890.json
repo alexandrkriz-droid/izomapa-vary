@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 890",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2222409,
+ "lon": 12.8873336,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "96becb4e"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1811.78,
+  889.11
+ ],
+ "budovy": [
+  {
+   "oid": "96becb4e-3f33-484d-b6c8-baae1af41484",
+   "ring": [
+    [
+     1814.53,
+     883.06
+    ],
+    [
+     1815.81,
+     894.46
+    ],
+    [
+     1809.05,
+     895.23
+    ],
+    [
+     1807.75,
+     883.76
+    ]
+   ],
+   "base": 38.77,
+   "top": 50.82,
+   "addr": "Petřín 890",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1811.79,
+  "y": 889.11,
+  "a": 1.4579,
+  "L": 11.54,
+  "W": 6.82
+ },
+ "z": 39.37
+}

@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 707",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.22251,
+ "lon": 12.8867164,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "d8e9c01f"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1767.82,
+  918.87
+ ],
+ "budovy": [
+  {
+   "oid": "d8e9c01f-2121-4304-837e-bb4b371c1528",
+   "ring": [
+    [
+     1773.34,
+     916.16
+    ],
+    [
+     1769.36,
+     924.68
+    ],
+    [
+     1762.32,
+     921.59
+    ],
+    [
+     1766.25,
+     912.98
+    ]
+   ],
+   "base": 32.93,
+   "top": 48.69,
+   "addr": "Petřín 707",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1767.83,
+  "y": 918.88,
+  "a": 1.999,
+  "L": 9.52,
+  "W": 7.77
+ },
+ "z": 33.53
+}

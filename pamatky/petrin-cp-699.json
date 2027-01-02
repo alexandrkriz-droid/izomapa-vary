@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 699",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2223555,
+ "lon": 12.8868278,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "444e4f8b"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1775.75,
+  901.79
+ ],
+ "budovy": [
+  {
+   "oid": "444e4f8b-ba03-4e83-88dc-19a73965ed38",
+   "ring": [
+    [
+     1781.2,
+     899.2
+    ],
+    [
+     1777.33,
+     907.6
+    ],
+    [
+     1770.28,
+     904.38
+    ],
+    [
+     1774.2,
+     896.08
+    ]
+   ],
+   "base": 33.73,
+   "top": 52.79,
+   "addr": "Petřín 699",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1775.74,
+  "y": 901.79,
+  "a": -1.1391,
+  "L": 9.27,
+  "W": 7.75
+ },
+ "z": 34.33
+}

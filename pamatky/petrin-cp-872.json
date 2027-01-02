@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 872",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2222476,
+ "lon": 12.8872411,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9e1771b0"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1805.19,
+  889.86
+ ],
+ "budovy": [
+  {
+   "oid": "9e1771b0-be0d-47aa-a9b3-ca5d84d13661",
+   "ring": [
+    [
+     1802.66,
+     895.84
+    ],
+    [
+     1801.3,
+     884.48
+    ],
+    [
+     1807.75,
+     883.76
+    ],
+    [
+     1809.05,
+     895.23
+    ]
+   ],
+   "base": 37.82,
+   "top": 50.17,
+   "addr": "Petřín 872",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1805.17,
+  "y": 889.86,
+  "a": -1.6837,
+  "L": 11.55,
+  "W": 6.49
+ },
+ "z": 38.42
+}

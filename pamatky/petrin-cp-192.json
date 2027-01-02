@@ -1,0 +1,64 @@
+{
+ "nazev": "dům Petřín 192",
+ "skupina": "47. várka: Petřín",
+ "druh": "dům",
+ "wikidata": null,
+ "uskp": null,
+ "lat": 50.2222534,
+ "lon": 12.8871373,
+ "foto": null,
+ "commons": null,
+ "wp": null,
+ "text": null,
+ "typ": [
+  "budova"
+ ],
+ "oids": [
+  "9eb3661a"
+ ],
+ "ulice": "Petřín",
+ "jednodussi": true,
+ "ctverec": [
+  1,
+  0
+ ],
+ "bod": [
+  1797.8,
+  890.5
+ ],
+ "budovy": [
+  {
+   "oid": "9eb3661a-3a92-4fd7-9135-2b774a5abbc9",
+   "ring": [
+    [
+     1794.55,
+     885.16
+    ],
+    [
+     1801.3,
+     884.48
+    ],
+    [
+     1802.66,
+     895.84
+    ],
+    [
+     1792.44,
+     896.71
+    ]
+   ],
+   "base": 36.47,
+   "top": 52.99,
+   "addr": "Petřín 192",
+   "name": null
+  }
+ ],
+ "ram": {
+  "x": 1797.07,
+  "y": 890.58,
+  "a": -1.6557,
+  "L": 11.43,
+  "W": 10.26
+ },
+ "z": 37.07
+}
